@@ -1,2 +1,62 @@
-# LeetCode-Solutions
-My DSA and LeetCode solutions
+# roshanreddy001/LeetCode-Solutions
+
+> Automatically organized by **LeetCode AutoSync** — structured across 29 DSA categories and 3 difficulty levels (`Easy`, `Medium`, `Hard`).
+
+## Progress Dashboard
+
+| Metric | Count |
+| --- | ---: |
+| **Total Unique Solved** | **0** |
+| Easy | 0 |
+| Medium | 0 |
+| Hard | 0 |
+| Synced Submissions | 0 |
+
+_Solve your first problem on LeetCode to populate progress bars._
+
+## DSA Topics Breakdown (29 Categories)
+
+| Topic | Easy | Medium | Hard | Total | Mastery |
+| --- | ---: | ---: | ---: | ---: | --- |
+| [Arrays](Arrays) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Strings](Strings) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Hashing](Hashing) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Two Pointers](Two%20Pointers) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Sliding Window](Sliding%20Window) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Sorting](Sorting) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Binary Search](Binary%20Search) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Linked List](Linked%20List) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Stack](Stack) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Queue](Queue) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Monotonic Stack](Monotonic%20Stack) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Heap / Priority Queue](Heap%20and%20Priority%20Queue) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Recursion](Recursion) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Backtracking](Backtracking) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Trees](Trees) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Binary Search Trees](Binary%20Search%20Trees) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Trie](Trie) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Graphs](Graphs) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [BFS and DFS](BFS%20and%20DFS) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Topological Sorting](Topological%20Sorting) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Union Find / DSU](Union%20Find%20(DSU)) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Greedy](Greedy) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Dynamic Programming](Dynamic%20Programming) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Bit Manipulation](Bit%20Manipulation) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Math and Number Theory](Math%20and%20Number%20Theory) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Intervals](Intervals) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Matrix](Matrix) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Design Data Structures](Design%20Data%20Structures) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+
+## Recent Submissions
+
+| Problem | Difficulty | Primary Topic | Languages | Performance | File |
+| --- | --- | --- | --- | --- | --- |
+| _No accepted submissions synced yet_ | - | - | - | - | - |
+
+---
+
+### Repository Metadata & Configuration
+- Problem metadata index: [`.leetcode-autosync/metadata.json`](.leetcode-autosync/metadata.json)
+- Synchronization logs: [`.leetcode-autosync/sync-logs.json`](.leetcode-autosync/sync-logs.json)
+- Extension configuration guide: [`CONFIGURATION.md`](CONFIGURATION.md)
