@@ -6,11 +6,11 @@
 
 | Metric | Count |
 | --- | ---: |
-| **Total Unique Solved** | **1** |
-| Easy | 1 |
+| **Total Unique Solved** | **2** |
+| Easy | 2 |
 | Medium | 0 |
 | Hard | 0 |
-| Synced Submissions | 1 |
+| Synced Submissions | 2 |
 
 Distribution: **Easy 100%** · **Medium 0%** · **Hard 0%**
 
@@ -43,7 +43,7 @@ Distribution: **Easy 100%** · **Medium 0%** · **Hard 0%**
 | [Greedy](Greedy) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
 | [Dynamic Programming](Dynamic%20Programming) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
 | [Bit Manipulation](Bit%20Manipulation) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Math and Number Theory](Math%20and%20Number%20Theory) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Math and Number Theory](Math%20and%20Number%20Theory) | 1 | 0 | 0 | **1** | `█░░░░░░░` 7% |
 | [Intervals](Intervals) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
 | [Matrix](Matrix) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
 | [Design Data Structures](Design%20Data%20Structures) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
@@ -52,6 +52,7 @@ Distribution: **Easy 100%** · **Medium 0%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math and Number Theory | Java | 14 ms / 45.2 MB | [Solution](Math%20and%20Number%20Theory/Easy/0009-palindrome-number.java) |
 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Arrays | Java | 3 ms / 46.4 MB | [Solution](Arrays/Easy/0001-two-sum.java) |
 
 ---
