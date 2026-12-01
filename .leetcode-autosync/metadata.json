@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-01T11:41:59.548Z",
+  "updatedAt": "2026-12-01T11:46:43.404Z",
   "summary": {
-    "totalSolved": 2,
-    "easy": 2,
+    "totalSolved": 3,
+    "easy": 3,
     "medium": 0,
     "hard": 0
   },
@@ -42,6 +42,26 @@
       "memory": "45.2 MB",
       "url": "https://leetcode.com/problems/palindrome-number/",
       "lastSyncedAt": "2026-12-01T11:34:09.963Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "13",
+      "slug": "roman-to-integer",
+      "title": "Roman to Integer",
+      "difficulty": "Easy",
+      "primaryTopic": "Hashing",
+      "secondaryTopics": [
+        "Math and Number Theory",
+        "Strings"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Hashing/Easy/0013-roman-to-integer/0013-roman-to-integer.java",
+      "runtime": "8 ms",
+      "memory": "45.8 MB",
+      "url": "https://leetcode.com/problems/roman-to-integer/",
+      "lastSyncedAt": "2026-12-01T11:46:43.399Z",
       "versionsCount": 1
     }
   ]

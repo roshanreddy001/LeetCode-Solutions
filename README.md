@@ -6,11 +6,11 @@
 
 | Metric | Count |
 | --- | ---: |
-| **Total Unique Solved** | **2** |
-| Easy | 2 |
+| **Total Unique Solved** | **3** |
+| Easy | 3 |
 | Medium | 0 |
 | Hard | 0 |
-| Synced Submissions | 2 |
+| Synced Submissions | 3 |
 
 Distribution: **Easy 100%** · **Medium 0%** · **Hard 0%**
 
@@ -20,7 +20,7 @@ Distribution: **Easy 100%** · **Medium 0%** · **Hard 0%**
 | --- | ---: | ---: | ---: | ---: | --- |
 | [Arrays](Arrays) | 1 | 0 | 0 | **1** | `█░░░░░░░` 7% |
 | [Strings](Strings) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Hashing](Hashing) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Hashing](Hashing) | 1 | 0 | 0 | **1** | `█░░░░░░░` 7% |
 | [Two Pointers](Two%20Pointers) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
 | [Sliding Window](Sliding%20Window) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
 | [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
@@ -52,6 +52,7 @@ Distribution: **Easy 100%** · **Medium 0%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hashing | Java | 8 ms / 45.8 MB | [Solution](Hashing/Easy/0013-roman-to-integer/0013-roman-to-integer.java) |
 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math and Number Theory | Java | 14 ms / 45.2 MB | [Solution](Math%20and%20Number%20Theory/Easy/0009-palindrome-number.java) |
 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Arrays | Java | 3 ms / 46.4 MB | [Solution](Arrays/Easy/0001-two-sum.java) |
 
