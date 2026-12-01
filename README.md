@@ -6,19 +6,19 @@
 
 | Metric | Count |
 | --- | ---: |
-| **Total Unique Solved** | **0** |
-| Easy | 0 |
+| **Total Unique Solved** | **1** |
+| Easy | 1 |
 | Medium | 0 |
 | Hard | 0 |
-| Synced Submissions | 0 |
+| Synced Submissions | 1 |
 
-_Solve your first problem on LeetCode to populate progress bars._
+Distribution: **Easy 100%** · **Medium 0%** · **Hard 0%**
 
 ## DSA Topics Breakdown (29 Categories)
 
 | Topic | Easy | Medium | Hard | Total | Mastery |
 | --- | ---: | ---: | ---: | ---: | --- |
-| [Arrays](Arrays) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Arrays](Arrays) | 1 | 0 | 0 | **1** | `█░░░░░░░` 7% |
 | [Strings](Strings) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
 | [Hashing](Hashing) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
 | [Two Pointers](Two%20Pointers) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
@@ -52,7 +52,7 @@ _Solve your first problem on LeetCode to populate progress bars._
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
-| _No accepted submissions synced yet_ | - | - | - | - | - |
+| [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Arrays | Java | 3 ms / 46.4 MB | [Solution](Arrays/Easy/0001-two-sum.java) |
 
 ---
 
