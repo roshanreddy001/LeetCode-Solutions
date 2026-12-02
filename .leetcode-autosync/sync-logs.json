@@ -1,13 +1,44 @@
 [
   {
-    "id": "1796125603402-pending",
-    "timestamp": "2026-12-01T11:46:43.399Z",
+    "id": "1796219626443-pending",
+    "timestamp": "2026-12-02T13:53:46.437Z",
     "level": "success",
     "action": "synced",
-    "slug": "roman-to-integer",
-    "title": "Roman to Integer",
+    "slug": "design-linked-list",
+    "title": "Design Linked List",
+    "filePath": "Design Data Structures/Medium/0707-design-linked-list/0707-design-linked-list.java",
+    "message": "Synced #707 Design Linked List → Design Data Structures/Medium/0707-design-linked-list/0707-design-linked-list.java"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1796218767953-l6biz",
+    "level": "info",
+    "message": "Ignored Runtime Error submission (only Accepted solutions are uploaded).",
+    "slug": "design-linked-list",
+    "statusMsg": "Runtime Error",
+    "timestamp": "2026-12-02T13:39:27.953Z",
+    "title": "Design Linked List"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1796218758306-mjcc1",
+    "level": "info",
+    "message": "Ignored Runtime Error submission (only Accepted solutions are uploaded).",
+    "slug": "design-linked-list",
+    "statusMsg": "Runtime Error",
+    "timestamp": "2026-12-02T13:39:18.306Z",
+    "title": "Design Linked List"
+  },
+  {
+    "action": "synced",
+    "commitSha": "7ee2e94d5e7cb0b42e1833b19f7d84a8a4255519",
     "filePath": "Hashing/Easy/0013-roman-to-integer/0013-roman-to-integer.java",
-    "message": "Synced #13 Roman to Integer → Hashing/Easy/0013-roman-to-integer/0013-roman-to-integer.java"
+    "id": "1796125607672-9gx1p",
+    "level": "success",
+    "message": "Synced #13 Roman to Integer → Hashing/Easy/0013-roman-to-integer/0013-roman-to-integer.java",
+    "slug": "roman-to-integer",
+    "timestamp": "2026-12-01T11:46:47.672Z",
+    "title": "Roman to Integer"
   },
   {
     "action": "exact-duplicate",
