@@ -1,13 +1,24 @@
 [
   {
-    "id": "1796281785336-pending",
-    "timestamp": "2026-12-03T07:09:45.331Z",
+    "id": "1796293814587-pending",
+    "timestamp": "2026-12-03T10:30:14.583Z",
     "level": "success",
     "action": "synced",
-    "slug": "delete-node-in-a-linked-list",
-    "title": "Delete Node in a Linked List",
+    "slug": "convert-binary-number-in-a-linked-list-to-integer",
+    "title": "Convert Binary Number in a Linked List to Integer",
+    "filePath": "Linked List/Easy/1290-convert-binary-number-in-a-linked-list-to-integer/1290-convert-binary-number-in-a-linked-list-to-integer.java",
+    "message": "Synced #1290 Convert Binary Number in a Linked List to Integer → Linked List/Easy/1290-convert-binary-number-in-a-linked-list-to-integer/1290-convert-binary-number-in-a-linked-list-to-integer.java"
+  },
+  {
+    "action": "synced",
+    "commitSha": "92b5aed29426129b1328197193f52106d5dd74db",
     "filePath": "Linked List/Medium/0237-delete-node-in-a-linked-list/0237-delete-node-in-a-linked-list.java",
-    "message": "Synced #237 Delete Node in a Linked List → Linked List/Medium/0237-delete-node-in-a-linked-list/0237-delete-node-in-a-linked-list.java"
+    "id": "1796281789518-19x2s",
+    "level": "success",
+    "message": "Synced #237 Delete Node in a Linked List → Linked List/Medium/0237-delete-node-in-a-linked-list/0237-delete-node-in-a-linked-list.java",
+    "slug": "delete-node-in-a-linked-list",
+    "timestamp": "2026-12-03T07:09:49.518Z",
+    "title": "Delete Node in a Linked List"
   },
   {
     "action": "synced",

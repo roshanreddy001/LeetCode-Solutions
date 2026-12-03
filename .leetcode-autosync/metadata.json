@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-03T07:09:45.339Z",
+  "updatedAt": "2026-12-03T10:30:14.590Z",
   "summary": {
-    "totalSolved": 5,
-    "easy": 3,
+    "totalSolved": 6,
+    "easy": 4,
     "medium": 2,
     "hard": 0
   },
@@ -98,6 +98,25 @@
       "memory": "44.9 MB",
       "url": "https://leetcode.com/problems/delete-node-in-a-linked-list/",
       "lastSyncedAt": "2026-12-03T07:09:45.331Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "1290",
+      "slug": "convert-binary-number-in-a-linked-list-to-integer",
+      "title": "Convert Binary Number in a Linked List to Integer",
+      "difficulty": "Easy",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Math and Number Theory"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Easy/1290-convert-binary-number-in-a-linked-list-to-integer/1290-convert-binary-number-in-a-linked-list-to-integer.java",
+      "runtime": "0 ms",
+      "memory": "42.2 MB",
+      "url": "https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/",
+      "lastSyncedAt": "2026-12-03T10:30:14.583Z",
       "versionsCount": 1
     }
   ]
