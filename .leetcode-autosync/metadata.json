@@ -1,6 +1,6 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-03T10:30:14.590Z",
+  "updatedAt": "2026-12-03T10:32:46.178Z",
   "summary": {
     "totalSolved": 6,
     "easy": 4,
@@ -114,10 +114,10 @@
       ],
       "filePath": "Linked List/Easy/1290-convert-binary-number-in-a-linked-list-to-integer/1290-convert-binary-number-in-a-linked-list-to-integer.java",
       "runtime": "0 ms",
-      "memory": "42.2 MB",
+      "memory": "42.4 MB",
       "url": "https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/",
-      "lastSyncedAt": "2026-12-03T10:30:14.583Z",
-      "versionsCount": 1
+      "lastSyncedAt": "2026-12-03T10:32:46.173Z",
+      "versionsCount": 2
     }
   ]
 }

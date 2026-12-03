@@ -61,9 +61,9 @@ Output: 0
 | **Time Complexity** | `O(n)` *(estimated)* |
 | **Space Complexity** | `O(n)` *(estimated)* |
 | **Runtime** | 0 ms (Beats 100.0%) |
-| **Memory** | 42.2 MB (Beats 76.0%) |
+| **Memory** | 42.4 MB (Beats 47.9%) |
 | **Language** | Java |
-| **Synced At** | 2026-12-03T10:30:14.583Z |
+| **Synced At** | 2026-12-03T10:32:46.173Z |
 
 ## Hints
 <details>

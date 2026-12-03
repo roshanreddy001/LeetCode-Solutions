@@ -10,7 +10,7 @@
 | Easy | 4 |
 | Medium | 2 |
 | Hard | 0 |
-| Synced Submissions | 6 |
+| Synced Submissions | 7 |
 
 Distribution: **Easy 67%** · **Medium 33%** · **Hard 0%**
 
@@ -52,7 +52,7 @@ Distribution: **Easy 67%** · **Medium 33%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
-| [1290. Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | Easy | Linked List | Java | 0 ms / 42.2 MB | [Solution](Linked%20List/Easy/1290-convert-binary-number-in-a-linked-list-to-integer/1290-convert-binary-number-in-a-linked-list-to-integer.java) |
+| [1290. Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | Easy | Linked List | Java | 0 ms / 42.4 MB | [Solution](Linked%20List/Easy/1290-convert-binary-number-in-a-linked-list-to-integer/1290-convert-binary-number-in-a-linked-list-to-integer.java) |
 | [237. Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | Medium | Linked List | Java | 0 ms / 44.9 MB | [Solution](Linked%20List/Medium/0237-delete-node-in-a-linked-list/0237-delete-node-in-a-linked-list.java) |
 | [707. Design Linked List](https://leetcode.com/problems/design-linked-list/) | Medium | Design Data Structures | Java | 10 ms / 46.3 MB | [Solution](Design%20Data%20Structures/Medium/0707-design-linked-list/0707-design-linked-list.java) |
 | [13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hashing | Java | 8 ms / 45.8 MB | [Solution](Hashing/Easy/0013-roman-to-integer/0013-roman-to-integer.java) |

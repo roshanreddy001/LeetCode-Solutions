@@ -10,6 +10,7 @@
  */
 class Solution {
     public int getDecimalValue(ListNode head) {
+        //newValue=oldValue×2+currentBit this is complete this question one iteration
         int sum=0;
         int count=0;
         ListNode temp=head;
