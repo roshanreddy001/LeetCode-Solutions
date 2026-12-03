@@ -6,13 +6,13 @@
 
 | Metric | Count |
 | --- | ---: |
-| **Total Unique Solved** | **4** |
+| **Total Unique Solved** | **5** |
 | Easy | 3 |
-| Medium | 1 |
+| Medium | 2 |
 | Hard | 0 |
-| Synced Submissions | 4 |
+| Synced Submissions | 5 |
 
-Distribution: **Easy 75%** · **Medium 25%** · **Hard 0%**
+Distribution: **Easy 60%** · **Medium 40%** · **Hard 0%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -26,7 +26,7 @@ Distribution: **Easy 75%** · **Medium 25%** · **Hard 0%**
 | [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
 | [Sorting](Sorting) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
 | [Binary Search](Binary%20Search) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Linked List](Linked%20List) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
+| [Linked List](Linked%20List) | 0 | 1 | 0 | **1** | `█░░░░░░░` 13% |
 | [Stack](Stack) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
 | [Queue](Queue) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
 | [Monotonic Stack](Monotonic%20Stack) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
@@ -52,6 +52,7 @@ Distribution: **Easy 75%** · **Medium 25%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [237. Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | Medium | Linked List | Java | 0 ms / 44.9 MB | [Solution](Linked%20List/Medium/0237-delete-node-in-a-linked-list/0237-delete-node-in-a-linked-list.java) |
 | [707. Design Linked List](https://leetcode.com/problems/design-linked-list/) | Medium | Design Data Structures | Java | 10 ms / 46.3 MB | [Solution](Design%20Data%20Structures/Medium/0707-design-linked-list/0707-design-linked-list.java) |
 | [13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hashing | Java | 8 ms / 45.8 MB | [Solution](Hashing/Easy/0013-roman-to-integer/0013-roman-to-integer.java) |
 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math and Number Theory | Java | 14 ms / 45.2 MB | [Solution](Math%20and%20Number%20Theory/Easy/0009-palindrome-number.java) |

@@ -1,13 +1,24 @@
 [
   {
-    "id": "1796219626443-pending",
-    "timestamp": "2026-12-02T13:53:46.437Z",
+    "id": "1796281785336-pending",
+    "timestamp": "2026-12-03T07:09:45.331Z",
     "level": "success",
     "action": "synced",
-    "slug": "design-linked-list",
-    "title": "Design Linked List",
+    "slug": "delete-node-in-a-linked-list",
+    "title": "Delete Node in a Linked List",
+    "filePath": "Linked List/Medium/0237-delete-node-in-a-linked-list/0237-delete-node-in-a-linked-list.java",
+    "message": "Synced #237 Delete Node in a Linked List → Linked List/Medium/0237-delete-node-in-a-linked-list/0237-delete-node-in-a-linked-list.java"
+  },
+  {
+    "action": "synced",
+    "commitSha": "989877f32590fcb1a68f23e496b6e7b1acd44aaf",
     "filePath": "Design Data Structures/Medium/0707-design-linked-list/0707-design-linked-list.java",
-    "message": "Synced #707 Design Linked List → Design Data Structures/Medium/0707-design-linked-list/0707-design-linked-list.java"
+    "id": "1796219630640-s1l3m",
+    "level": "success",
+    "message": "Synced #707 Design Linked List → Design Data Structures/Medium/0707-design-linked-list/0707-design-linked-list.java",
+    "slug": "design-linked-list",
+    "timestamp": "2026-12-02T13:53:50.640Z",
+    "title": "Design Linked List"
   },
   {
     "action": "ignored-non-accepted",
