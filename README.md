@@ -6,13 +6,13 @@
 
 | Metric | Count |
 | --- | ---: |
-| **Total Unique Solved** | **7** |
+| **Total Unique Solved** | **8** |
 | Easy | 5 |
-| Medium | 2 |
+| Medium | 3 |
 | Hard | 0 |
-| Synced Submissions | 14 |
+| Synced Submissions | 15 |
 
-Distribution: **Easy 71%** · **Medium 29%** · **Hard 0%**
+Distribution: **Easy 63%** · **Medium 38%** · **Hard 0%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -26,7 +26,7 @@ Distribution: **Easy 71%** · **Medium 29%** · **Hard 0%**
 | [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
 | [Sorting](Sorting) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
 | [Binary Search](Binary%20Search) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Linked List](Linked%20List) | 2 | 1 | 0 | **3** | `██░░░░░░` 27% |
+| [Linked List](Linked%20List) | 2 | 2 | 0 | **4** | `███░░░░░` 40% |
 | [Stack](Stack) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
 | [Queue](Queue) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
 | [Monotonic Stack](Monotonic%20Stack) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
@@ -52,6 +52,7 @@ Distribution: **Easy 71%** · **Medium 29%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [2807. Insert Greatest Common Divisors in Linked List](https://leetcode.com/problems/insert-greatest-common-divisors-in-linked-list/) | Medium | Linked List | Java | 2 ms / 46.9 MB | [Solution](Linked%20List/Medium/2807-insert-greatest-common-divisors-in-linked-list/2807-insert-greatest-common-divisors-in-linked-list.java) |
 | [83. Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Easy | Linked List | Java | 1 ms / 45 MB | [Solution](Linked%20List/Easy/0083-remove-duplicates-from-sorted-list/0083-remove-duplicates-from-sorted-list.java) |
 | [1290. Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | Easy | Linked List | Java | 0 ms / 42.4 MB | [Solution](Linked%20List/Easy/1290-convert-binary-number-in-a-linked-list-to-integer/1290-convert-binary-number-in-a-linked-list-to-integer.java) |
 | [237. Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | Medium | Linked List | Java | 0 ms / 44.9 MB | [Solution](Linked%20List/Medium/0237-delete-node-in-a-linked-list/0237-delete-node-in-a-linked-list.java) |

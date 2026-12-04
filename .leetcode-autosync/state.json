@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-04T13:28:04.829Z",
+  "updatedAt": "2026-12-04T13:50:54.438Z",
   "submissions": [
     {
       "id": "restored-meta-two-sum-0",
@@ -420,6 +420,39 @@
       "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/",
       "submittedAt": "2026-12-04T13:28:01.287Z",
       "syncedAt": "2026-12-04T13:28:04.822Z",
+      "syncStatus": "synced",
+      "commitSha": "9ad1743ee049e74308a5d2e4a240bc0ef0f6a088"
+    },
+    {
+      "id": "insert-greatest-common-divisors-in-linked-list-java-1796392254431",
+      "submissionId": "2209370134",
+      "number": "2807",
+      "slug": "insert-greatest-common-divisors-in-linked-list",
+      "title": "Insert Greatest Common Divisors in Linked List",
+      "difficulty": "Medium",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Math and Number Theory"
+      ],
+      "rawTags": [
+        "Linked List",
+        "Math",
+        "Number Theory"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "5877fca71ef8ecc93509cf6c8047744f5408096da08b9989c19a6b71fe62c974",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Medium/2807-insert-greatest-common-divisors-in-linked-list/2807-insert-greatest-common-divisors-in-linked-list.java",
+      "runtime": "2 ms",
+      "runtimePercentile": 89.0119,
+      "memory": "46.9 MB",
+      "memoryPercentile": 31.936600000000006,
+      "url": "https://leetcode.com/problems/insert-greatest-common-divisors-in-linked-list/",
+      "submittedAt": "2026-12-04T13:50:50.999Z",
+      "syncedAt": "2026-12-04T13:50:54.431Z",
       "syncStatus": "synced",
       "commitSha": null
     }
