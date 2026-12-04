@@ -1,13 +1,31 @@
 [
   {
-    "id": "1796293966176-pending",
-    "timestamp": "2026-12-03T10:32:46.173Z",
+    "id": "1796390884826-pending",
+    "timestamp": "2026-12-04T13:28:04.822Z",
     "level": "success",
     "action": "synced",
-    "slug": "convert-binary-number-in-a-linked-list-to-integer",
-    "title": "Convert Binary Number in a Linked List to Integer",
+    "slug": "remove-duplicates-from-sorted-list",
+    "title": "Remove Duplicates from Sorted List",
+    "filePath": "Linked List/Easy/0083-remove-duplicates-from-sorted-list/0083-remove-duplicates-from-sorted-list.java",
+    "message": "Synced #83 Remove Duplicates from Sorted List → Linked List/Easy/0083-remove-duplicates-from-sorted-list/0083-remove-duplicates-from-sorted-list.java"
+  },
+  {
+    "action": "cloud-restore",
+    "id": "1796374276553-ltmcx",
+    "level": "info",
+    "message": "Restored 6 record(s) from GitHub (metadata.json). Total synced: 13.",
+    "timestamp": "2026-12-04T08:51:16.553Z"
+  },
+  {
+    "action": "synced",
+    "commitSha": "c1bb664bae46c32e6e2f34d1e3c0d2fab0c0c7fd",
     "filePath": "Linked List/Easy/1290-convert-binary-number-in-a-linked-list-to-integer/1290-convert-binary-number-in-a-linked-list-to-integer.java",
-    "message": "Synced #1290 Convert Binary Number in a Linked List to Integer → Linked List/Easy/1290-convert-binary-number-in-a-linked-list-to-integer/1290-convert-binary-number-in-a-linked-list-to-integer.java"
+    "id": "1796293970068-59dp7",
+    "level": "success",
+    "message": "Synced #1290 Convert Binary Number in a Linked List to Integer → Linked List/Easy/1290-convert-binary-number-in-a-linked-list-to-integer/1290-convert-binary-number-in-a-linked-list-to-integer.java",
+    "slug": "convert-binary-number-in-a-linked-list-to-integer",
+    "timestamp": "2026-12-03T10:32:50.069Z",
+    "title": "Convert Binary Number in a Linked List to Integer"
   },
   {
     "action": "synced",
