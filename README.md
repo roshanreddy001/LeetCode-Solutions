@@ -1,52 +1,62 @@
 # roshanreddy001/LeetCode-Solutions
 
-> Automatically organized by **LeetCode AutoSync** — structured across 29 DSA categories and 3 difficulty levels (`Easy`, `Medium`, `Hard`).
+> Automatically organized by **LeetCode AutoSync** — structured across 29 DSA categories, 3 specialized tracks (`Database`, `Bash / Shell`, `JavaScript`), and 3 difficulty levels (`Easy`, `Medium`, `Hard`).
 
 ## Progress Dashboard
 
-| Metric | Count |
+| Metric | Value |
 | --- | ---: |
 | **Total Unique Solved** | **8** |
 | Easy | 5 |
 | Medium | 3 |
 | Hard | 0 |
-| Synced Submissions | 15 |
+| **Overall DSA Readiness** | **0.5%** |
+| **DSA Topic Coverage** | **5 / 29** (17.2%) |
+| Synced Submissions | 9 |
 
 Distribution: **Easy 63%** · **Medium 38%** · **Hard 0%**
 
 ## DSA Topics Breakdown (29 Categories)
 
-| Topic | Easy | Medium | Hard | Total | Mastery |
-| --- | ---: | ---: | ---: | ---: | --- |
-| [Arrays](Arrays) | 1 | 0 | 0 | **1** | `█░░░░░░░` 7% |
-| [Strings](Strings) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Hashing](Hashing) | 1 | 0 | 0 | **1** | `█░░░░░░░` 7% |
-| [Two Pointers](Two%20Pointers) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Sliding Window](Sliding%20Window) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Sorting](Sorting) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Binary Search](Binary%20Search) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Linked List](Linked%20List) | 2 | 2 | 0 | **4** | `███░░░░░` 40% |
-| [Stack](Stack) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Queue](Queue) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Monotonic Stack](Monotonic%20Stack) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Heap / Priority Queue](Heap%20and%20Priority%20Queue) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Recursion](Recursion) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Backtracking](Backtracking) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Trees](Trees) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Binary Search Trees](Binary%20Search%20Trees) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Trie](Trie) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Graphs](Graphs) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [BFS and DFS](BFS%20and%20DFS) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Topological Sorting](Topological%20Sorting) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Union Find / DSU](Union%20Find%20(DSU)) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Greedy](Greedy) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Dynamic Programming](Dynamic%20Programming) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Bit Manipulation](Bit%20Manipulation) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Math and Number Theory](Math%20and%20Number%20Theory) | 1 | 0 | 0 | **1** | `█░░░░░░░` 7% |
-| [Intervals](Intervals) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Matrix](Matrix) | 0 | 0 | 0 | **0** | `░░░░░░░░` 0% |
-| [Design Data Structures](Design%20Data%20Structures) | 0 | 1 | 0 | **1** | `█░░░░░░░` 13% |
+| Topic | Easy | Medium | Hard | Total | Points | Tier | Mastery |
+| --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [Arrays](Arrays) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
+| [Strings](Strings) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Hashing](Hashing) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
+| [Two Pointers](Two%20Pointers) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Sliding Window](Sliding%20Window) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Sorting](Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Binary Search](Binary%20Search) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Linked List](Linked%20List) | 2 | 2 | 0 | **4** | 8 / 100 | Beginner | `█░░░░░░░` 8% |
+| [Stack](Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Queue](Queue) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Monotonic Stack](Monotonic%20Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Heap / Priority Queue](Heap%20and%20Priority%20Queue) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Recursion](Recursion) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Backtracking](Backtracking) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Trees](Trees) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Binary Search Trees](Binary%20Search%20Trees) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Trie](Trie) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Graphs](Graphs) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [BFS and DFS](BFS%20and%20DFS) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Topological Sorting](Topological%20Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Union Find / DSU](Union%20Find%20(DSU)) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Greedy](Greedy) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Dynamic Programming](Dynamic%20Programming) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Bit Manipulation](Bit%20Manipulation) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Math and Number Theory](Math%20and%20Number%20Theory) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
+| [Intervals](Intervals) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Matrix](Matrix) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Design Data Structures](Design%20Data%20Structures) | 0 | 1 | 0 | **1** | 3 / 100 | Beginner | `░░░░░░░░` 3% |
+
+## Specialized Tracks (Database, Bash / Shell, JavaScript)
+
+| Track | Easy | Medium | Hard | Solved / Pool | Points | Tier | Readiness |
+| --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [Database](Database) | 0 | 0 | 0 | **0** / 323 | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Bash / Shell](Bash%20and%20Shell) | 0 | 0 | 0 | **0** / 4 | 0 / 8 | Unexplored | `░░░░░░░░` 0% |
+| [JavaScript](JavaScript) | 0 | 0 | 0 | **0** / 67 | 0 / 65 | Unexplored | `░░░░░░░░` 0% |
 
 ## Recent Submissions
 

@@ -1,6 +1,6 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-04T13:50:54.437Z",
+  "updatedAt": "2026-12-04T17:51:54.749Z",
   "summary": {
     "totalSolved": 8,
     "easy": 5,
@@ -25,7 +25,7 @@
       "memory": "46.4 MB",
       "url": "https://leetcode.com/problems/two-sum/",
       "lastSyncedAt": "2026-12-01T11:32:12.527Z",
-      "versionsCount": 2
+      "versionsCount": 1
     },
     {
       "number": "9",
@@ -42,7 +42,7 @@
       "memory": "45.2 MB",
       "url": "https://leetcode.com/problems/palindrome-number/",
       "lastSyncedAt": "2026-12-01T11:34:09.963Z",
-      "versionsCount": 2
+      "versionsCount": 1
     },
     {
       "number": "13",
@@ -62,7 +62,7 @@
       "memory": "45.8 MB",
       "url": "https://leetcode.com/problems/roman-to-integer/",
       "lastSyncedAt": "2026-12-01T11:46:43.399Z",
-      "versionsCount": 2
+      "versionsCount": 1
     },
     {
       "number": "707",
@@ -81,7 +81,7 @@
       "memory": "46.3 MB",
       "url": "https://leetcode.com/problems/design-linked-list/",
       "lastSyncedAt": "2026-12-02T13:53:46.437Z",
-      "versionsCount": 2
+      "versionsCount": 1
     },
     {
       "number": "237",
@@ -98,7 +98,7 @@
       "memory": "44.9 MB",
       "url": "https://leetcode.com/problems/delete-node-in-a-linked-list/",
       "lastSyncedAt": "2026-12-03T07:09:45.331Z",
-      "versionsCount": 2
+      "versionsCount": 1
     },
     {
       "number": "1290",
@@ -117,7 +117,7 @@
       "memory": "42.4 MB",
       "url": "https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/",
       "lastSyncedAt": "2026-12-03T10:32:46.173Z",
-      "versionsCount": 3
+      "versionsCount": 2
     },
     {
       "number": "83",
