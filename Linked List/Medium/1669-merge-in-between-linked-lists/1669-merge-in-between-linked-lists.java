@@ -20,12 +20,11 @@ class Solution {
             temp2=temp2.next;
         }
         temp.next=list2;
-        ListNode temp3=list2;
-        while(temp3.next!=null){
-            temp3=temp3.next;
+        while(temp.next!=null){
+            temp=temp.next;
         }
-        temp3.next=temp2;
+        temp.next=temp2;
         //System.out.println(temp3.val);
-        return list1;
+        return list1;     
     }
 }
