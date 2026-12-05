@@ -1,13 +1,87 @@
 [
   {
-    "id": "1796392254434-pending",
-    "timestamp": "2026-12-04T13:50:54.431Z",
+    "id": "1796448411771-evl2g",
+    "timestamp": "2026-12-05T05:26:51.768Z",
     "level": "success",
     "action": "synced",
+    "slug": "merge-in-between-linked-lists",
+    "title": "Merge In Between Linked Lists",
+    "filePath": "Linked List/Medium/1669-merge-in-between-linked-lists/1669-merge-in-between-linked-lists.java",
+    "message": "Synced #1669 Merge In Between Linked Lists → Linked List/Medium/1669-merge-in-between-linked-lists/1669-merge-in-between-linked-lists.java"
+  },
+  {
+    "action": "scaffold-initialized",
+    "commitSha": "99eb40ba008cab70b659497b0d42d6c240f0db1d",
+    "id": "1796406932708-x6ssn",
+    "level": "success",
+    "message": "Initialized all 29 DSA topic folders (Easy/Medium/Hard) and README.md.",
+    "timestamp": "2026-12-04T17:55:32.708Z"
+  },
+  {
+    "action": "scaffold-initialized",
+    "commitSha": "46ac490a3b0c30ec0340ccae89fc8814a72923db",
+    "id": "1796406718602-9kxc9",
+    "level": "success",
+    "message": "Initialized all 29 DSA topic folders (Easy/Medium/Hard) and README.md.",
+    "timestamp": "2026-12-04T17:51:58.602Z"
+  },
+  {
+    "action": "cloud-restore",
+    "id": "1796406712864-uk1lj",
+    "level": "info",
+    "message": "Restored 15 record(s) from GitHub (state.json). Total synced: 9.",
+    "timestamp": "2026-12-04T17:51:52.864Z"
+  },
+  {
+    "action": "exact-duplicate",
+    "id": "1796406533527-pux21",
+    "level": "info",
+    "message": "Identical solution for this problem and language is already synced.",
     "slug": "insert-greatest-common-divisors-in-linked-list",
-    "title": "Insert Greatest Common Divisors in Linked List",
+    "timestamp": "2026-12-04T17:48:53.527Z",
+    "title": "Insert Greatest Common Divisors in Linked List"
+  },
+  {
+    "action": "cloud-restore",
+    "id": "1796402123173-n6r8n",
+    "level": "info",
+    "message": "Restored 15 record(s) from GitHub (state.json). Total synced: 9.",
+    "timestamp": "2026-12-04T16:35:23.173Z"
+  },
+  {
+    "action": "cloud-restore",
+    "id": "1796402101464-ydyss",
+    "level": "info",
+    "message": "Restored 15 record(s) from GitHub (state.json). Total synced: 9.",
+    "timestamp": "2026-12-04T16:35:01.464Z"
+  },
+  {
+    "action": "cloud-restore",
+    "id": "1796401460053-c88bd",
+    "level": "info",
+    "message": "Restored 15 record(s) from GitHub (state.json). Total synced: 9.",
+    "timestamp": "2026-12-04T16:24:20.053Z"
+  },
+  {
+    "action": "synced",
+    "commitSha": "a146250b4e7aea27b7c680d68fe1b844562100c1",
     "filePath": "Linked List/Medium/2807-insert-greatest-common-divisors-in-linked-list/2807-insert-greatest-common-divisors-in-linked-list.java",
-    "message": "Synced #2807 Insert Greatest Common Divisors in Linked List → Linked List/Medium/2807-insert-greatest-common-divisors-in-linked-list/2807-insert-greatest-common-divisors-in-linked-list.java"
+    "id": "1796392258563-1i7ez",
+    "level": "success",
+    "message": "Synced #2807 Insert Greatest Common Divisors in Linked List → Linked List/Medium/2807-insert-greatest-common-divisors-in-linked-list/2807-insert-greatest-common-divisors-in-linked-list.java",
+    "slug": "insert-greatest-common-divisors-in-linked-list",
+    "timestamp": "2026-12-04T13:50:58.563Z",
+    "title": "Insert Greatest Common Divisors in Linked List"
+  },
+  {
+    "action": "synced",
+    "filePath": "Linked List/Medium/2807-insert-greatest-common-divisors-in-linked-list/2807-insert-greatest-common-divisors-in-linked-list.java",
+    "id": "1796392254434-pending",
+    "level": "success",
+    "message": "Synced #2807 Insert Greatest Common Divisors in Linked List → Linked List/Medium/2807-insert-greatest-common-divisors-in-linked-list/2807-insert-greatest-common-divisors-in-linked-list.java",
+    "slug": "insert-greatest-common-divisors-in-linked-list",
+    "timestamp": "2026-12-04T13:50:54.431Z",
+    "title": "Insert Greatest Common Divisors in Linked List"
   },
   {
     "action": "cloud-restore",

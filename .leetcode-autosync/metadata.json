@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-04T17:55:29.182Z",
+  "updatedAt": "2026-12-05T05:26:51.776Z",
   "summary": {
-    "totalSolved": 8,
+    "totalSolved": 9,
     "easy": 5,
-    "medium": 3,
+    "medium": 4,
     "hard": 0
   },
   "problems": [
@@ -153,6 +153,23 @@
       "memory": "46.9 MB",
       "url": "https://leetcode.com/problems/insert-greatest-common-divisors-in-linked-list/",
       "lastSyncedAt": "2026-12-04T13:50:54.431Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "1669",
+      "slug": "merge-in-between-linked-lists",
+      "title": "Merge In Between Linked Lists",
+      "difficulty": "Medium",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Medium/1669-merge-in-between-linked-lists/1669-merge-in-between-linked-lists.java",
+      "runtime": "1 ms",
+      "memory": "49.1 MB",
+      "url": "https://leetcode.com/problems/merge-in-between-linked-lists/",
+      "lastSyncedAt": "2026-12-05T05:26:51.768Z",
       "versionsCount": 1
     }
   ]
