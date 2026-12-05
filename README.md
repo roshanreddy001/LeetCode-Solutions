@@ -6,15 +6,15 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **9** |
+| **Total Unique Solved** | **10** |
 | Easy | 5 |
-| Medium | 4 |
+| Medium | 5 |
 | Hard | 0 |
-| **Overall DSA Readiness** | **0.7%** |
+| **Overall DSA Readiness** | **0.8%** |
 | **DSA Topic Coverage** | **5 / 29** (17.2%) |
-| Synced Submissions | 11 |
+| Synced Submissions | 12 |
 
-Distribution: **Easy 56%** · **Medium 44%** · **Hard 0%**
+Distribution: **Easy 50%** · **Medium 50%** · **Hard 0%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -28,7 +28,7 @@ Distribution: **Easy 56%** · **Medium 44%** · **Hard 0%**
 | [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Sorting](Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Binary Search](Binary%20Search) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
-| [Linked List](Linked%20List) | 2 | 3 | 0 | **5** | 11 / 100 | Beginner | `█░░░░░░░` 11% |
+| [Linked List](Linked%20List) | 2 | 4 | 0 | **6** | 14 / 100 | Beginner | `█░░░░░░░` 14% |
 | [Stack](Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Queue](Queue) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Monotonic Stack](Monotonic%20Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
@@ -62,6 +62,7 @@ Distribution: **Easy 56%** · **Medium 44%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [2181. Merge Nodes in Between Zeros](https://leetcode.com/problems/merge-nodes-in-between-zeros/) | Medium | Linked List | Java | 4 ms / 224.6 MB | [Solution](Linked%20List/Medium/2181-merge-nodes-in-between-zeros/2181-merge-nodes-in-between-zeros.java) |
 | [1669. Merge In Between Linked Lists](https://leetcode.com/problems/merge-in-between-linked-lists/) | Medium | Linked List | Java | 1 ms / 48.6 MB | [Solution](Linked%20List/Medium/1669-merge-in-between-linked-lists/1669-merge-in-between-linked-lists.java) |
 | [2807. Insert Greatest Common Divisors in Linked List](https://leetcode.com/problems/insert-greatest-common-divisors-in-linked-list/) | Medium | Linked List | Java | 2 ms / 46.9 MB | [Solution](Linked%20List/Medium/2807-insert-greatest-common-divisors-in-linked-list/2807-insert-greatest-common-divisors-in-linked-list.java) |
 | [83. Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Easy | Linked List | Java | 1 ms / 45 MB | [Solution](Linked%20List/Easy/0083-remove-duplicates-from-sorted-list/0083-remove-duplicates-from-sorted-list.java) |

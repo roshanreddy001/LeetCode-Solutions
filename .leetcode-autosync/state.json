@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-05T05:34:51.554Z",
+  "updatedAt": "2026-12-05T10:07:17.100Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -342,6 +342,38 @@
       "syncedAt": "2026-12-05T05:32:31.757Z",
       "syncStatus": "synced",
       "commitSha": "b0036c68eca680764aa473534a7817d3be5ef418"
+    },
+    {
+      "id": "merge-nodes-in-between-zeros-java-1796465237096",
+      "submissionId": "2209902364",
+      "number": "2181",
+      "slug": "merge-nodes-in-between-zeros",
+      "title": "Merge Nodes in Between Zeros",
+      "difficulty": "Medium",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "rawTags": [
+        "Linked List",
+        "Simulation"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "45735a504bbed0a4e7f693500ebb999165dca356fd8b04382a1ddd696d561ebc",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Medium/2181-merge-nodes-in-between-zeros/2181-merge-nodes-in-between-zeros.java",
+      "runtime": "4 ms",
+      "runtimePercentile": 100,
+      "memory": "224.6 MB",
+      "memoryPercentile": 93.10850000000002,
+      "url": "https://leetcode.com/problems/merge-nodes-in-between-zeros/",
+      "submittedAt": "2026-12-05T10:07:13.440Z",
+      "syncedAt": "2026-12-05T10:07:17.096Z",
+      "syncStatus": "synced",
+      "commitSha": null
     }
   ],
   "revisions": {

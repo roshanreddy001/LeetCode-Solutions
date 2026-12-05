@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-05T05:34:51.555Z",
+  "updatedAt": "2026-12-05T10:07:17.105Z",
   "summary": {
-    "totalSolved": 9,
+    "totalSolved": 10,
     "easy": 5,
-    "medium": 4,
+    "medium": 5,
     "hard": 0
   },
   "problems": [
@@ -171,6 +171,25 @@
       "url": "https://leetcode.com/problems/merge-in-between-linked-lists/",
       "lastSyncedAt": "2026-12-05T05:32:31.757Z",
       "versionsCount": 2
+    },
+    {
+      "number": "2181",
+      "slug": "merge-nodes-in-between-zeros",
+      "title": "Merge Nodes in Between Zeros",
+      "difficulty": "Medium",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Medium/2181-merge-nodes-in-between-zeros/2181-merge-nodes-in-between-zeros.java",
+      "runtime": "4 ms",
+      "memory": "224.6 MB",
+      "url": "https://leetcode.com/problems/merge-nodes-in-between-zeros/",
+      "lastSyncedAt": "2026-12-05T10:07:17.096Z",
+      "versionsCount": 1
     }
   ]
 }
