@@ -6,15 +6,15 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **15** |
-| Easy | 9 |
+| **Total Unique Solved** | **16** |
+| Easy | 10 |
 | Medium | 6 |
 | Hard | 0 |
 | **Overall DSA Readiness** | **1.1%** |
-| **DSA Topic Coverage** | **7 / 29** (24.1%) |
-| Synced Submissions | 17 |
+| **DSA Topic Coverage** | **8 / 29** (27.6%) |
+| Synced Submissions | 18 |
 
-Distribution: **Easy 60%** · **Medium 40%** · **Hard 0%**
+Distribution: **Easy 63%** · **Medium 38%** · **Hard 0%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -24,7 +24,7 @@ Distribution: **Easy 60%** · **Medium 40%** · **Hard 0%**
 | [Strings](Strings) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Hashing](Hashing) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Two Pointers](Two%20Pointers) | 3 | 0 | 0 | **3** | 3 / 100 | Beginner | `░░░░░░░░` 3% |
-| [Sliding Window](Sliding%20Window) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Sliding Window](Sliding%20Window) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Sorting](Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Binary Search](Binary%20Search) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
@@ -62,6 +62,7 @@ Distribution: **Easy 60%** · **Medium 40%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [643. Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | Sliding Window | Java | 3 ms / 69.3 MB | [Solution](Sliding%20Window/Easy/0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.java) |
 | [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | Binary Search | Java | 13 ms / 42 MB | [Solution](Binary%20Search/Easy/0278-first-bad-version/0278-first-bad-version.java) |
 | [202. Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Two Pointers | Java | 14 ms / 43.4 MB | [Solution](Two%20Pointers/Easy/0202-happy-number/0202-happy-number.java) |
 | [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Two Pointers | Java | 0 ms / 43.9 MB | [Solution](Two%20Pointers/Easy/0088-merge-sorted-array/0088-merge-sorted-array.java) |

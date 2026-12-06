@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T06:28:52.821Z",
+  "updatedAt": "2026-12-06T06:28:57.231Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -543,6 +543,38 @@
       "url": "https://leetcode.com/problems/first-bad-version/",
       "submittedAt": "2026-07-25T04:18:47.000Z",
       "syncedAt": "2026-12-06T06:28:52.821Z",
+      "syncStatus": "synced",
+      "commitSha": "46226367a0c0febdbc905b537d741a1fbdfab451"
+    },
+    {
+      "id": "maximum-average-subarray-i-java-1796538537231",
+      "submissionId": "2023253514",
+      "number": "643",
+      "slug": "maximum-average-subarray-i",
+      "title": "Maximum Average Subarray I",
+      "difficulty": "Easy",
+      "primaryTopicId": "sliding-window",
+      "primaryTopicLabel": "Sliding Window",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Sliding Window"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "0acb439703a4f02e36282dfc2cbec5521ecc6682d6d890afad67beb2d375d87b",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Sliding Window/Easy/0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.java",
+      "runtime": "3 ms",
+      "runtimePercentile": null,
+      "memory": "69.3 MB",
+      "memoryPercentile": null,
+      "url": "https://leetcode.com/problems/maximum-average-subarray-i/",
+      "submittedAt": "2026-06-05T12:10:31.000Z",
+      "syncedAt": "2026-12-06T06:28:57.231Z",
       "syncStatus": "synced",
       "commitSha": null
     }

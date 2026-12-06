@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T06:28:52.821Z",
+  "updatedAt": "2026-12-06T06:28:57.232Z",
   "summary": {
-    "totalSolved": 15,
-    "easy": 9,
+    "totalSolved": 16,
+    "easy": 10,
     "medium": 6,
     "hard": 0
   },
@@ -288,6 +288,25 @@
       "memory": "42 MB",
       "url": "https://leetcode.com/problems/first-bad-version/",
       "lastSyncedAt": "2026-12-06T06:28:52.821Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "643",
+      "slug": "maximum-average-subarray-i",
+      "title": "Maximum Average Subarray I",
+      "difficulty": "Easy",
+      "primaryTopic": "Sliding Window",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Sliding Window/Easy/0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.java",
+      "runtime": "3 ms",
+      "memory": "69.3 MB",
+      "url": "https://leetcode.com/problems/maximum-average-subarray-i/",
+      "lastSyncedAt": "2026-12-06T06:28:57.231Z",
       "versionsCount": 1
     }
   ]
