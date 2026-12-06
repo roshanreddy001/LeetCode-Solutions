@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T06:29:01.279Z",
+  "updatedAt": "2026-12-06T06:29:05.838Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -609,6 +609,38 @@
       "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
       "submittedAt": "2026-06-05T02:49:27.000Z",
       "syncedAt": "2026-12-06T06:29:01.279Z",
+      "syncStatus": "synced",
+      "commitSha": "c0cbc4762c7f33a201e9d7c509542c2240a181d9"
+    },
+    {
+      "id": "find-minimum-in-rotated-sorted-array-java-1796538545838",
+      "submissionId": "1730113105",
+      "number": "153",
+      "slug": "find-minimum-in-rotated-sorted-array",
+      "title": "Find Minimum in Rotated Sorted Array",
+      "difficulty": "Medium",
+      "primaryTopicId": "binary-search",
+      "primaryTopicLabel": "Binary Search",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Binary Search"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "15fd8762372fce45d98f4e7ca7c981df37f4480642f6aca50b1ad5c5df75d834",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Binary Search/Medium/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.java",
+      "runtime": "0 ms",
+      "runtimePercentile": null,
+      "memory": "42.4 MB",
+      "memoryPercentile": null,
+      "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+      "submittedAt": "2025-08-10T12:53:52.000Z",
+      "syncedAt": "2026-12-06T06:29:05.838Z",
       "syncStatus": "synced",
       "commitSha": null
     }

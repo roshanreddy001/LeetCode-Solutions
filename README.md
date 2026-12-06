@@ -6,15 +6,15 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **17** |
+| **Total Unique Solved** | **18** |
 | Easy | 10 |
-| Medium | 7 |
+| Medium | 8 |
 | Hard | 0 |
-| **Overall DSA Readiness** | **1.2%** |
+| **Overall DSA Readiness** | **1.3%** |
 | **DSA Topic Coverage** | **8 / 29** (27.6%) |
-| Synced Submissions | 19 |
+| Synced Submissions | 20 |
 
-Distribution: **Easy 59%** · **Medium 41%** · **Hard 0%**
+Distribution: **Easy 56%** · **Medium 44%** · **Hard 0%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -27,7 +27,7 @@ Distribution: **Easy 59%** · **Medium 41%** · **Hard 0%**
 | [Sliding Window](Sliding%20Window) | 1 | 1 | 0 | **2** | 4 / 100 | Beginner | `░░░░░░░░` 4% |
 | [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Sorting](Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
-| [Binary Search](Binary%20Search) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
+| [Binary Search](Binary%20Search) | 1 | 1 | 0 | **2** | 4 / 100 | Beginner | `░░░░░░░░` 4% |
 | [Linked List](Linked%20List) | 2 | 5 | 0 | **7** | 17 / 100 | Beginner | `█░░░░░░░` 17% |
 | [Stack](Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Queue](Queue) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
@@ -62,6 +62,7 @@ Distribution: **Easy 59%** · **Medium 41%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | Binary Search | Java | 0 ms / 42.4 MB | [Solution](Binary%20Search/Medium/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.java) |
 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Sliding Window | Java | 5 ms / 45.4 MB | [Solution](Sliding%20Window/Medium/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java) |
 | [643. Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | Sliding Window | Java | 3 ms / 69.3 MB | [Solution](Sliding%20Window/Easy/0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.java) |
 | [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | Binary Search | Java | 13 ms / 42 MB | [Solution](Binary%20Search/Easy/0278-first-bad-version/0278-first-bad-version.java) |

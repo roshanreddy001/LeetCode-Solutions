@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T06:29:01.280Z",
+  "updatedAt": "2026-12-06T06:29:05.839Z",
   "summary": {
-    "totalSolved": 17,
+    "totalSolved": 18,
     "easy": 10,
-    "medium": 7,
+    "medium": 8,
     "hard": 0
   },
   "problems": [
@@ -327,6 +327,25 @@
       "memory": "45.4 MB",
       "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
       "lastSyncedAt": "2026-12-06T06:29:01.279Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "153",
+      "slug": "find-minimum-in-rotated-sorted-array",
+      "title": "Find Minimum in Rotated Sorted Array",
+      "difficulty": "Medium",
+      "primaryTopic": "Binary Search",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Binary Search/Medium/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.java",
+      "runtime": "0 ms",
+      "memory": "42.4 MB",
+      "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+      "lastSyncedAt": "2026-12-06T06:29:05.838Z",
       "versionsCount": 1
     }
   ]

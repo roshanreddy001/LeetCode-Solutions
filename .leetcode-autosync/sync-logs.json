@@ -1,13 +1,24 @@
 [
   {
-    "id": "1796538541279-a90di",
-    "timestamp": "2026-12-06T06:29:01.279Z",
+    "id": "1796538545838-s2clc",
+    "timestamp": "2026-12-06T06:29:05.838Z",
     "level": "success",
     "action": "synced",
-    "slug": "longest-substring-without-repeating-characters",
-    "title": "Longest Substring Without Repeating Characters",
+    "slug": "find-minimum-in-rotated-sorted-array",
+    "title": "Find Minimum in Rotated Sorted Array",
+    "filePath": "Binary Search/Medium/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.java",
+    "message": "Synced #153 Find Minimum in Rotated Sorted Array → Binary Search/Medium/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.java"
+  },
+  {
+    "action": "synced",
+    "commitSha": "c0cbc4762c7f33a201e9d7c509542c2240a181d9",
     "filePath": "Sliding Window/Medium/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java",
-    "message": "Synced #3 Longest Substring Without Repeating Characters → Sliding Window/Medium/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java"
+    "id": "1796538541279-a90di",
+    "level": "success",
+    "message": "Synced #3 Longest Substring Without Repeating Characters → Sliding Window/Medium/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java",
+    "slug": "longest-substring-without-repeating-characters",
+    "timestamp": "2026-12-06T06:29:01.279Z",
+    "title": "Longest Substring Without Repeating Characters"
   },
   {
     "action": "synced",
