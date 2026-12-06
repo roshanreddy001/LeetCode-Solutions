@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-05T10:07:17.105Z",
+  "updatedAt": "2026-12-06T03:12:25.098Z",
   "summary": {
-    "totalSolved": 10,
+    "totalSolved": 11,
     "easy": 5,
-    "medium": 5,
+    "medium": 6,
     "hard": 0
   },
   "problems": [
@@ -189,6 +189,26 @@
       "memory": "224.6 MB",
       "url": "https://leetcode.com/problems/merge-nodes-in-between-zeros/",
       "lastSyncedAt": "2026-12-05T10:07:17.096Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "3217",
+      "slug": "delete-nodes-from-linked-list-present-in-array",
+      "title": "Delete Nodes From Linked List Present in Array",
+      "difficulty": "Medium",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Hashing",
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Medium/3217-delete-nodes-from-linked-list-present-in-array/3217-delete-nodes-from-linked-list-present-in-array.java",
+      "runtime": "30 ms",
+      "memory": "177.4 MB",
+      "url": "https://leetcode.com/problems/delete-nodes-from-linked-list-present-in-array/",
+      "lastSyncedAt": "2026-12-06T03:12:25.086Z",
       "versionsCount": 1
     }
   ]

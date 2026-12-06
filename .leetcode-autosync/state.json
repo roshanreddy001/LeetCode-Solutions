@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-05T10:07:17.100Z",
+  "updatedAt": "2026-12-06T03:12:25.093Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -372,6 +372,40 @@
       "url": "https://leetcode.com/problems/merge-nodes-in-between-zeros/",
       "submittedAt": "2026-12-05T10:07:13.440Z",
       "syncedAt": "2026-12-05T10:07:17.096Z",
+      "syncStatus": "synced",
+      "commitSha": "970eddeb22e5746fc014e7c7c5a88c82fde09b3b"
+    },
+    {
+      "id": "delete-nodes-from-linked-list-present-in-array-java-1796526745086",
+      "submissionId": "2210454858",
+      "number": "3217",
+      "slug": "delete-nodes-from-linked-list-present-in-array",
+      "title": "Delete Nodes From Linked List Present in Array",
+      "difficulty": "Medium",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Hashing",
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Hash Table",
+        "Linked List"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "f320066ae8cea330a51e4402a973e4867305632c808eace64e8bb844e0e9c4b8",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Medium/3217-delete-nodes-from-linked-list-present-in-array/3217-delete-nodes-from-linked-list-present-in-array.java",
+      "runtime": "30 ms",
+      "runtimePercentile": 5.793800000000019,
+      "memory": "177.4 MB",
+      "memoryPercentile": 69.29270000000014,
+      "url": "https://leetcode.com/problems/delete-nodes-from-linked-list-present-in-array/",
+      "submittedAt": "2026-12-06T03:12:21.521Z",
+      "syncedAt": "2026-12-06T03:12:25.086Z",
       "syncStatus": "synced",
       "commitSha": null
     }

@@ -1,13 +1,31 @@
 [
   {
-    "id": "1796465237100-ye6bc",
-    "timestamp": "2026-12-05T10:07:17.096Z",
+    "id": "1796526745091-3uv9q",
+    "timestamp": "2026-12-06T03:12:25.086Z",
     "level": "success",
     "action": "synced",
-    "slug": "merge-nodes-in-between-zeros",
-    "title": "Merge Nodes in Between Zeros",
+    "slug": "delete-nodes-from-linked-list-present-in-array",
+    "title": "Delete Nodes From Linked List Present in Array",
+    "filePath": "Linked List/Medium/3217-delete-nodes-from-linked-list-present-in-array/3217-delete-nodes-from-linked-list-present-in-array.java",
+    "message": "Synced #3217 Delete Nodes From Linked List Present in Array → Linked List/Medium/3217-delete-nodes-from-linked-list-present-in-array/3217-delete-nodes-from-linked-list-present-in-array.java"
+  },
+  {
+    "action": "cloud-restore",
+    "id": "1796467370324-86711",
+    "level": "info",
+    "message": "Restored 12 record(s) from GitHub (state.json). Total synced: 12.",
+    "timestamp": "2026-12-05T10:42:50.324Z"
+  },
+  {
+    "action": "synced",
+    "commitSha": "970eddeb22e5746fc014e7c7c5a88c82fde09b3b",
     "filePath": "Linked List/Medium/2181-merge-nodes-in-between-zeros/2181-merge-nodes-in-between-zeros.java",
-    "message": "Synced #2181 Merge Nodes in Between Zeros → Linked List/Medium/2181-merge-nodes-in-between-zeros/2181-merge-nodes-in-between-zeros.java"
+    "id": "1796465237100-ye6bc",
+    "level": "success",
+    "message": "Synced #2181 Merge Nodes in Between Zeros → Linked List/Medium/2181-merge-nodes-in-between-zeros/2181-merge-nodes-in-between-zeros.java",
+    "slug": "merge-nodes-in-between-zeros",
+    "timestamp": "2026-12-05T10:07:17.096Z",
+    "title": "Merge Nodes in Between Zeros"
   },
   {
     "action": "cloud-backup",
