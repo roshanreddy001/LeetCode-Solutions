@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T06:28:48.742Z",
+  "updatedAt": "2026-12-06T06:28:52.821Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -513,6 +513,36 @@
       "url": "https://leetcode.com/problems/happy-number/",
       "submittedAt": "2026-07-31T06:11:47.000Z",
       "syncedAt": "2026-12-06T06:28:48.742Z",
+      "syncStatus": "synced",
+      "commitSha": "8048e2316d1a91dd4afdd9b83fdf0d96685af4e8"
+    },
+    {
+      "id": "first-bad-version-java-1796538532821",
+      "submissionId": "2080226809",
+      "number": "278",
+      "slug": "first-bad-version",
+      "title": "First Bad Version",
+      "difficulty": "Easy",
+      "primaryTopicId": "binary-search",
+      "primaryTopicLabel": "Binary Search",
+      "secondaryTopics": [],
+      "rawTags": [
+        "Binary Search",
+        "Interactive"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "0abe7885cf413856066202dbc7f3f9e1b7d6ea5d90e4f388a70232f834fe321e",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Binary Search/Easy/0278-first-bad-version/0278-first-bad-version.java",
+      "runtime": "13 ms",
+      "runtimePercentile": null,
+      "memory": "42 MB",
+      "memoryPercentile": null,
+      "url": "https://leetcode.com/problems/first-bad-version/",
+      "submittedAt": "2026-07-25T04:18:47.000Z",
+      "syncedAt": "2026-12-06T06:28:52.821Z",
       "syncStatus": "synced",
       "commitSha": null
     }

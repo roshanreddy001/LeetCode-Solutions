@@ -6,15 +6,15 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **14** |
-| Easy | 8 |
+| **Total Unique Solved** | **15** |
+| Easy | 9 |
 | Medium | 6 |
 | Hard | 0 |
-| **Overall DSA Readiness** | **1%** |
-| **DSA Topic Coverage** | **6 / 29** (20.7%) |
-| Synced Submissions | 16 |
+| **Overall DSA Readiness** | **1.1%** |
+| **DSA Topic Coverage** | **7 / 29** (24.1%) |
+| Synced Submissions | 17 |
 
-Distribution: **Easy 57%** · **Medium 43%** · **Hard 0%**
+Distribution: **Easy 60%** · **Medium 40%** · **Hard 0%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -27,7 +27,7 @@ Distribution: **Easy 57%** · **Medium 43%** · **Hard 0%**
 | [Sliding Window](Sliding%20Window) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Sorting](Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
-| [Binary Search](Binary%20Search) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Binary Search](Binary%20Search) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Linked List](Linked%20List) | 2 | 5 | 0 | **7** | 17 / 100 | Beginner | `█░░░░░░░` 17% |
 | [Stack](Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Queue](Queue) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
@@ -62,6 +62,7 @@ Distribution: **Easy 57%** · **Medium 43%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | Binary Search | Java | 13 ms / 42 MB | [Solution](Binary%20Search/Easy/0278-first-bad-version/0278-first-bad-version.java) |
 | [202. Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Two Pointers | Java | 14 ms / 43.4 MB | [Solution](Two%20Pointers/Easy/0202-happy-number/0202-happy-number.java) |
 | [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Two Pointers | Java | 0 ms / 43.9 MB | [Solution](Two%20Pointers/Easy/0088-merge-sorted-array/0088-merge-sorted-array.java) |
 | [349. Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Two Pointers | Java | 3 ms / 45.3 MB | [Solution](Two%20Pointers/Easy/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java) |

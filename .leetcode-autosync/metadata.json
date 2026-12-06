@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T06:28:48.743Z",
+  "updatedAt": "2026-12-06T06:28:52.821Z",
   "summary": {
-    "totalSolved": 14,
-    "easy": 8,
+    "totalSolved": 15,
+    "easy": 9,
     "medium": 6,
     "hard": 0
   },
@@ -271,6 +271,23 @@
       "memory": "43.4 MB",
       "url": "https://leetcode.com/problems/happy-number/",
       "lastSyncedAt": "2026-12-06T06:28:48.742Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "278",
+      "slug": "first-bad-version",
+      "title": "First Bad Version",
+      "difficulty": "Easy",
+      "primaryTopic": "Binary Search",
+      "secondaryTopics": [],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Binary Search/Easy/0278-first-bad-version/0278-first-bad-version.java",
+      "runtime": "13 ms",
+      "memory": "42 MB",
+      "url": "https://leetcode.com/problems/first-bad-version/",
+      "lastSyncedAt": "2026-12-06T06:28:52.821Z",
       "versionsCount": 1
     }
   ]
