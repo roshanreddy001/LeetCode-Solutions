@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T06:29:05.838Z",
+  "updatedAt": "2026-12-06T06:29:11.263Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -641,6 +641,38 @@
       "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
       "submittedAt": "2025-08-10T12:53:52.000Z",
       "syncedAt": "2026-12-06T06:29:05.838Z",
+      "syncStatus": "synced",
+      "commitSha": "548205f7e9017fc64565cb11398e1ad70fd27b81"
+    },
+    {
+      "id": "search-in-rotated-sorted-array-java-1796538551263",
+      "submissionId": "1730018003",
+      "number": "33",
+      "slug": "search-in-rotated-sorted-array",
+      "title": "Search in Rotated Sorted Array",
+      "difficulty": "Medium",
+      "primaryTopicId": "binary-search",
+      "primaryTopicLabel": "Binary Search",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Binary Search"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "0b81cd4ebbe055b975b98d4038f0972355c4891567ad1ebe12be0e9fbf804eba",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Binary Search/Medium/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java",
+      "runtime": "0 ms",
+      "runtimePercentile": null,
+      "memory": "42.9 MB",
+      "memoryPercentile": null,
+      "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+      "submittedAt": "2025-08-10T11:05:18.000Z",
+      "syncedAt": "2026-12-06T06:29:11.263Z",
       "syncStatus": "synced",
       "commitSha": null
     }

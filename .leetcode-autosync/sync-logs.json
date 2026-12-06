@@ -1,13 +1,24 @@
 [
   {
-    "id": "1796538545838-s2clc",
-    "timestamp": "2026-12-06T06:29:05.838Z",
+    "id": "1796538551263-xo4s3",
+    "timestamp": "2026-12-06T06:29:11.263Z",
     "level": "success",
     "action": "synced",
-    "slug": "find-minimum-in-rotated-sorted-array",
-    "title": "Find Minimum in Rotated Sorted Array",
+    "slug": "search-in-rotated-sorted-array",
+    "title": "Search in Rotated Sorted Array",
+    "filePath": "Binary Search/Medium/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java",
+    "message": "Synced #33 Search in Rotated Sorted Array → Binary Search/Medium/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java"
+  },
+  {
+    "action": "synced",
+    "commitSha": "548205f7e9017fc64565cb11398e1ad70fd27b81",
     "filePath": "Binary Search/Medium/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.java",
-    "message": "Synced #153 Find Minimum in Rotated Sorted Array → Binary Search/Medium/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.java"
+    "id": "1796538545838-s2clc",
+    "level": "success",
+    "message": "Synced #153 Find Minimum in Rotated Sorted Array → Binary Search/Medium/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.java",
+    "slug": "find-minimum-in-rotated-sorted-array",
+    "timestamp": "2026-12-06T06:29:05.838Z",
+    "title": "Find Minimum in Rotated Sorted Array"
   },
   {
     "action": "synced",

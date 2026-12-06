@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T06:29:05.839Z",
+  "updatedAt": "2026-12-06T06:29:11.263Z",
   "summary": {
-    "totalSolved": 18,
+    "totalSolved": 19,
     "easy": 10,
-    "medium": 8,
+    "medium": 9,
     "hard": 0
   },
   "problems": [
@@ -346,6 +346,25 @@
       "memory": "42.4 MB",
       "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
       "lastSyncedAt": "2026-12-06T06:29:05.838Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "33",
+      "slug": "search-in-rotated-sorted-array",
+      "title": "Search in Rotated Sorted Array",
+      "difficulty": "Medium",
+      "primaryTopic": "Binary Search",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Binary Search/Medium/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java",
+      "runtime": "0 ms",
+      "memory": "42.9 MB",
+      "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+      "lastSyncedAt": "2026-12-06T06:29:11.263Z",
       "versionsCount": 1
     }
   ]
