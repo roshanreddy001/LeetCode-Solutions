@@ -1,13 +1,24 @@
 [
   {
-    "id": "1796538551263-xo4s3",
-    "timestamp": "2026-12-06T06:29:11.263Z",
+    "id": "1796538556076-h0r6u",
+    "timestamp": "2026-12-06T06:29:16.075Z",
     "level": "success",
     "action": "synced",
-    "slug": "search-in-rotated-sorted-array",
-    "title": "Search in Rotated Sorted Array",
+    "slug": "search-insert-position",
+    "title": "Search Insert Position",
+    "filePath": "Binary Search/Easy/0035-search-insert-position/0035-search-insert-position.java",
+    "message": "Synced #35 Search Insert Position → Binary Search/Easy/0035-search-insert-position/0035-search-insert-position.java"
+  },
+  {
+    "action": "synced",
+    "commitSha": "3b87ef6a3a433f04c77ae2e97abc3607b90f68f3",
     "filePath": "Binary Search/Medium/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java",
-    "message": "Synced #33 Search in Rotated Sorted Array → Binary Search/Medium/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java"
+    "id": "1796538551263-xo4s3",
+    "level": "success",
+    "message": "Synced #33 Search in Rotated Sorted Array → Binary Search/Medium/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java",
+    "slug": "search-in-rotated-sorted-array",
+    "timestamp": "2026-12-06T06:29:11.263Z",
+    "title": "Search in Rotated Sorted Array"
   },
   {
     "action": "synced",

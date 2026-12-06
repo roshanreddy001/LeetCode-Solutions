@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T06:29:11.263Z",
+  "updatedAt": "2026-12-06T06:29:16.076Z",
   "summary": {
-    "totalSolved": 19,
-    "easy": 10,
+    "totalSolved": 20,
+    "easy": 11,
     "medium": 9,
     "hard": 0
   },
@@ -365,6 +365,25 @@
       "memory": "42.9 MB",
       "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
       "lastSyncedAt": "2026-12-06T06:29:11.263Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "35",
+      "slug": "search-insert-position",
+      "title": "Search Insert Position",
+      "difficulty": "Easy",
+      "primaryTopic": "Binary Search",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Binary Search/Easy/0035-search-insert-position/0035-search-insert-position.java",
+      "runtime": "0 ms",
+      "memory": "42.8 MB",
+      "url": "https://leetcode.com/problems/search-insert-position/",
+      "lastSyncedAt": "2026-12-06T06:29:16.075Z",
       "versionsCount": 1
     }
   ]

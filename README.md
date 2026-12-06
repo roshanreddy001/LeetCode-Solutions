@@ -6,15 +6,15 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **19** |
-| Easy | 10 |
+| **Total Unique Solved** | **20** |
+| Easy | 11 |
 | Medium | 9 |
 | Hard | 0 |
 | **Overall DSA Readiness** | **1.5%** |
 | **DSA Topic Coverage** | **8 / 29** (27.6%) |
-| Synced Submissions | 21 |
+| Synced Submissions | 22 |
 
-Distribution: **Easy 53%** · **Medium 47%** · **Hard 0%**
+Distribution: **Easy 55%** · **Medium 45%** · **Hard 0%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -27,7 +27,7 @@ Distribution: **Easy 53%** · **Medium 47%** · **Hard 0%**
 | [Sliding Window](Sliding%20Window) | 1 | 1 | 0 | **2** | 4 / 100 | Beginner | `░░░░░░░░` 4% |
 | [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Sorting](Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
-| [Binary Search](Binary%20Search) | 1 | 2 | 0 | **3** | 7 / 100 | Beginner | `█░░░░░░░` 7% |
+| [Binary Search](Binary%20Search) | 2 | 2 | 0 | **4** | 8 / 100 | Beginner | `█░░░░░░░` 8% |
 | [Linked List](Linked%20List) | 2 | 5 | 0 | **7** | 17 / 100 | Beginner | `█░░░░░░░` 17% |
 | [Stack](Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Queue](Queue) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
@@ -62,6 +62,7 @@ Distribution: **Easy 53%** · **Medium 47%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Binary Search | Java | 0 ms / 42.8 MB | [Solution](Binary%20Search/Easy/0035-search-insert-position/0035-search-insert-position.java) |
 | [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | Binary Search | Java | 0 ms / 42.9 MB | [Solution](Binary%20Search/Medium/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java) |
 | [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | Binary Search | Java | 0 ms / 42.4 MB | [Solution](Binary%20Search/Medium/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.java) |
 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Sliding Window | Java | 5 ms / 45.4 MB | [Solution](Sliding%20Window/Medium/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java) |
