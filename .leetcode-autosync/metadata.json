@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T06:28:57.232Z",
+  "updatedAt": "2026-12-06T06:29:01.280Z",
   "summary": {
-    "totalSolved": 16,
+    "totalSolved": 17,
     "easy": 10,
-    "medium": 6,
+    "medium": 7,
     "hard": 0
   },
   "problems": [
@@ -307,6 +307,26 @@
       "memory": "69.3 MB",
       "url": "https://leetcode.com/problems/maximum-average-subarray-i/",
       "lastSyncedAt": "2026-12-06T06:28:57.231Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "3",
+      "slug": "longest-substring-without-repeating-characters",
+      "title": "Longest Substring Without Repeating Characters",
+      "difficulty": "Medium",
+      "primaryTopic": "Sliding Window",
+      "secondaryTopics": [
+        "Hashing",
+        "Strings"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Sliding Window/Medium/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java",
+      "runtime": "5 ms",
+      "memory": "45.4 MB",
+      "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+      "lastSyncedAt": "2026-12-06T06:29:01.279Z",
       "versionsCount": 1
     }
   ]

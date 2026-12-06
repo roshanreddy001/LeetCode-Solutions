@@ -1,13 +1,24 @@
 [
   {
-    "id": "1796538537231-tw814",
-    "timestamp": "2026-12-06T06:28:57.231Z",
+    "id": "1796538541279-a90di",
+    "timestamp": "2026-12-06T06:29:01.279Z",
     "level": "success",
     "action": "synced",
-    "slug": "maximum-average-subarray-i",
-    "title": "Maximum Average Subarray I",
+    "slug": "longest-substring-without-repeating-characters",
+    "title": "Longest Substring Without Repeating Characters",
+    "filePath": "Sliding Window/Medium/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java",
+    "message": "Synced #3 Longest Substring Without Repeating Characters → Sliding Window/Medium/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java"
+  },
+  {
+    "action": "synced",
+    "commitSha": "c0411702da677290f6d53b12fbb66bf8054cc089",
     "filePath": "Sliding Window/Easy/0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.java",
-    "message": "Synced #643 Maximum Average Subarray I → Sliding Window/Easy/0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.java"
+    "id": "1796538537231-tw814",
+    "level": "success",
+    "message": "Synced #643 Maximum Average Subarray I → Sliding Window/Easy/0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.java",
+    "slug": "maximum-average-subarray-i",
+    "timestamp": "2026-12-06T06:28:57.231Z",
+    "title": "Maximum Average Subarray I"
   },
   {
     "action": "synced",

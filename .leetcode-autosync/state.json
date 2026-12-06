@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T06:28:57.231Z",
+  "updatedAt": "2026-12-06T06:29:01.279Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -575,6 +575,40 @@
       "url": "https://leetcode.com/problems/maximum-average-subarray-i/",
       "submittedAt": "2026-06-05T12:10:31.000Z",
       "syncedAt": "2026-12-06T06:28:57.231Z",
+      "syncStatus": "synced",
+      "commitSha": "c0411702da677290f6d53b12fbb66bf8054cc089"
+    },
+    {
+      "id": "longest-substring-without-repeating-characters-java-1796538541279",
+      "submissionId": "2022798982",
+      "number": "3",
+      "slug": "longest-substring-without-repeating-characters",
+      "title": "Longest Substring Without Repeating Characters",
+      "difficulty": "Medium",
+      "primaryTopicId": "sliding-window",
+      "primaryTopicLabel": "Sliding Window",
+      "secondaryTopics": [
+        "Hashing",
+        "Strings"
+      ],
+      "rawTags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "7b4e79667d4eb73e54ca089f4745b90f71b28862d01c2909ef4d3c3d76fcdfda",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Sliding Window/Medium/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java",
+      "runtime": "5 ms",
+      "runtimePercentile": null,
+      "memory": "45.4 MB",
+      "memoryPercentile": null,
+      "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+      "submittedAt": "2026-06-05T02:49:27.000Z",
+      "syncedAt": "2026-12-06T06:29:01.279Z",
       "syncStatus": "synced",
       "commitSha": null
     }
