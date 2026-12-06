@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T03:12:25.093Z",
+  "updatedAt": "2026-12-06T06:28:39.322Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -406,6 +406,44 @@
       "url": "https://leetcode.com/problems/delete-nodes-from-linked-list-present-in-array/",
       "submittedAt": "2026-12-06T03:12:21.521Z",
       "syncedAt": "2026-12-06T03:12:25.086Z",
+      "syncStatus": "synced",
+      "commitSha": "d011eb97930ef61ce442fc068010a02d40848959"
+    },
+    {
+      "id": "intersection-of-two-arrays-java-1796538519320",
+      "submissionId": "2093476300",
+      "number": "349",
+      "slug": "intersection-of-two-arrays",
+      "title": "Intersection of Two Arrays",
+      "difficulty": "Easy",
+      "primaryTopicId": "two-pointers",
+      "primaryTopicLabel": "Two Pointers",
+      "secondaryTopics": [
+        "Binary Search",
+        "Sorting",
+        "Hashing",
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Hash Table",
+        "Two Pointers",
+        "Binary Search",
+        "Sorting"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "e444f107c3abb4f59f6be91e178436225deda7f94d568bea18e23bed108b8a2d",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Two Pointers/Easy/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java",
+      "runtime": "3 ms",
+      "runtimePercentile": null,
+      "memory": "45.3 MB",
+      "memoryPercentile": null,
+      "url": "https://leetcode.com/problems/intersection-of-two-arrays/",
+      "submittedAt": "2026-08-04T05:27:18.000Z",
+      "syncedAt": "2026-12-06T06:28:39.320Z",
       "syncStatus": "synced",
       "commitSha": null
     }

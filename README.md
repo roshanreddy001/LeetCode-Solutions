@@ -6,15 +6,15 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **11** |
-| Easy | 5 |
+| **Total Unique Solved** | **12** |
+| Easy | 6 |
 | Medium | 6 |
 | Hard | 0 |
 | **Overall DSA Readiness** | **0.9%** |
-| **DSA Topic Coverage** | **5 / 29** (17.2%) |
-| Synced Submissions | 13 |
+| **DSA Topic Coverage** | **6 / 29** (20.7%) |
+| Synced Submissions | 14 |
 
-Distribution: **Easy 45%** · **Medium 55%** · **Hard 0%**
+Distribution: **Easy 50%** · **Medium 50%** · **Hard 0%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -23,7 +23,7 @@ Distribution: **Easy 45%** · **Medium 55%** · **Hard 0%**
 | [Arrays](Arrays) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Strings](Strings) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Hashing](Hashing) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
-| [Two Pointers](Two%20Pointers) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Two Pointers](Two%20Pointers) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Sliding Window](Sliding%20Window) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Sorting](Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
@@ -62,6 +62,7 @@ Distribution: **Easy 45%** · **Medium 55%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [349. Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Two Pointers | Java | 3 ms / 45.3 MB | [Solution](Two%20Pointers/Easy/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java) |
 | [3217. Delete Nodes From Linked List Present in Array](https://leetcode.com/problems/delete-nodes-from-linked-list-present-in-array/) | Medium | Linked List | Java | 30 ms / 177.4 MB | [Solution](Linked%20List/Medium/3217-delete-nodes-from-linked-list-present-in-array/3217-delete-nodes-from-linked-list-present-in-array.java) |
 | [2181. Merge Nodes in Between Zeros](https://leetcode.com/problems/merge-nodes-in-between-zeros/) | Medium | Linked List | Java | 4 ms / 224.6 MB | [Solution](Linked%20List/Medium/2181-merge-nodes-in-between-zeros/2181-merge-nodes-in-between-zeros.java) |
 | [1669. Merge In Between Linked Lists](https://leetcode.com/problems/merge-in-between-linked-lists/) | Medium | Linked List | Java | 1 ms / 48.6 MB | [Solution](Linked%20List/Medium/1669-merge-in-between-linked-lists/1669-merge-in-between-linked-lists.java) |

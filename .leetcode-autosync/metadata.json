@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T03:12:25.098Z",
+  "updatedAt": "2026-12-06T06:28:39.323Z",
   "summary": {
-    "totalSolved": 11,
-    "easy": 5,
+    "totalSolved": 12,
+    "easy": 6,
     "medium": 6,
     "hard": 0
   },
@@ -209,6 +209,28 @@
       "memory": "177.4 MB",
       "url": "https://leetcode.com/problems/delete-nodes-from-linked-list-present-in-array/",
       "lastSyncedAt": "2026-12-06T03:12:25.086Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "349",
+      "slug": "intersection-of-two-arrays",
+      "title": "Intersection of Two Arrays",
+      "difficulty": "Easy",
+      "primaryTopic": "Two Pointers",
+      "secondaryTopics": [
+        "Binary Search",
+        "Sorting",
+        "Hashing",
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Two Pointers/Easy/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java",
+      "runtime": "3 ms",
+      "memory": "45.3 MB",
+      "url": "https://leetcode.com/problems/intersection-of-two-arrays/",
+      "lastSyncedAt": "2026-12-06T06:28:39.320Z",
       "versionsCount": 1
     }
   ]
