@@ -6,15 +6,15 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **20** |
-| Easy | 11 |
+| **Total Unique Solved** | **21** |
+| Easy | 12 |
 | Medium | 9 |
 | Hard | 0 |
 | **Overall DSA Readiness** | **1.5%** |
 | **DSA Topic Coverage** | **8 / 29** (27.6%) |
-| Synced Submissions | 22 |
+| Synced Submissions | 23 |
 
-Distribution: **Easy 55%** · **Medium 45%** · **Hard 0%**
+Distribution: **Easy 57%** · **Medium 43%** · **Hard 0%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -45,7 +45,7 @@ Distribution: **Easy 55%** · **Medium 45%** · **Hard 0%**
 | [Greedy](Greedy) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Dynamic Programming](Dynamic%20Programming) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Bit Manipulation](Bit%20Manipulation) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
-| [Math and Number Theory](Math%20and%20Number%20Theory) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
+| [Math and Number Theory](Math%20and%20Number%20Theory) | 2 | 0 | 0 | **2** | 2 / 100 | Beginner | `░░░░░░░░` 2% |
 | [Intervals](Intervals) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Matrix](Matrix) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Design Data Structures](Design%20Data%20Structures) | 0 | 1 | 0 | **1** | 3 / 100 | Beginner | `░░░░░░░░` 3% |
@@ -62,6 +62,7 @@ Distribution: **Easy 55%** · **Medium 45%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [1281. Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | Math and Number Theory | C++ | 0 ms / 7.9 MB | [Solution](Math%20and%20Number%20Theory/Easy/1281-subtract-the-product-and-sum-of-digits-of-an-integer/1281-subtract-the-product-and-sum-of-digits-of-an-integer.cpp) |
 | [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Binary Search | Java | 0 ms / 42.8 MB | [Solution](Binary%20Search/Easy/0035-search-insert-position/0035-search-insert-position.java) |
 | [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | Binary Search | Java | 0 ms / 42.9 MB | [Solution](Binary%20Search/Medium/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java) |
 | [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | Binary Search | Java | 0 ms / 42.4 MB | [Solution](Binary%20Search/Medium/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.java) |

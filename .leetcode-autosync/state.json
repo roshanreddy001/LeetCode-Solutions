@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T06:29:16.076Z",
+  "updatedAt": "2026-12-06T06:29:20.284Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -705,6 +705,35 @@
       "url": "https://leetcode.com/problems/search-insert-position/",
       "submittedAt": "2025-08-10T09:30:13.000Z",
       "syncedAt": "2026-12-06T06:29:16.075Z",
+      "syncStatus": "synced",
+      "commitSha": "6cbc3a7ff25ce503f668f9acc9ab169d316f6d6a"
+    },
+    {
+      "id": "subtract-the-product-and-sum-of-digits-of-an-integer-cpp-1796538560284",
+      "submissionId": "1724562537",
+      "number": "1281",
+      "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+      "title": "Subtract the Product and Sum of Digits of an Integer",
+      "difficulty": "Easy",
+      "primaryTopicId": "math-and-number-theory",
+      "primaryTopicLabel": "Math and Number Theory",
+      "secondaryTopics": [],
+      "rawTags": [
+        "Math"
+      ],
+      "language": "cpp",
+      "languageLabel": "C++",
+      "codeHash": "3e8897fda7576f22d9126a7ea0f3059927a8d2b25d80df30cc94b2b13a680285",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Math and Number Theory/Easy/1281-subtract-the-product-and-sum-of-digits-of-an-integer/1281-subtract-the-product-and-sum-of-digits-of-an-integer.cpp",
+      "runtime": "0 ms",
+      "runtimePercentile": null,
+      "memory": "7.9 MB",
+      "memoryPercentile": null,
+      "url": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/",
+      "submittedAt": "2025-08-05T15:39:54.000Z",
+      "syncedAt": "2026-12-06T06:29:20.284Z",
       "syncStatus": "synced",
       "commitSha": null
     }

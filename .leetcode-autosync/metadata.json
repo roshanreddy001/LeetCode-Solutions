@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T06:29:16.076Z",
+  "updatedAt": "2026-12-06T06:29:20.284Z",
   "summary": {
-    "totalSolved": 20,
-    "easy": 11,
+    "totalSolved": 21,
+    "easy": 12,
     "medium": 9,
     "hard": 0
   },
@@ -384,6 +384,23 @@
       "memory": "42.8 MB",
       "url": "https://leetcode.com/problems/search-insert-position/",
       "lastSyncedAt": "2026-12-06T06:29:16.075Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "1281",
+      "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+      "title": "Subtract the Product and Sum of Digits of an Integer",
+      "difficulty": "Easy",
+      "primaryTopic": "Math and Number Theory",
+      "secondaryTopics": [],
+      "languages": [
+        "C++"
+      ],
+      "filePath": "Math and Number Theory/Easy/1281-subtract-the-product-and-sum-of-digits-of-an-integer/1281-subtract-the-product-and-sum-of-digits-of-an-integer.cpp",
+      "runtime": "0 ms",
+      "memory": "7.9 MB",
+      "url": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/",
+      "lastSyncedAt": "2026-12-06T06:29:20.284Z",
       "versionsCount": 1
     }
   ]

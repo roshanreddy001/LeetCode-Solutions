@@ -1,13 +1,24 @@
 [
   {
-    "id": "1796538556076-h0r6u",
-    "timestamp": "2026-12-06T06:29:16.075Z",
+    "id": "1796538560284-hdl49",
+    "timestamp": "2026-12-06T06:29:20.284Z",
     "level": "success",
     "action": "synced",
-    "slug": "search-insert-position",
-    "title": "Search Insert Position",
+    "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+    "title": "Subtract the Product and Sum of Digits of an Integer",
+    "filePath": "Math and Number Theory/Easy/1281-subtract-the-product-and-sum-of-digits-of-an-integer/1281-subtract-the-product-and-sum-of-digits-of-an-integer.cpp",
+    "message": "Synced #1281 Subtract the Product and Sum of Digits of an Integer → Math and Number Theory/Easy/1281-subtract-the-product-and-sum-of-digits-of-an-integer/1281-subtract-the-product-and-sum-of-digits-of-an-integer.cpp"
+  },
+  {
+    "action": "synced",
+    "commitSha": "6cbc3a7ff25ce503f668f9acc9ab169d316f6d6a",
     "filePath": "Binary Search/Easy/0035-search-insert-position/0035-search-insert-position.java",
-    "message": "Synced #35 Search Insert Position → Binary Search/Easy/0035-search-insert-position/0035-search-insert-position.java"
+    "id": "1796538556076-h0r6u",
+    "level": "success",
+    "message": "Synced #35 Search Insert Position → Binary Search/Easy/0035-search-insert-position/0035-search-insert-position.java",
+    "slug": "search-insert-position",
+    "timestamp": "2026-12-06T06:29:16.075Z",
+    "title": "Search Insert Position"
   },
   {
     "action": "synced",
