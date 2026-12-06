@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T06:28:39.323Z",
+  "updatedAt": "2026-12-06T06:28:44.036Z",
   "summary": {
-    "totalSolved": 12,
-    "easy": 6,
+    "totalSolved": 13,
+    "easy": 7,
     "medium": 6,
     "hard": 0
   },
@@ -231,6 +231,26 @@
       "memory": "45.3 MB",
       "url": "https://leetcode.com/problems/intersection-of-two-arrays/",
       "lastSyncedAt": "2026-12-06T06:28:39.320Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "88",
+      "slug": "merge-sorted-array",
+      "title": "Merge Sorted Array",
+      "difficulty": "Easy",
+      "primaryTopic": "Two Pointers",
+      "secondaryTopics": [
+        "Sorting",
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Two Pointers/Easy/0088-merge-sorted-array/0088-merge-sorted-array.java",
+      "runtime": "0 ms",
+      "memory": "43.9 MB",
+      "url": "https://leetcode.com/problems/merge-sorted-array/",
+      "lastSyncedAt": "2026-12-06T06:28:44.035Z",
       "versionsCount": 1
     }
   ]

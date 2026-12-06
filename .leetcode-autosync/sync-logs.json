@@ -1,13 +1,24 @@
 [
   {
-    "id": "1796538519321-hcdbw",
-    "timestamp": "2026-12-06T06:28:39.320Z",
+    "id": "1796538524036-z2l4d",
+    "timestamp": "2026-12-06T06:28:44.035Z",
     "level": "success",
     "action": "synced",
-    "slug": "intersection-of-two-arrays",
-    "title": "Intersection of Two Arrays",
+    "slug": "merge-sorted-array",
+    "title": "Merge Sorted Array",
+    "filePath": "Two Pointers/Easy/0088-merge-sorted-array/0088-merge-sorted-array.java",
+    "message": "Synced #88 Merge Sorted Array → Two Pointers/Easy/0088-merge-sorted-array/0088-merge-sorted-array.java"
+  },
+  {
+    "action": "synced",
+    "commitSha": "2b1a828db2053ec92434c6df8916ecbdd9060288",
     "filePath": "Two Pointers/Easy/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java",
-    "message": "Synced #349 Intersection of Two Arrays → Two Pointers/Easy/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java"
+    "id": "1796538519321-hcdbw",
+    "level": "success",
+    "message": "Synced #349 Intersection of Two Arrays → Two Pointers/Easy/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java",
+    "slug": "intersection-of-two-arrays",
+    "timestamp": "2026-12-06T06:28:39.320Z",
+    "title": "Intersection of Two Arrays"
   },
   {
     "action": "cloud-restore",

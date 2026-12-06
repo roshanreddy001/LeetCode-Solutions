@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T06:28:39.322Z",
+  "updatedAt": "2026-12-06T06:28:44.036Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -444,6 +444,40 @@
       "url": "https://leetcode.com/problems/intersection-of-two-arrays/",
       "submittedAt": "2026-08-04T05:27:18.000Z",
       "syncedAt": "2026-12-06T06:28:39.320Z",
+      "syncStatus": "synced",
+      "commitSha": "2b1a828db2053ec92434c6df8916ecbdd9060288"
+    },
+    {
+      "id": "merge-sorted-array-java-1796538524035",
+      "submissionId": "2093459268",
+      "number": "88",
+      "slug": "merge-sorted-array",
+      "title": "Merge Sorted Array",
+      "difficulty": "Easy",
+      "primaryTopicId": "two-pointers",
+      "primaryTopicLabel": "Two Pointers",
+      "secondaryTopics": [
+        "Sorting",
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "17d0362be801136f1ed015ebf6937cc05d41b2a4c3b88271adc726b9054e94a5",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Two Pointers/Easy/0088-merge-sorted-array/0088-merge-sorted-array.java",
+      "runtime": "0 ms",
+      "runtimePercentile": null,
+      "memory": "43.9 MB",
+      "memoryPercentile": null,
+      "url": "https://leetcode.com/problems/merge-sorted-array/",
+      "submittedAt": "2026-08-04T05:00:29.000Z",
+      "syncedAt": "2026-12-06T06:28:44.035Z",
       "syncStatus": "synced",
       "commitSha": null
     }
