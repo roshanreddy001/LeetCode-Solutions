@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T06:28:44.036Z",
+  "updatedAt": "2026-12-06T06:28:48.742Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -478,6 +478,41 @@
       "url": "https://leetcode.com/problems/merge-sorted-array/",
       "submittedAt": "2026-08-04T05:00:29.000Z",
       "syncedAt": "2026-12-06T06:28:44.035Z",
+      "syncStatus": "synced",
+      "commitSha": "62fa5078e2e84c04ef9687648828ffcd50165bd2"
+    },
+    {
+      "id": "happy-number-java-1796538528742",
+      "submissionId": "2088376887",
+      "number": "202",
+      "slug": "happy-number",
+      "title": "Happy Number",
+      "difficulty": "Easy",
+      "primaryTopicId": "two-pointers",
+      "primaryTopicLabel": "Two Pointers",
+      "secondaryTopics": [
+        "Hashing",
+        "Math and Number Theory"
+      ],
+      "rawTags": [
+        "Hash Table",
+        "Math",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "6d7a7dfae5882688f0a5a3527f86bb3ca6fe92597fcc62fe6051b46eef9ecf7d",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Two Pointers/Easy/0202-happy-number/0202-happy-number.java",
+      "runtime": "14 ms",
+      "runtimePercentile": null,
+      "memory": "43.4 MB",
+      "memoryPercentile": null,
+      "url": "https://leetcode.com/problems/happy-number/",
+      "submittedAt": "2026-07-31T06:11:47.000Z",
+      "syncedAt": "2026-12-06T06:28:48.742Z",
       "syncStatus": "synced",
       "commitSha": null
     }

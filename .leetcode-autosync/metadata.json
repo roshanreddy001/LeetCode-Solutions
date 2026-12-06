@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T06:28:44.036Z",
+  "updatedAt": "2026-12-06T06:28:48.743Z",
   "summary": {
-    "totalSolved": 13,
-    "easy": 7,
+    "totalSolved": 14,
+    "easy": 8,
     "medium": 6,
     "hard": 0
   },
@@ -251,6 +251,26 @@
       "memory": "43.9 MB",
       "url": "https://leetcode.com/problems/merge-sorted-array/",
       "lastSyncedAt": "2026-12-06T06:28:44.035Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "202",
+      "slug": "happy-number",
+      "title": "Happy Number",
+      "difficulty": "Easy",
+      "primaryTopic": "Two Pointers",
+      "secondaryTopics": [
+        "Hashing",
+        "Math and Number Theory"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Two Pointers/Easy/0202-happy-number/0202-happy-number.java",
+      "runtime": "14 ms",
+      "memory": "43.4 MB",
+      "url": "https://leetcode.com/problems/happy-number/",
+      "lastSyncedAt": "2026-12-06T06:28:48.742Z",
       "versionsCount": 1
     }
   ]
