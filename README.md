@@ -6,15 +6,15 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **21** |
+| **Total Unique Solved** | **22** |
 | Easy | 12 |
-| Medium | 9 |
+| Medium | 10 |
 | Hard | 0 |
-| **Overall DSA Readiness** | **1.5%** |
+| **Overall DSA Readiness** | **1.7%** |
 | **DSA Topic Coverage** | **8 / 29** (27.6%) |
-| Synced Submissions | 23 |
+| Synced Submissions | 24 |
 
-Distribution: **Easy 57%** · **Medium 43%** · **Hard 0%**
+Distribution: **Easy 55%** · **Medium 45%** · **Hard 0%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -28,7 +28,7 @@ Distribution: **Easy 57%** · **Medium 43%** · **Hard 0%**
 | [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Sorting](Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Binary Search](Binary%20Search) | 2 | 2 | 0 | **4** | 8 / 100 | Beginner | `█░░░░░░░` 8% |
-| [Linked List](Linked%20List) | 2 | 5 | 0 | **7** | 17 / 100 | Beginner | `█░░░░░░░` 17% |
+| [Linked List](Linked%20List) | 2 | 6 | 0 | **8** | 20 / 100 | Developing | `██░░░░░░` 20% |
 | [Stack](Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Queue](Queue) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Monotonic Stack](Monotonic%20Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
@@ -62,6 +62,7 @@ Distribution: **Easy 57%** · **Medium 43%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [19. Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Linked List | Java | 0 ms / 43 MB | [Solution](Linked%20List/Medium/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java) |
 | [1281. Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | Math and Number Theory | C++ | 0 ms / 7.9 MB | [Solution](Math%20and%20Number%20Theory/Easy/1281-subtract-the-product-and-sum-of-digits-of-an-integer/1281-subtract-the-product-and-sum-of-digits-of-an-integer.cpp) |
 | [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Binary Search | Java | 0 ms / 42.8 MB | [Solution](Binary%20Search/Easy/0035-search-insert-position/0035-search-insert-position.java) |
 | [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | Binary Search | Java | 0 ms / 42.9 MB | [Solution](Binary%20Search/Medium/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java) |

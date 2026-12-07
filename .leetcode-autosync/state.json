@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T06:29:20.284Z",
+  "updatedAt": "2026-12-07T16:44:43.992Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -734,6 +734,38 @@
       "url": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/",
       "submittedAt": "2025-08-05T15:39:54.000Z",
       "syncedAt": "2026-12-06T06:29:20.284Z",
+      "syncStatus": "synced",
+      "commitSha": "0894227ef28c9b055cedabf3557e3e5611118c04"
+    },
+    {
+      "id": "remove-nth-node-from-end-of-list-java-1796661883987",
+      "submissionId": "2211680755",
+      "number": "19",
+      "slug": "remove-nth-node-from-end-of-list",
+      "title": "Remove Nth Node From End of List",
+      "difficulty": "Medium",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers"
+      ],
+      "rawTags": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "49ff4fcb2345c0ba5034e09bc8f9e142165ed52b668601a66799caafe9fb9ad5",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Medium/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java",
+      "runtime": "0 ms",
+      "runtimePercentile": 100,
+      "memory": "43 MB",
+      "memoryPercentile": 62.15859999999999,
+      "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+      "submittedAt": "2026-12-07T16:44:40.345Z",
+      "syncedAt": "2026-12-07T16:44:43.987Z",
       "syncStatus": "synced",
       "commitSha": null
     }

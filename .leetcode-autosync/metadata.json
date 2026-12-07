@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-06T06:29:20.284Z",
+  "updatedAt": "2026-12-07T16:44:43.997Z",
   "summary": {
-    "totalSolved": 21,
+    "totalSolved": 22,
     "easy": 12,
-    "medium": 9,
+    "medium": 10,
     "hard": 0
   },
   "problems": [
@@ -401,6 +401,25 @@
       "memory": "7.9 MB",
       "url": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/",
       "lastSyncedAt": "2026-12-06T06:29:20.284Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "19",
+      "slug": "remove-nth-node-from-end-of-list",
+      "title": "Remove Nth Node From End of List",
+      "difficulty": "Medium",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Medium/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java",
+      "runtime": "0 ms",
+      "memory": "43 MB",
+      "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+      "lastSyncedAt": "2026-12-07T16:44:43.987Z",
       "versionsCount": 1
     }
   ]
