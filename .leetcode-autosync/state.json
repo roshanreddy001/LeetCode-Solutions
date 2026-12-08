@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-07T16:44:43.992Z",
+  "updatedAt": "2026-12-08T06:44:01.411Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -767,6 +767,38 @@
       "submittedAt": "2026-12-07T16:44:40.345Z",
       "syncedAt": "2026-12-07T16:44:43.987Z",
       "syncStatus": "synced",
+      "commitSha": "15b7108284cd44094662cd717865ad648f760abb"
+    },
+    {
+      "id": "middle-of-the-linked-list-java-1796712241405",
+      "submissionId": "2212088621",
+      "number": "876",
+      "slug": "middle-of-the-linked-list",
+      "title": "Middle of the Linked List",
+      "difficulty": "Easy",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers"
+      ],
+      "rawTags": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "b4c7717ab41a3d57e9348787dec81b14cc952080fb1a48feb2b0e5d68a916d4a",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Easy/0876-middle-of-the-linked-list/0876-middle-of-the-linked-list.java",
+      "runtime": "0 ms",
+      "runtimePercentile": 100,
+      "memory": "42.6 MB",
+      "memoryPercentile": 29.825800000000015,
+      "url": "https://leetcode.com/problems/middle-of-the-linked-list/",
+      "submittedAt": "2026-12-08T06:43:58.078Z",
+      "syncedAt": "2026-12-08T06:44:01.405Z",
+      "syncStatus": "synced",
       "commitSha": null
     }
   ],
@@ -779,6 +811,9 @@
     },
     "remove-duplicates-from-sorted-list": {
       "flagged": false
+    },
+    "remove-nth-node-from-end-of-list": {
+      "flagged": true
     },
     "two-sum": {
       "flagged": false

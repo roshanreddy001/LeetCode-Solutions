@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-07T16:44:43.997Z",
+  "updatedAt": "2026-12-08T06:44:01.416Z",
   "summary": {
-    "totalSolved": 22,
-    "easy": 12,
+    "totalSolved": 23,
+    "easy": 13,
     "medium": 10,
     "hard": 0
   },
@@ -420,6 +420,25 @@
       "memory": "43 MB",
       "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
       "lastSyncedAt": "2026-12-07T16:44:43.987Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "876",
+      "slug": "middle-of-the-linked-list",
+      "title": "Middle of the Linked List",
+      "difficulty": "Easy",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Easy/0876-middle-of-the-linked-list/0876-middle-of-the-linked-list.java",
+      "runtime": "0 ms",
+      "memory": "42.6 MB",
+      "url": "https://leetcode.com/problems/middle-of-the-linked-list/",
+      "lastSyncedAt": "2026-12-08T06:44:01.405Z",
       "versionsCount": 1
     }
   ]

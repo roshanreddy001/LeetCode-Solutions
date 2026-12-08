@@ -1,13 +1,74 @@
 [
   {
-    "id": "1796661883991-388pc",
-    "timestamp": "2026-12-07T16:44:43.987Z",
+    "id": "1796712241409-1np83",
+    "timestamp": "2026-12-08T06:44:01.405Z",
     "level": "success",
     "action": "synced",
-    "slug": "remove-nth-node-from-end-of-list",
-    "title": "Remove Nth Node From End of List",
+    "slug": "middle-of-the-linked-list",
+    "title": "Middle of the Linked List",
+    "filePath": "Linked List/Easy/0876-middle-of-the-linked-list/0876-middle-of-the-linked-list.java",
+    "message": "Synced #876 Middle of the Linked List → Linked List/Easy/0876-middle-of-the-linked-list/0876-middle-of-the-linked-list.java"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1796712225993-b35ou",
+    "level": "info",
+    "message": "Ignored Runtime Error submission (only Accepted solutions are uploaded).",
+    "slug": "middle-of-the-linked-list",
+    "statusMsg": "Runtime Error",
+    "timestamp": "2026-12-08T06:43:45.993Z",
+    "title": "Middle of the Linked List"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1796712200985-2hrty",
+    "level": "info",
+    "message": "Ignored Runtime Error submission (only Accepted solutions are uploaded).",
+    "slug": "middle-of-the-linked-list",
+    "statusMsg": "Runtime Error",
+    "timestamp": "2026-12-08T06:43:20.985Z",
+    "title": "Middle of the Linked List"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1796712176859-t0zev",
+    "level": "info",
+    "message": "Ignored Wrong Answer submission (only Accepted solutions are uploaded).",
+    "slug": "middle-of-the-linked-list",
+    "statusMsg": "Wrong Answer",
+    "timestamp": "2026-12-08T06:42:56.859Z",
+    "title": "Middle of the Linked List"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1796712139320-oyahu",
+    "level": "info",
+    "message": "Ignored Runtime Error submission (only Accepted solutions are uploaded).",
+    "slug": "middle-of-the-linked-list",
+    "statusMsg": "Runtime Error",
+    "timestamp": "2026-12-08T06:42:19.320Z",
+    "title": "Middle of the Linked List"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1796711910553-33ywb",
+    "level": "info",
+    "message": "Ignored Runtime Error submission (only Accepted solutions are uploaded).",
+    "slug": "middle-of-the-linked-list",
+    "statusMsg": "Runtime Error",
+    "timestamp": "2026-12-08T06:38:30.553Z",
+    "title": "Middle of the Linked List"
+  },
+  {
+    "action": "synced",
+    "commitSha": "15b7108284cd44094662cd717865ad648f760abb",
     "filePath": "Linked List/Medium/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java",
-    "message": "Synced #19 Remove Nth Node From End of List → Linked List/Medium/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java"
+    "id": "1796661883991-388pc",
+    "level": "success",
+    "message": "Synced #19 Remove Nth Node From End of List → Linked List/Medium/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java",
+    "slug": "remove-nth-node-from-end-of-list",
+    "timestamp": "2026-12-07T16:44:43.987Z",
+    "title": "Remove Nth Node From End of List"
   },
   {
     "action": "mobile-date-import",
