@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-08T06:44:01.416Z",
+  "updatedAt": "2026-12-08T10:57:40.015Z",
   "summary": {
-    "totalSolved": 23,
-    "easy": 13,
+    "totalSolved": 24,
+    "easy": 14,
     "medium": 10,
     "hard": 0
   },
@@ -439,6 +439,26 @@
       "memory": "42.6 MB",
       "url": "https://leetcode.com/problems/middle-of-the-linked-list/",
       "lastSyncedAt": "2026-12-08T06:44:01.405Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "141",
+      "slug": "linked-list-cycle",
+      "title": "Linked List Cycle",
+      "difficulty": "Easy",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers",
+        "Hashing"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Easy/0141-linked-list-cycle/0141-linked-list-cycle.java",
+      "runtime": "0 ms",
+      "memory": "46.2 MB",
+      "url": "https://leetcode.com/problems/linked-list-cycle/",
+      "lastSyncedAt": "2026-12-08T10:57:40.004Z",
       "versionsCount": 1
     }
   ]

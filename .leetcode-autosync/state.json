@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-08T06:44:01.411Z",
+  "updatedAt": "2026-12-08T10:57:40.010Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -799,6 +799,41 @@
       "submittedAt": "2026-12-08T06:43:58.078Z",
       "syncedAt": "2026-12-08T06:44:01.405Z",
       "syncStatus": "synced",
+      "commitSha": "d0d2ead2f290be46a43cef55c912b39677b3b7d6"
+    },
+    {
+      "id": "linked-list-cycle-java-1796727460004",
+      "submissionId": "2212271818",
+      "number": "141",
+      "slug": "linked-list-cycle",
+      "title": "Linked List Cycle",
+      "difficulty": "Easy",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers",
+        "Hashing"
+      ],
+      "rawTags": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "7a4be97db6538f412265a8cf15d0cebf1fb55eb450a002bb4c2a4b61af343ab4",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Easy/0141-linked-list-cycle/0141-linked-list-cycle.java",
+      "runtime": "0 ms",
+      "runtimePercentile": 100,
+      "memory": "46.2 MB",
+      "memoryPercentile": 75.73319999999997,
+      "url": "https://leetcode.com/problems/linked-list-cycle/",
+      "submittedAt": "2026-12-08T10:57:36.734Z",
+      "syncedAt": "2026-12-08T10:57:40.004Z",
+      "syncStatus": "synced",
       "commitSha": null
     }
   ],
@@ -808,6 +843,9 @@
       "lastReviewedAt": "2026-12-04T14:27:08.238Z",
       "nextReviewAt": "2026-12-07T14:27:08.237Z",
       "reviewCount": 1
+    },
+    "middle-of-the-linked-list": {
+      "flagged": true
     },
     "remove-duplicates-from-sorted-list": {
       "flagged": false
