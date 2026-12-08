@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-08T10:57:40.010Z",
+  "updatedAt": "2026-12-08T11:47:48.826Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -833,6 +833,41 @@
       "url": "https://leetcode.com/problems/linked-list-cycle/",
       "submittedAt": "2026-12-08T10:57:36.734Z",
       "syncedAt": "2026-12-08T10:57:40.004Z",
+      "syncStatus": "synced",
+      "commitSha": "4341fc2ebaba884e71cc1ae734d78a7372e0ea20"
+    },
+    {
+      "id": "linked-list-cycle-ii-java-1796730468821",
+      "submissionId": "2212299796",
+      "number": "142",
+      "slug": "linked-list-cycle-ii",
+      "title": "Linked List Cycle II",
+      "difficulty": "Medium",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers",
+        "Hashing"
+      ],
+      "rawTags": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "0352e73994daa291b5f45b5e530b89a668f9d2daff89e1c6ddc5112aa1758cbd",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Medium/0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.java",
+      "runtime": "1 ms",
+      "runtimePercentile": 24.9983,
+      "memory": "45.5 MB",
+      "memoryPercentile": 98.55520000000004,
+      "url": "https://leetcode.com/problems/linked-list-cycle-ii/",
+      "submittedAt": "2026-12-08T11:47:45.402Z",
+      "syncedAt": "2026-12-08T11:47:48.821Z",
       "syncStatus": "synced",
       "commitSha": null
     }

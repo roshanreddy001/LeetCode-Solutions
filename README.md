@@ -6,15 +6,15 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **24** |
+| **Total Unique Solved** | **25** |
 | Easy | 14 |
-| Medium | 10 |
+| Medium | 11 |
 | Hard | 0 |
-| **Overall DSA Readiness** | **1.7%** |
+| **Overall DSA Readiness** | **1.9%** |
 | **DSA Topic Coverage** | **8 / 29** (27.6%) |
-| Synced Submissions | 26 |
+| Synced Submissions | 27 |
 
-Distribution: **Easy 58%** · **Medium 42%** · **Hard 0%**
+Distribution: **Easy 56%** · **Medium 44%** · **Hard 0%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -28,7 +28,7 @@ Distribution: **Easy 58%** · **Medium 42%** · **Hard 0%**
 | [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Sorting](Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Binary Search](Binary%20Search) | 2 | 2 | 0 | **4** | 8 / 100 | Beginner | `█░░░░░░░` 8% |
-| [Linked List](Linked%20List) | 4 | 6 | 0 | **10** | 22 / 100 | Developing | `██░░░░░░` 22% |
+| [Linked List](Linked%20List) | 4 | 7 | 0 | **11** | 25 / 100 | Developing | `██░░░░░░` 25% |
 | [Stack](Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Queue](Queue) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Monotonic Stack](Monotonic%20Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
@@ -62,6 +62,7 @@ Distribution: **Easy 58%** · **Medium 42%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [142. Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | Linked List | Java | 1 ms / 45.5 MB | [Solution](Linked%20List/Medium/0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.java) |
 | [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Linked List | Java | 0 ms / 46.2 MB | [Solution](Linked%20List/Easy/0141-linked-list-cycle/0141-linked-list-cycle.java) |
 | [876. Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | Linked List | Java | 0 ms / 42.6 MB | [Solution](Linked%20List/Easy/0876-middle-of-the-linked-list/0876-middle-of-the-linked-list.java) |
 | [19. Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Linked List | Java | 0 ms / 43 MB | [Solution](Linked%20List/Medium/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java) |
