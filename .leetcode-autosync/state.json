@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-09T13:38:26.575Z",
+  "updatedAt": "2026-12-09T16:42:33.427Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -974,7 +974,7 @@
     "includeProblemNotes": true,
     "updateRepoReadme": true,
     "commitMessageTemplate": "[{difficulty}] {number}. {title} ({topic}) - {language}",
-    "theme": "light",
+    "theme": "dark",
     "showLeetCodeOverlay": true,
     "defaultBranch": "main"
   }
