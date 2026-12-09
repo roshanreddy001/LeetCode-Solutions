@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-09T07:09:13.657Z",
+  "updatedAt": "2026-12-09T12:43:50.167Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -902,6 +902,40 @@
       "syncedAt": "2026-12-09T07:07:56.508Z",
       "syncStatus": "synced",
       "commitSha": "0cafb8069a5ededf75fedfe8e2f5bb1aba3d9a36"
+    },
+    {
+      "id": "intersection-of-two-linked-lists-java-1796820230159",
+      "submissionId": "2213161376",
+      "number": "160",
+      "slug": "intersection-of-two-linked-lists",
+      "title": "Intersection of Two Linked Lists",
+      "difficulty": "Easy",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers",
+        "Hashing"
+      ],
+      "rawTags": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "3334469a79285d15168e44eae42c9d825a0497a3048eac9dcf27685bfd097379",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Easy/0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.java",
+      "runtime": "1 ms",
+      "runtimePercentile": 99.9507,
+      "memory": "52.4 MB",
+      "memoryPercentile": 51.42629999999999,
+      "url": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+      "submittedAt": "2026-12-09T12:43:46.539Z",
+      "syncedAt": "2026-12-09T12:43:50.160Z",
+      "syncStatus": "synced",
+      "commitSha": null
     }
   ],
   "revisions": {

@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-09T07:09:13.658Z",
+  "updatedAt": "2026-12-09T12:43:50.173Z",
   "summary": {
-    "totalSolved": 26,
-    "easy": 15,
+    "totalSolved": 27,
+    "easy": 16,
     "medium": 11,
     "hard": 0
   },
@@ -498,6 +498,26 @@
       "memory": "43.4 MB",
       "url": "https://leetcode.com/problems/reverse-linked-list/",
       "lastSyncedAt": "2026-12-09T07:07:56.508Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "160",
+      "slug": "intersection-of-two-linked-lists",
+      "title": "Intersection of Two Linked Lists",
+      "difficulty": "Easy",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers",
+        "Hashing"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Easy/0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.java",
+      "runtime": "1 ms",
+      "memory": "52.4 MB",
+      "url": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+      "lastSyncedAt": "2026-12-09T12:43:50.160Z",
       "versionsCount": 1
     }
   ]
