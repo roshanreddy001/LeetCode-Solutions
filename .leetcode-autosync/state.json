@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-09T12:43:50.167Z",
+  "updatedAt": "2026-12-09T13:27:09.593Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -935,7 +935,7 @@
       "submittedAt": "2026-12-09T12:43:46.539Z",
       "syncedAt": "2026-12-09T12:43:50.160Z",
       "syncStatus": "synced",
-      "commitSha": null
+      "commitSha": "29925760118756dc8807e3389d34a2530fd8d4a6"
     }
   ],
   "revisions": {
@@ -944,6 +944,9 @@
       "lastReviewedAt": "2026-12-04T14:27:08.238Z",
       "nextReviewAt": "2026-12-07T14:27:08.237Z",
       "reviewCount": 1
+    },
+    "intersection-of-two-linked-lists": {
+      "flagged": true
     },
     "linked-list-cycle-ii": {
       "flagged": true

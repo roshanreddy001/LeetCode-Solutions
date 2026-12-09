@@ -1,6 +1,6 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-09T12:43:50.173Z",
+  "updatedAt": "2026-12-09T13:27:09.594Z",
   "summary": {
     "totalSolved": 27,
     "easy": 16,
@@ -24,7 +24,7 @@
       "runtime": "3 ms",
       "memory": "46.4 MB",
       "url": "https://leetcode.com/problems/two-sum/",
-      "lastSyncedAt": "2026-12-01T11:32:12.527Z",
+      "lastSyncedAt": "2026-12-01T11:29:38.575Z",
       "versionsCount": 1
     },
     {
@@ -41,7 +41,7 @@
       "runtime": "14 ms",
       "memory": "45.2 MB",
       "url": "https://leetcode.com/problems/palindrome-number/",
-      "lastSyncedAt": "2026-12-01T11:34:09.963Z",
+      "lastSyncedAt": "2026-12-01T11:34:06.122Z",
       "versionsCount": 1
     },
     {
@@ -61,7 +61,7 @@
       "runtime": "8 ms",
       "memory": "45.8 MB",
       "url": "https://leetcode.com/problems/roman-to-integer/",
-      "lastSyncedAt": "2026-12-01T11:46:43.399Z",
+      "lastSyncedAt": "2026-12-01T11:46:39.867Z",
       "versionsCount": 1
     },
     {
@@ -80,7 +80,7 @@
       "runtime": "10 ms",
       "memory": "46.3 MB",
       "url": "https://leetcode.com/problems/design-linked-list/",
-      "lastSyncedAt": "2026-12-02T13:53:46.437Z",
+      "lastSyncedAt": "2026-12-02T13:53:43.012Z",
       "versionsCount": 1
     },
     {
@@ -97,7 +97,7 @@
       "runtime": "0 ms",
       "memory": "44.9 MB",
       "url": "https://leetcode.com/problems/delete-node-in-a-linked-list/",
-      "lastSyncedAt": "2026-12-03T07:09:45.331Z",
+      "lastSyncedAt": "2026-12-03T07:09:41.496Z",
       "versionsCount": 1
     },
     {
@@ -116,7 +116,7 @@
       "runtime": "0 ms",
       "memory": "42.4 MB",
       "url": "https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/",
-      "lastSyncedAt": "2026-12-03T10:32:46.173Z",
+      "lastSyncedAt": "2026-12-03T10:32:42.763Z",
       "versionsCount": 2
     },
     {
@@ -133,7 +133,7 @@
       "runtime": "1 ms",
       "memory": "45 MB",
       "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/",
-      "lastSyncedAt": "2026-12-04T13:28:04.822Z",
+      "lastSyncedAt": "2026-12-04T13:28:01.287Z",
       "versionsCount": 1
     },
     {
@@ -152,7 +152,7 @@
       "runtime": "2 ms",
       "memory": "46.9 MB",
       "url": "https://leetcode.com/problems/insert-greatest-common-divisors-in-linked-list/",
-      "lastSyncedAt": "2026-12-04T13:50:54.431Z",
+      "lastSyncedAt": "2026-12-04T13:50:50.999Z",
       "versionsCount": 1
     },
     {
@@ -169,7 +169,7 @@
       "runtime": "1 ms",
       "memory": "48.6 MB",
       "url": "https://leetcode.com/problems/merge-in-between-linked-lists/",
-      "lastSyncedAt": "2026-12-05T05:32:31.757Z",
+      "lastSyncedAt": "2026-12-05T05:32:27.960Z",
       "versionsCount": 2
     },
     {
@@ -188,7 +188,7 @@
       "runtime": "4 ms",
       "memory": "224.6 MB",
       "url": "https://leetcode.com/problems/merge-nodes-in-between-zeros/",
-      "lastSyncedAt": "2026-12-05T10:07:17.096Z",
+      "lastSyncedAt": "2026-12-05T10:07:13.440Z",
       "versionsCount": 1
     },
     {
@@ -208,7 +208,7 @@
       "runtime": "30 ms",
       "memory": "177.4 MB",
       "url": "https://leetcode.com/problems/delete-nodes-from-linked-list-present-in-array/",
-      "lastSyncedAt": "2026-12-06T03:12:25.086Z",
+      "lastSyncedAt": "2026-12-06T03:12:21.521Z",
       "versionsCount": 1
     },
     {
@@ -230,7 +230,7 @@
       "runtime": "3 ms",
       "memory": "45.3 MB",
       "url": "https://leetcode.com/problems/intersection-of-two-arrays/",
-      "lastSyncedAt": "2026-12-06T06:28:39.320Z",
+      "lastSyncedAt": "2026-08-04T05:27:18.000Z",
       "versionsCount": 1
     },
     {
@@ -250,7 +250,7 @@
       "runtime": "0 ms",
       "memory": "43.9 MB",
       "url": "https://leetcode.com/problems/merge-sorted-array/",
-      "lastSyncedAt": "2026-12-06T06:28:44.035Z",
+      "lastSyncedAt": "2026-08-04T05:00:29.000Z",
       "versionsCount": 1
     },
     {
@@ -270,7 +270,7 @@
       "runtime": "14 ms",
       "memory": "43.4 MB",
       "url": "https://leetcode.com/problems/happy-number/",
-      "lastSyncedAt": "2026-12-06T06:28:48.742Z",
+      "lastSyncedAt": "2026-07-31T06:11:47.000Z",
       "versionsCount": 1
     },
     {
@@ -287,7 +287,7 @@
       "runtime": "13 ms",
       "memory": "42 MB",
       "url": "https://leetcode.com/problems/first-bad-version/",
-      "lastSyncedAt": "2026-12-06T06:28:52.821Z",
+      "lastSyncedAt": "2026-07-25T04:18:47.000Z",
       "versionsCount": 1
     },
     {
@@ -306,7 +306,7 @@
       "runtime": "3 ms",
       "memory": "69.3 MB",
       "url": "https://leetcode.com/problems/maximum-average-subarray-i/",
-      "lastSyncedAt": "2026-12-06T06:28:57.231Z",
+      "lastSyncedAt": "2026-06-05T12:10:31.000Z",
       "versionsCount": 1
     },
     {
@@ -326,7 +326,7 @@
       "runtime": "5 ms",
       "memory": "45.4 MB",
       "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
-      "lastSyncedAt": "2026-12-06T06:29:01.279Z",
+      "lastSyncedAt": "2026-06-05T02:49:27.000Z",
       "versionsCount": 1
     },
     {
@@ -345,7 +345,7 @@
       "runtime": "0 ms",
       "memory": "42.4 MB",
       "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
-      "lastSyncedAt": "2026-12-06T06:29:05.838Z",
+      "lastSyncedAt": "2025-08-10T12:53:52.000Z",
       "versionsCount": 1
     },
     {
@@ -364,7 +364,7 @@
       "runtime": "0 ms",
       "memory": "42.9 MB",
       "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
-      "lastSyncedAt": "2026-12-06T06:29:11.263Z",
+      "lastSyncedAt": "2025-08-10T11:05:18.000Z",
       "versionsCount": 1
     },
     {
@@ -383,7 +383,7 @@
       "runtime": "0 ms",
       "memory": "42.8 MB",
       "url": "https://leetcode.com/problems/search-insert-position/",
-      "lastSyncedAt": "2026-12-06T06:29:16.075Z",
+      "lastSyncedAt": "2025-08-10T09:30:13.000Z",
       "versionsCount": 1
     },
     {
@@ -400,7 +400,7 @@
       "runtime": "0 ms",
       "memory": "7.9 MB",
       "url": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/",
-      "lastSyncedAt": "2026-12-06T06:29:20.284Z",
+      "lastSyncedAt": "2025-08-05T15:39:54.000Z",
       "versionsCount": 1
     },
     {
@@ -419,7 +419,7 @@
       "runtime": "0 ms",
       "memory": "43 MB",
       "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
-      "lastSyncedAt": "2026-12-07T16:44:43.987Z",
+      "lastSyncedAt": "2026-12-07T16:44:40.345Z",
       "versionsCount": 1
     },
     {
@@ -438,7 +438,7 @@
       "runtime": "0 ms",
       "memory": "42.6 MB",
       "url": "https://leetcode.com/problems/middle-of-the-linked-list/",
-      "lastSyncedAt": "2026-12-08T06:44:01.405Z",
+      "lastSyncedAt": "2026-12-08T06:43:58.078Z",
       "versionsCount": 1
     },
     {
@@ -458,7 +458,7 @@
       "runtime": "0 ms",
       "memory": "46.2 MB",
       "url": "https://leetcode.com/problems/linked-list-cycle/",
-      "lastSyncedAt": "2026-12-08T10:57:40.004Z",
+      "lastSyncedAt": "2026-12-08T10:57:36.734Z",
       "versionsCount": 1
     },
     {
@@ -478,7 +478,7 @@
       "runtime": "1 ms",
       "memory": "45.5 MB",
       "url": "https://leetcode.com/problems/linked-list-cycle-ii/",
-      "lastSyncedAt": "2026-12-08T11:47:48.821Z",
+      "lastSyncedAt": "2026-12-08T11:47:45.402Z",
       "versionsCount": 1
     },
     {
@@ -497,7 +497,7 @@
       "runtime": "0 ms",
       "memory": "43.4 MB",
       "url": "https://leetcode.com/problems/reverse-linked-list/",
-      "lastSyncedAt": "2026-12-09T07:07:56.508Z",
+      "lastSyncedAt": "2026-12-09T07:07:50.962Z",
       "versionsCount": 1
     },
     {
@@ -517,7 +517,7 @@
       "runtime": "1 ms",
       "memory": "52.4 MB",
       "url": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
-      "lastSyncedAt": "2026-12-09T12:43:50.160Z",
+      "lastSyncedAt": "2026-12-09T12:43:46.539Z",
       "versionsCount": 1
     }
   ]
