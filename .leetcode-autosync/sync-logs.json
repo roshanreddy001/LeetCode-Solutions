@@ -1,10 +1,31 @@
 [
   {
-    "id": "1796822829593-backup",
-    "timestamp": "2026-12-09T13:27:09.593Z",
+    "id": "1796823506575-backup",
+    "timestamp": "2026-12-09T13:38:26.575Z",
     "level": "success",
     "action": "cloud-backup",
     "message": "Backed up 29 submission(s), revision notes, and audit logs to GitHub."
+  },
+  {
+    "action": "cloud-restore",
+    "id": "1796823496530-xx7ob",
+    "level": "info",
+    "message": "Restored 29 record(s) from GitHub (state.json). Total synced: 29.",
+    "timestamp": "2026-12-09T13:38:16.530Z"
+  },
+  {
+    "action": "mobile-date-import",
+    "id": "1796823450997-z8k43",
+    "level": "info",
+    "message": "Date import (2026-12-09): synced 0, skipped 2, failed 0.",
+    "timestamp": "2026-12-09T13:37:30.997Z"
+  },
+  {
+    "action": "cloud-backup",
+    "id": "1796822829593-backup",
+    "level": "success",
+    "message": "Backed up 29 submission(s), revision notes, and audit logs to GitHub.",
+    "timestamp": "2026-12-09T13:27:09.593Z"
   },
   {
     "action": "cloud-restore",
