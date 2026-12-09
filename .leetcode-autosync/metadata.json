@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-08T11:47:48.830Z",
+  "updatedAt": "2026-12-09T07:07:56.517Z",
   "summary": {
-    "totalSolved": 25,
-    "easy": 14,
+    "totalSolved": 26,
+    "easy": 15,
     "medium": 11,
     "hard": 0
   },
@@ -479,6 +479,25 @@
       "memory": "45.5 MB",
       "url": "https://leetcode.com/problems/linked-list-cycle-ii/",
       "lastSyncedAt": "2026-12-08T11:47:48.821Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "206",
+      "slug": "reverse-linked-list",
+      "title": "Reverse Linked List",
+      "difficulty": "Easy",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Recursion"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Easy/0206-reverse-linked-list/0206-reverse-linked-list.java",
+      "runtime": "0 ms",
+      "memory": "43.4 MB",
+      "url": "https://leetcode.com/problems/reverse-linked-list/",
+      "lastSyncedAt": "2026-12-09T07:07:56.508Z",
       "versionsCount": 1
     }
   ]
