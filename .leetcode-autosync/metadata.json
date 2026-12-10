@@ -1,6 +1,6 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-09T16:42:33.428Z",
+  "updatedAt": "2026-12-10T03:27:25.732Z",
   "summary": {
     "totalSolved": 27,
     "easy": 16,
@@ -495,10 +495,10 @@
       ],
       "filePath": "Linked List/Easy/0206-reverse-linked-list/0206-reverse-linked-list.java",
       "runtime": "0 ms",
-      "memory": "43.4 MB",
+      "memory": "43.5 MB",
       "url": "https://leetcode.com/problems/reverse-linked-list/",
-      "lastSyncedAt": "2026-12-09T07:07:50.962Z",
-      "versionsCount": 1
+      "lastSyncedAt": "2026-12-10T03:27:21.824Z",
+      "versionsCount": 2
     },
     {
       "number": "160",
