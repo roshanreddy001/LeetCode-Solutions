@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-10T04:19:57.997Z",
+  "updatedAt": "2026-12-10T11:22:14.760Z",
   "summary": {
-    "totalSolved": 28,
+    "totalSolved": 29,
     "easy": 16,
-    "medium": 12,
+    "medium": 13,
     "hard": 0
   },
   "problems": [
@@ -537,6 +537,25 @@
       "memory": "42 MB",
       "url": "https://leetcode.com/problems/swap-nodes-in-pairs/",
       "lastSyncedAt": "2026-12-10T04:19:54.367Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "1721",
+      "slug": "swapping-nodes-in-a-linked-list",
+      "title": "Swapping Nodes in a Linked List",
+      "difficulty": "Medium",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Medium/1721-swapping-nodes-in-a-linked-list/1721-swapping-nodes-in-a-linked-list.java",
+      "runtime": "2 ms",
+      "memory": "117.5 MB",
+      "url": "https://leetcode.com/problems/swapping-nodes-in-a-linked-list/",
+      "lastSyncedAt": "2026-12-10T11:22:11.336Z",
       "versionsCount": 1
     }
   ]

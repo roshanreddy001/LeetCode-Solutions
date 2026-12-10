@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-10T04:19:57.991Z",
+  "updatedAt": "2026-12-10T11:22:14.754Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1030,6 +1030,38 @@
       "url": "https://leetcode.com/problems/swap-nodes-in-pairs/",
       "submittedAt": "2026-12-10T04:19:54.367Z",
       "syncedAt": "2026-12-10T04:19:57.983Z",
+      "syncStatus": "synced",
+      "commitSha": "2bb4050ac830d4e0edb5564b56920244c2d86cad"
+    },
+    {
+      "id": "swapping-nodes-in-a-linked-list-java-1796901734746",
+      "submissionId": "2213914570",
+      "number": "1721",
+      "slug": "swapping-nodes-in-a-linked-list",
+      "title": "Swapping Nodes in a Linked List",
+      "difficulty": "Medium",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers"
+      ],
+      "rawTags": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "05bf24f542c151eba7a27eb77edca8a8b82818b54c0c8e461a8a8c31fe4bdbe2",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Medium/1721-swapping-nodes-in-a-linked-list/1721-swapping-nodes-in-a-linked-list.java",
+      "runtime": "2 ms",
+      "runtimePercentile": 66.9465,
+      "memory": "117.5 MB",
+      "memoryPercentile": 98.04110000000003,
+      "url": "https://leetcode.com/problems/swapping-nodes-in-a-linked-list/",
+      "submittedAt": "2026-12-10T11:22:11.336Z",
+      "syncedAt": "2026-12-10T11:22:14.746Z",
       "syncStatus": "synced",
       "commitSha": null
     }

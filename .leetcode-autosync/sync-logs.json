@@ -1,13 +1,34 @@
 [
   {
-    "id": "1796876397989-08hvn",
-    "timestamp": "2026-12-10T04:19:57.983Z",
+    "id": "1796901734752-vyibx",
+    "timestamp": "2026-12-10T11:22:14.746Z",
     "level": "success",
     "action": "synced",
-    "slug": "swap-nodes-in-pairs",
-    "title": "Swap Nodes in Pairs",
+    "slug": "swapping-nodes-in-a-linked-list",
+    "title": "Swapping Nodes in a Linked List",
+    "filePath": "Linked List/Medium/1721-swapping-nodes-in-a-linked-list/1721-swapping-nodes-in-a-linked-list.java",
+    "message": "Synced #1721 Swapping Nodes in a Linked List → Linked List/Medium/1721-swapping-nodes-in-a-linked-list/1721-swapping-nodes-in-a-linked-list.java"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1796901487700-1iq0l",
+    "level": "info",
+    "message": "Ignored Runtime Error submission (only Accepted solutions are uploaded).",
+    "slug": "swapping-nodes-in-a-linked-list",
+    "statusMsg": "Runtime Error",
+    "timestamp": "2026-12-10T11:18:07.700Z",
+    "title": "Swapping Nodes in a Linked List"
+  },
+  {
+    "action": "synced",
+    "commitSha": "2bb4050ac830d4e0edb5564b56920244c2d86cad",
     "filePath": "Linked List/Medium/0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.java",
-    "message": "Synced #24 Swap Nodes in Pairs → Linked List/Medium/0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.java"
+    "id": "1796876397989-08hvn",
+    "level": "success",
+    "message": "Synced #24 Swap Nodes in Pairs → Linked List/Medium/0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.java",
+    "slug": "swap-nodes-in-pairs",
+    "timestamp": "2026-12-10T04:19:57.983Z",
+    "title": "Swap Nodes in Pairs"
   },
   {
     "action": "synced",
