@@ -12,7 +12,7 @@
 | Hard | 0 |
 | **Overall DSA Readiness** | **1.9%** |
 | **DSA Topic Coverage** | **8 / 29** (27.6%) |
-| Synced Submissions | 30 |
+| Synced Submissions | 31 |
 
 Distribution: **Easy 59%** · **Medium 41%** · **Hard 0%**
 
@@ -62,7 +62,7 @@ Distribution: **Easy 59%** · **Medium 41%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
-| [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Linked List | Java | 0 ms / 43.5 MB | [Solution](Linked%20List/Easy/0206-reverse-linked-list/0206-reverse-linked-list.java) |
+| [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Linked List | Java | 0 ms / 43.3 MB | [Solution](Linked%20List/Easy/0206-reverse-linked-list/0206-reverse-linked-list.java) |
 | [160. Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/) | Easy | Linked List | Java | 1 ms / 52.4 MB | [Solution](Linked%20List/Easy/0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.java) |
 | [142. Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | Linked List | Java | 1 ms / 45.5 MB | [Solution](Linked%20List/Medium/0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.java) |
 | [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Linked List | Java | 0 ms / 46.2 MB | [Solution](Linked%20List/Easy/0141-linked-list-cycle/0141-linked-list-cycle.java) |

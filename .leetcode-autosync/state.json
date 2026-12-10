@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-10T03:27:25.726Z",
+  "updatedAt": "2026-12-10T03:28:58.869Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -966,6 +966,38 @@
       "url": "https://leetcode.com/problems/reverse-linked-list/",
       "submittedAt": "2026-12-10T03:27:21.824Z",
       "syncedAt": "2026-12-10T03:27:25.719Z",
+      "syncStatus": "synced",
+      "commitSha": "769d8f224ea3be291675143e851da5baf58d8331"
+    },
+    {
+      "id": "reverse-linked-list-java-1796873338867",
+      "submissionId": "2213576164",
+      "number": "206",
+      "slug": "reverse-linked-list",
+      "title": "Reverse Linked List",
+      "difficulty": "Easy",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Recursion"
+      ],
+      "rawTags": [
+        "Linked List",
+        "Recursion"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "caea9374abe2aaeaaa6115cd039fa3a893248caa162f9d7fd11c86100bc7201e",
+      "version": 3,
+      "duplicateStatus": "updated-solution",
+      "filePath": "Linked List/Easy/0206-reverse-linked-list/0206-reverse-linked-list.java",
+      "runtime": "0 ms",
+      "runtimePercentile": 100,
+      "memory": "43.3 MB",
+      "memoryPercentile": 95.4932,
+      "url": "https://leetcode.com/problems/reverse-linked-list/",
+      "submittedAt": "2026-12-10T03:28:54.147Z",
+      "syncedAt": "2026-12-10T03:28:58.867Z",
       "syncStatus": "synced",
       "commitSha": null
     }
