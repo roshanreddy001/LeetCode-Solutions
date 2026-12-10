@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-10T03:28:58.870Z",
+  "updatedAt": "2026-12-10T04:19:57.997Z",
   "summary": {
-    "totalSolved": 27,
+    "totalSolved": 28,
     "easy": 16,
-    "medium": 11,
+    "medium": 12,
     "hard": 0
   },
   "problems": [
@@ -518,6 +518,25 @@
       "memory": "52.4 MB",
       "url": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
       "lastSyncedAt": "2026-12-09T12:43:46.539Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "24",
+      "slug": "swap-nodes-in-pairs",
+      "title": "Swap Nodes in Pairs",
+      "difficulty": "Medium",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Recursion"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Medium/0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.java",
+      "runtime": "0 ms",
+      "memory": "42 MB",
+      "url": "https://leetcode.com/problems/swap-nodes-in-pairs/",
+      "lastSyncedAt": "2026-12-10T04:19:54.367Z",
       "versionsCount": 1
     }
   ]

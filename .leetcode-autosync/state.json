@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-10T03:28:58.869Z",
+  "updatedAt": "2026-12-10T04:19:57.991Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -999,6 +999,38 @@
       "submittedAt": "2026-12-10T03:28:54.147Z",
       "syncedAt": "2026-12-10T03:28:58.867Z",
       "syncStatus": "synced",
+      "commitSha": "9712c57f991598312875121a65949f530e648291"
+    },
+    {
+      "id": "swap-nodes-in-pairs-java-1796876397983",
+      "submissionId": "2213606549",
+      "number": "24",
+      "slug": "swap-nodes-in-pairs",
+      "title": "Swap Nodes in Pairs",
+      "difficulty": "Medium",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Recursion"
+      ],
+      "rawTags": [
+        "Linked List",
+        "Recursion"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "ac82b597daa5a06a4eb7337e515155a92c570355a4deb292bd0d53ebd37d4828",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Medium/0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.java",
+      "runtime": "0 ms",
+      "runtimePercentile": 100,
+      "memory": "42 MB",
+      "memoryPercentile": 98.30679999999998,
+      "url": "https://leetcode.com/problems/swap-nodes-in-pairs/",
+      "submittedAt": "2026-12-10T04:19:54.367Z",
+      "syncedAt": "2026-12-10T04:19:57.983Z",
+      "syncStatus": "synced",
       "commitSha": null
     }
   ],
@@ -1038,7 +1070,7 @@
     "includeProblemNotes": true,
     "updateRepoReadme": true,
     "commitMessageTemplate": "[{difficulty}] {number}. {title} ({topic}) - {language}",
-    "theme": "light",
+    "theme": "dark",
     "showLeetCodeOverlay": true,
     "defaultBranch": "main"
   }

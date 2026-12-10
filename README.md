@@ -6,15 +6,15 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **27** |
+| **Total Unique Solved** | **28** |
 | Easy | 16 |
-| Medium | 11 |
+| Medium | 12 |
 | Hard | 0 |
-| **Overall DSA Readiness** | **1.9%** |
+| **Overall DSA Readiness** | **2.1%** |
 | **DSA Topic Coverage** | **8 / 29** (27.6%) |
-| Synced Submissions | 31 |
+| Synced Submissions | 32 |
 
-Distribution: **Easy 59%** · **Medium 41%** · **Hard 0%**
+Distribution: **Easy 57%** · **Medium 43%** · **Hard 0%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -28,7 +28,7 @@ Distribution: **Easy 59%** · **Medium 41%** · **Hard 0%**
 | [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Sorting](Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Binary Search](Binary%20Search) | 2 | 2 | 0 | **4** | 8 / 100 | Beginner | `█░░░░░░░` 8% |
-| [Linked List](Linked%20List) | 6 | 7 | 0 | **13** | 27 / 100 | Developing | `██░░░░░░` 27% |
+| [Linked List](Linked%20List) | 6 | 8 | 0 | **14** | 30 / 100 | Developing | `██░░░░░░` 30% |
 | [Stack](Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Queue](Queue) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Monotonic Stack](Monotonic%20Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
@@ -62,6 +62,7 @@ Distribution: **Easy 59%** · **Medium 41%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [24. Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Medium | Linked List | Java | 0 ms / 42 MB | [Solution](Linked%20List/Medium/0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.java) |
 | [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Linked List | Java | 0 ms / 43.3 MB | [Solution](Linked%20List/Easy/0206-reverse-linked-list/0206-reverse-linked-list.java) |
 | [160. Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/) | Easy | Linked List | Java | 1 ms / 52.4 MB | [Solution](Linked%20List/Easy/0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.java) |
 | [142. Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | Linked List | Java | 1 ms / 45.5 MB | [Solution](Linked%20List/Medium/0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.java) |
@@ -86,7 +87,6 @@ Distribution: **Easy 59%** · **Medium 41%** · **Hard 0%**
 | [643. Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | Sliding Window | Java | 3 ms / 69.3 MB | [Solution](Sliding%20Window/Easy/0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.java) |
 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Sliding Window | Java | 5 ms / 45.4 MB | [Solution](Sliding%20Window/Medium/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java) |
 | [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | Binary Search | Java | 0 ms / 42.4 MB | [Solution](Binary%20Search/Medium/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.java) |
-| [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | Binary Search | Java | 0 ms / 42.9 MB | [Solution](Binary%20Search/Medium/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java) |
 
 ---
 
