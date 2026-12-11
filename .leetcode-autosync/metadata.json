@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-10T11:22:14.760Z",
+  "updatedAt": "2026-12-11T17:52:36.996Z",
   "summary": {
-    "totalSolved": 29,
-    "easy": 16,
+    "totalSolved": 30,
+    "easy": 17,
     "medium": 13,
     "hard": 0
   },
@@ -556,6 +556,25 @@
       "memory": "117.5 MB",
       "url": "https://leetcode.com/problems/swapping-nodes-in-a-linked-list/",
       "lastSyncedAt": "2026-12-10T11:22:11.336Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "26",
+      "slug": "remove-duplicates-from-sorted-array",
+      "title": "Remove Duplicates from Sorted Array",
+      "difficulty": "Easy",
+      "primaryTopic": "Two Pointers",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Two Pointers/Easy/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java",
+      "runtime": "1 ms",
+      "memory": "46 MB",
+      "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+      "lastSyncedAt": "2026-12-11T17:52:33.546Z",
       "versionsCount": 1
     }
   ]

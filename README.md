@@ -6,15 +6,15 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **29** |
-| Easy | 16 |
+| **Total Unique Solved** | **30** |
+| Easy | 17 |
 | Medium | 13 |
 | Hard | 0 |
 | **Overall DSA Readiness** | **2.2%** |
 | **DSA Topic Coverage** | **8 / 29** (27.6%) |
-| Synced Submissions | 33 |
+| Synced Submissions | 34 |
 
-Distribution: **Easy 55%** · **Medium 45%** · **Hard 0%**
+Distribution: **Easy 57%** · **Medium 43%** · **Hard 0%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -23,7 +23,7 @@ Distribution: **Easy 55%** · **Medium 45%** · **Hard 0%**
 | [Arrays](Arrays) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Strings](Strings) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Hashing](Hashing) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
-| [Two Pointers](Two%20Pointers) | 3 | 0 | 0 | **3** | 3 / 100 | Beginner | `░░░░░░░░` 3% |
+| [Two Pointers](Two%20Pointers) | 4 | 0 | 0 | **4** | 4 / 100 | Beginner | `░░░░░░░░` 4% |
 | [Sliding Window](Sliding%20Window) | 1 | 1 | 0 | **2** | 4 / 100 | Beginner | `░░░░░░░░` 4% |
 | [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Sorting](Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
@@ -62,6 +62,7 @@ Distribution: **Easy 55%** · **Medium 45%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Two Pointers | Java | 1 ms / 46 MB | [Solution](Two%20Pointers/Easy/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java) |
 | [1721. Swapping Nodes in a Linked List](https://leetcode.com/problems/swapping-nodes-in-a-linked-list/) | Medium | Linked List | Java | 2 ms / 117.5 MB | [Solution](Linked%20List/Medium/1721-swapping-nodes-in-a-linked-list/1721-swapping-nodes-in-a-linked-list.java) |
 | [24. Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Medium | Linked List | Java | 0 ms / 42 MB | [Solution](Linked%20List/Medium/0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.java) |
 | [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Linked List | Java | 0 ms / 43.3 MB | [Solution](Linked%20List/Easy/0206-reverse-linked-list/0206-reverse-linked-list.java) |
@@ -86,7 +87,6 @@ Distribution: **Easy 55%** · **Medium 45%** · **Hard 0%**
 | [202. Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Two Pointers | Java | 14 ms / 43.4 MB | [Solution](Two%20Pointers/Easy/0202-happy-number/0202-happy-number.java) |
 | [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | Binary Search | Java | 13 ms / 42 MB | [Solution](Binary%20Search/Easy/0278-first-bad-version/0278-first-bad-version.java) |
 | [643. Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | Sliding Window | Java | 3 ms / 69.3 MB | [Solution](Sliding%20Window/Easy/0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.java) |
-| [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Sliding Window | Java | 5 ms / 45.4 MB | [Solution](Sliding%20Window/Medium/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java) |
 
 ---
 

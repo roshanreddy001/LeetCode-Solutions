@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-10T11:22:14.754Z",
+  "updatedAt": "2026-12-11T17:52:36.990Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1062,6 +1062,38 @@
       "url": "https://leetcode.com/problems/swapping-nodes-in-a-linked-list/",
       "submittedAt": "2026-12-10T11:22:11.336Z",
       "syncedAt": "2026-12-10T11:22:14.746Z",
+      "syncStatus": "synced",
+      "commitSha": "6f05440a955b563036cc9b657a5bf9f0b6c50a2d"
+    },
+    {
+      "id": "remove-duplicates-from-sorted-array-java-1797011556983",
+      "submissionId": "2214937091",
+      "number": "26",
+      "slug": "remove-duplicates-from-sorted-array",
+      "title": "Remove Duplicates from Sorted Array",
+      "difficulty": "Easy",
+      "primaryTopicId": "two-pointers",
+      "primaryTopicLabel": "Two Pointers",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Two Pointers"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "5370c6c4cb387e26b835529e20b2e98a069ef246ae9c2347cf6ac3d95204ed99",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Two Pointers/Easy/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java",
+      "runtime": "1 ms",
+      "runtimePercentile": 98.6964,
+      "memory": "46 MB",
+      "memoryPercentile": 77.70080000000002,
+      "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+      "submittedAt": "2026-12-11T17:52:33.546Z",
+      "syncedAt": "2026-12-11T17:52:36.983Z",
       "syncStatus": "synced",
       "commitSha": null
     }
