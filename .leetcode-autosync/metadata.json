@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-11T17:52:36.996Z",
+  "updatedAt": "2026-12-12T10:04:37.235Z",
   "summary": {
-    "totalSolved": 30,
-    "easy": 17,
+    "totalSolved": 31,
+    "easy": 18,
     "medium": 13,
     "hard": 0
   },
@@ -575,6 +575,25 @@
       "memory": "46 MB",
       "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
       "lastSyncedAt": "2026-12-11T17:52:33.546Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "21",
+      "slug": "merge-two-sorted-lists",
+      "title": "Merge Two Sorted Lists",
+      "difficulty": "Easy",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Recursion"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Easy/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.java",
+      "runtime": "0 ms",
+      "memory": "43.5 MB",
+      "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+      "lastSyncedAt": "2026-12-12T10:04:33.292Z",
       "versionsCount": 1
     }
   ]

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-11T17:52:36.990Z",
+  "updatedAt": "2026-12-12T10:04:37.228Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1095,6 +1095,38 @@
       "submittedAt": "2026-12-11T17:52:33.546Z",
       "syncedAt": "2026-12-11T17:52:36.983Z",
       "syncStatus": "synced",
+      "commitSha": "6be7390253ac8ed4f27c899498e61487cb413706"
+    },
+    {
+      "id": "merge-two-sorted-lists-java-1797069877222",
+      "submissionId": "2215332675",
+      "number": "21",
+      "slug": "merge-two-sorted-lists",
+      "title": "Merge Two Sorted Lists",
+      "difficulty": "Easy",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Recursion"
+      ],
+      "rawTags": [
+        "Linked List",
+        "Recursion"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "75285d740993651c7c39b4c8bf5a4100611964b4f9e47c6b8995500563949000",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Easy/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.java",
+      "runtime": "0 ms",
+      "runtimePercentile": 100,
+      "memory": "43.5 MB",
+      "memoryPercentile": 84.1165,
+      "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+      "submittedAt": "2026-12-12T10:04:33.292Z",
+      "syncedAt": "2026-12-12T10:04:37.222Z",
+      "syncStatus": "synced",
       "commitSha": null
     }
   ],
@@ -1112,6 +1144,9 @@
       "flagged": true
     },
     "middle-of-the-linked-list": {
+      "flagged": true
+    },
+    "remove-duplicates-from-sorted-array": {
       "flagged": true
     },
     "remove-duplicates-from-sorted-list": {

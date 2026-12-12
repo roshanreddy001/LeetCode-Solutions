@@ -1,13 +1,24 @@
 [
   {
-    "id": "1797011556988-m6t2c",
-    "timestamp": "2026-12-11T17:52:36.983Z",
+    "id": "1797069877227-tlvnk",
+    "timestamp": "2026-12-12T10:04:37.222Z",
     "level": "success",
     "action": "synced",
-    "slug": "remove-duplicates-from-sorted-array",
-    "title": "Remove Duplicates from Sorted Array",
+    "slug": "merge-two-sorted-lists",
+    "title": "Merge Two Sorted Lists",
+    "filePath": "Linked List/Easy/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.java",
+    "message": "Synced #21 Merge Two Sorted Lists → Linked List/Easy/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.java"
+  },
+  {
+    "action": "synced",
+    "commitSha": "6be7390253ac8ed4f27c899498e61487cb413706",
     "filePath": "Two Pointers/Easy/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java",
-    "message": "Synced #26 Remove Duplicates from Sorted Array → Two Pointers/Easy/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java"
+    "id": "1797011556988-m6t2c",
+    "level": "success",
+    "message": "Synced #26 Remove Duplicates from Sorted Array → Two Pointers/Easy/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java",
+    "slug": "remove-duplicates-from-sorted-array",
+    "timestamp": "2026-12-11T17:52:36.983Z",
+    "title": "Remove Duplicates from Sorted Array"
   },
   {
     "action": "synced",
