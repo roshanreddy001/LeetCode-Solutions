@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-12T10:13:28.152Z",
+  "updatedAt": "2026-12-12T17:04:35.846Z",
   "summary": {
-    "totalSolved": 31,
+    "totalSolved": 32,
     "easy": 18,
-    "medium": 13,
+    "medium": 14,
     "hard": 0
   },
   "problems": [
@@ -594,6 +594,27 @@
       "memory": "43.5 MB",
       "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
       "lastSyncedAt": "2026-12-12T10:04:33.292Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "622",
+      "slug": "design-circular-queue",
+      "title": "Design Circular Queue",
+      "difficulty": "Medium",
+      "primaryTopic": "Design Data Structures",
+      "secondaryTopics": [
+        "Linked List",
+        "Queue",
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Design Data Structures/Medium/0622-design-circular-queue/0622-design-circular-queue.java",
+      "runtime": "5 ms",
+      "memory": "46.3 MB",
+      "url": "https://leetcode.com/problems/design-circular-queue/",
+      "lastSyncedAt": "2026-12-12T17:04:31.327Z",
       "versionsCount": 1
     }
   ]

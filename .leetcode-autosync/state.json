@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-12T10:13:28.151Z",
+  "updatedAt": "2026-12-12T17:04:35.833Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1128,6 +1128,42 @@
       "syncedAt": "2026-12-12T10:04:37.222Z",
       "syncStatus": "synced",
       "commitSha": "019b29eece923d67683086d28bd9255f69423c42"
+    },
+    {
+      "id": "design-circular-queue-java-1797095075070",
+      "submissionId": "2215571250",
+      "number": "622",
+      "slug": "design-circular-queue",
+      "title": "Design Circular Queue",
+      "difficulty": "Medium",
+      "primaryTopicId": "design-data-structures",
+      "primaryTopicLabel": "Design Data Structures",
+      "secondaryTopics": [
+        "Linked List",
+        "Queue",
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Linked List",
+        "Design",
+        "Queue"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "c6292a8615ec090dec50de7b37f61a654c96b17c778b6219f7d9787436411a5b",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Design Data Structures/Medium/0622-design-circular-queue/0622-design-circular-queue.java",
+      "runtime": "5 ms",
+      "runtimePercentile": 71.485,
+      "memory": "46.3 MB",
+      "memoryPercentile": 20.075200000000002,
+      "url": "https://leetcode.com/problems/design-circular-queue/",
+      "submittedAt": "2026-12-12T17:04:31.327Z",
+      "syncedAt": "2026-12-12T17:04:35.070Z",
+      "syncStatus": "synced",
+      "commitSha": null
     }
   ],
   "revisions": {
@@ -1171,6 +1207,10 @@
     "commitMessageTemplate": "[{difficulty}] {number}. {title} ({topic}) - {language}",
     "theme": "dark",
     "showLeetCodeOverlay": true,
-    "defaultBranch": "main"
+    "defaultBranch": "main",
+    "leetcodeOrigin": "https://leetcode.com",
+    "dailyTarget": 2,
+    "weeklyTarget": 14,
+    "weeklyMediumHardTarget": 7
   }
 }

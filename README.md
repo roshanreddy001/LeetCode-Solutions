@@ -6,15 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **31** |
+| **Total Unique Solved** | **32** |
 | Easy | 18 |
-| Medium | 13 |
+| Medium | 14 |
 | Hard | 0 |
-| **Overall DSA Readiness** | **2.3%** |
+| **Overall DSA Readiness** | **2.4%** |
 | **DSA Topic Coverage** | **8 / 29** (27.6%) |
-| Synced Submissions | 35 |
+| Current Streak | 12d (Longest: 12d) |
+| Weekly Target | 12 / 14 solved |
+| Milestones Unlocked | Builder (6 / 56 tiers) |
+| Synced Submissions | 36 |
 
-Distribution: **Easy 58%** · **Medium 42%** · **Hard 0%**
+Distribution: **Easy 56%** · **Medium 44%** · **Hard 0%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -48,7 +51,7 @@ Distribution: **Easy 58%** · **Medium 42%** · **Hard 0%**
 | [Math and Number Theory](Math%20and%20Number%20Theory) | 2 | 0 | 0 | **2** | 2 / 100 | Beginner | `░░░░░░░░` 2% |
 | [Intervals](Intervals) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Matrix](Matrix) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
-| [Design Data Structures](Design%20Data%20Structures) | 0 | 1 | 0 | **1** | 3 / 100 | Beginner | `░░░░░░░░` 3% |
+| [Design Data Structures](Design%20Data%20Structures) | 0 | 2 | 0 | **2** | 6 / 100 | Beginner | `░░░░░░░░` 6% |
 
 ## Specialized Tracks (Database, Bash / Shell, JavaScript)
 
@@ -62,6 +65,7 @@ Distribution: **Easy 58%** · **Medium 42%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [622. Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | Medium | Design Data Structures | Java | 5 ms / 46.3 MB | [Solution](Design%20Data%20Structures/Medium/0622-design-circular-queue/0622-design-circular-queue.java) |
 | [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Linked List | Java | 0 ms / 43.5 MB | [Solution](Linked%20List/Easy/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.java) |
 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Two Pointers | Java | 1 ms / 46 MB | [Solution](Two%20Pointers/Easy/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java) |
 | [1721. Swapping Nodes in a Linked List](https://leetcode.com/problems/swapping-nodes-in-a-linked-list/) | Medium | Linked List | Java | 2 ms / 117.5 MB | [Solution](Linked%20List/Medium/1721-swapping-nodes-in-a-linked-list/1721-swapping-nodes-in-a-linked-list.java) |
@@ -86,7 +90,6 @@ Distribution: **Easy 58%** · **Medium 42%** · **Hard 0%**
 | [349. Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Two Pointers | Java | 3 ms / 45.3 MB | [Solution](Two%20Pointers/Easy/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java) |
 | [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Two Pointers | Java | 0 ms / 43.9 MB | [Solution](Two%20Pointers/Easy/0088-merge-sorted-array/0088-merge-sorted-array.java) |
 | [202. Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Two Pointers | Java | 14 ms / 43.4 MB | [Solution](Two%20Pointers/Easy/0202-happy-number/0202-happy-number.java) |
-| [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | Binary Search | Java | 13 ms / 42 MB | [Solution](Binary%20Search/Easy/0278-first-bad-version/0278-first-bad-version.java) |
 
 ---
 

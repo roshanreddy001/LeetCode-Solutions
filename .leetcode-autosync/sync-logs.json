@@ -1,10 +1,37 @@
 [
   {
-    "id": "1797070408151-backup",
-    "timestamp": "2026-12-12T10:13:28.151Z",
+    "id": "1797095075831-dbse2",
+    "timestamp": "2026-12-12T17:04:35.070Z",
     "level": "success",
+    "action": "synced",
+    "slug": "design-circular-queue",
+    "title": "Design Circular Queue",
+    "filePath": "Design Data Structures/Medium/0622-design-circular-queue/0622-design-circular-queue.java",
+    "message": "Synced #622 Design Circular Queue → Design Data Structures/Medium/0622-design-circular-queue/0622-design-circular-queue.java"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1797094997173-3rd68",
+    "level": "info",
+    "message": "Ignored Wrong Answer submission (only Accepted solutions are uploaded).",
+    "slug": "design-circular-queue",
+    "statusMsg": "Wrong Answer",
+    "timestamp": "2026-12-12T17:03:17.173Z",
+    "title": "Design Circular Queue"
+  },
+  {
+    "action": "cloud-restore",
+    "id": "1797071074091-0l1vp",
+    "level": "info",
+    "message": "Restored 35 record(s) from GitHub (state.json). Total synced: 35.",
+    "timestamp": "2026-12-12T10:24:34.091Z"
+  },
+  {
     "action": "cloud-backup",
-    "message": "Backed up 35 submission(s), revision notes, and audit logs to GitHub."
+    "id": "1797070408151-backup",
+    "level": "success",
+    "message": "Backed up 35 submission(s), revision notes, and audit logs to GitHub.",
+    "timestamp": "2026-12-12T10:13:28.151Z"
   },
   {
     "action": "synced",
