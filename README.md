@@ -13,7 +13,7 @@
 | **Overall DSA Readiness** | **2.4%** |
 | **DSA Topic Coverage** | **8 / 29** (27.6%) |
 | Current Streak | 12d (Longest: 12d) |
-| Weekly Target | 12 / 14 solved |
+| Weekly Target | 0 / 14 solved |
 | Milestones Unlocked | Builder (6 / 56 tiers) |
 | Synced Submissions | 36 |
 

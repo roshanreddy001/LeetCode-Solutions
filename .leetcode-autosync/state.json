@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-12T17:04:35.833Z",
+  "updatedAt": "2026-12-13T08:47:24.537Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1163,7 +1163,7 @@
       "submittedAt": "2026-12-12T17:04:31.327Z",
       "syncedAt": "2026-12-12T17:04:35.070Z",
       "syncStatus": "synced",
-      "commitSha": null
+      "commitSha": "c98504a57aedd2859a8e56078238825d84e321f5"
     }
   ],
   "revisions": {
@@ -1206,6 +1206,7 @@
     "updateRepoReadme": true,
     "commitMessageTemplate": "[{difficulty}] {number}. {title} ({topic}) - {language}",
     "theme": "dark",
+    "themePalette": "indigo",
     "showLeetCodeOverlay": true,
     "defaultBranch": "main",
     "leetcodeOrigin": "https://leetcode.com",
