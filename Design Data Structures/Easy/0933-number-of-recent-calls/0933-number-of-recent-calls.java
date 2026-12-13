@@ -8,14 +8,11 @@ class RecentCounter {
     public int ping(int t) {
         int count=0;
         queue.offer(t);
-        for(int i:queue){
-            if(i<(t-3000)){
-                queue.poll();
-            }else{
-                count++;
-            }
+        while(!queue.isEmpty() && queue.peek() < t - 3000) {
+            queue.poll();
         }
-        return count;
+
+        return queue.size();
     }
 }
 

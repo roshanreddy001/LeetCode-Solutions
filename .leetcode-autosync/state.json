@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-13T12:22:50.014Z",
+  "updatedAt": "2026-12-13T12:27:15.310Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1195,6 +1195,39 @@
       "url": "https://leetcode.com/problems/number-of-recent-calls/",
       "submittedAt": "2026-12-13T12:22:45.654Z",
       "syncedAt": "2026-12-13T12:22:49.234Z",
+      "syncStatus": "synced",
+      "commitSha": "9769c2c54675d2f6c91b9a77125b77b7e47ed84f"
+    },
+    {
+      "id": "number-of-recent-calls-java-1797164834688",
+      "submissionId": "2216133147",
+      "number": "933",
+      "slug": "number-of-recent-calls",
+      "title": "Number of Recent Calls",
+      "difficulty": "Easy",
+      "primaryTopicId": "design-data-structures",
+      "primaryTopicLabel": "Design Data Structures",
+      "secondaryTopics": [
+        "Queue"
+      ],
+      "rawTags": [
+        "Design",
+        "Queue",
+        "Data Stream"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "4059f153530e60112d0f6702f684171afe885098c9e5a2e997090f21f8de5cdc",
+      "version": 2,
+      "duplicateStatus": "updated-solution",
+      "filePath": "Design Data Structures/Easy/0933-number-of-recent-calls/0933-number-of-recent-calls.java",
+      "runtime": "22 ms",
+      "runtimePercentile": 61.753600000000006,
+      "memory": "50.5 MB",
+      "memoryPercentile": 82.35379999999998,
+      "url": "https://leetcode.com/problems/number-of-recent-calls/",
+      "submittedAt": "2026-12-13T12:27:10.951Z",
+      "syncedAt": "2026-12-13T12:27:14.689Z",
       "syncStatus": "synced",
       "commitSha": null
     }

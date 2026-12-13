@@ -63,10 +63,10 @@ recentCounter.ping(3002);  // requests = [1, 100, 3001, 3002], range is [2,3002]
 | --- | --- |
 | **Time Complexity** | `O(n)` *(estimated)* |
 | **Space Complexity** | `O(n)` *(estimated)* |
-| **Runtime** | 213 ms (Beats 5.0%) |
-| **Memory** | 56.1 MB (Beats 69.5%) |
+| **Runtime** | 22 ms (Beats 61.8%) |
+| **Memory** | 50.5 MB (Beats 82.4%) |
 | **Language** | Java |
-| **Synced At** | 2026-12-13T12:22:49.234Z |
+| **Synced At** | 2026-12-13T12:27:14.689Z |
 
 ---
 
