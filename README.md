@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **33** |
-| Easy | 19 |
+| **Total Unique Solved** | **34** |
+| Easy | 20 |
 | Medium | 14 |
 | Hard | 0 |
 | **Overall DSA Readiness** | **2.4%** |
-| **DSA Topic Coverage** | **8 / 29** (27.6%) |
+| **DSA Topic Coverage** | **9 / 29** (31%) |
 | Current Streak | 13d (Longest: 13d) |
-| Weekly Target | 1 / 14 solved |
+| Weekly Target | 2 / 14 solved |
 | Milestones Unlocked | Builder (6 / 56 tiers) |
-| Synced Submissions | 38 |
+| Synced Submissions | 39 |
 
-Distribution: **Easy 58%** · **Medium 42%** · **Hard 0%**
+Distribution: **Easy 59%** · **Medium 41%** · **Hard 0%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -33,7 +33,7 @@ Distribution: **Easy 58%** · **Medium 42%** · **Hard 0%**
 | [Binary Search](Binary%20Search) | 2 | 2 | 0 | **4** | 8 / 100 | Beginner | `█░░░░░░░` 8% |
 | [Linked List](Linked%20List) | 7 | 9 | 0 | **16** | 34 / 100 | Developing | `███░░░░░` 34% |
 | [Stack](Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
-| [Queue](Queue) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Queue](Queue) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Monotonic Stack](Monotonic%20Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Heap / Priority Queue](Heap%20and%20Priority%20Queue) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Recursion](Recursion) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
@@ -65,6 +65,7 @@ Distribution: **Easy 58%** · **Medium 42%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [2073. Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Easy | Queue | Java | 29 ms / 42.6 MB | [Solution](Queue/Easy/2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.java) |
 | [933. Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | Design Data Structures | Java | 22 ms / 50.5 MB | [Solution](Design%20Data%20Structures/Easy/0933-number-of-recent-calls/0933-number-of-recent-calls.java) |
 | [622. Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | Medium | Design Data Structures | Java | 5 ms / 46.3 MB | [Solution](Design%20Data%20Structures/Medium/0622-design-circular-queue/0622-design-circular-queue.java) |
 | [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Linked List | Java | 0 ms / 43.5 MB | [Solution](Linked%20List/Easy/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 58%** · **Medium 42%** · **Hard 0%**
 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math and Number Theory | Java | 14 ms / 45.2 MB | [Solution](Math%20and%20Number%20Theory/Easy/0009-palindrome-number.java) |
 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Arrays | Java | 3 ms / 46.4 MB | [Solution](Arrays/Easy/0001-two-sum.java) |
 | [349. Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Two Pointers | Java | 3 ms / 45.3 MB | [Solution](Two%20Pointers/Easy/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java) |
-| [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Two Pointers | Java | 0 ms / 43.9 MB | [Solution](Two%20Pointers/Easy/0088-merge-sorted-array/0088-merge-sorted-array.java) |
 
 ---
 

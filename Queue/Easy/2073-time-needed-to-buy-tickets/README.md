@@ -1,0 +1,111 @@
+# [2073. Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/)
+
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-22c55e?style=flat-square) ![Topic](https://img.shields.io/badge/Topic-Queue-3b82f6?style=flat-square) ![Language](https://img.shields.io/badge/Language-Java-6366f1?style=flat-square)
+
+| Attribute | Details |
+| --- | --- |
+| **Difficulty** | Easy |
+| **Primary Topic** | Queue |
+| **Secondary Topics** | `Arrays` |
+| **LeetCode Tags** | `Array` · `Queue` · `Simulation` |
+| **Solution File** | [`2073-time-needed-to-buy-tickets.java`](./2073-time-needed-to-buy-tickets.java) |
+
+---
+
+## Problem Description
+
+There are `n` people in a line queuing to buy tickets, where the `0^(th)` person is at the **front** of the line and the `(n - 1)^(th)` person is at the **back** of the line.
+
+You are given a **0-indexed** integer array `tickets` of length `n` where the number of tickets that the `i^(th)` person would like to buy is `tickets[i]`.
+
+Each person takes **exactly 1 second** to buy a ticket. A person can only buy **1 ticket at a time** and has to go back to **the end** of the line (which happens **instantaneously**) in order to buy more tickets. If a person does not have any tickets left to buy, the person will **leave**the line.
+
+Return the **time taken** for the person **initially** at position **k******(0-indexed) to finish buying tickets.
+
+## Examples & Test Cases
+
+**Example 1:**
+
+**Input:** tickets = [2,3,2], k = 2
+
+**Output:** 6
+
+**Explanation:**
+
+	- The queue starts as [2,3,2], where the kth person is underlined.
+
+	- After the person at the front has bought a ticket, the queue becomes [3,2,1] at 1 second.
+
+	- Continuing this process, the queue becomes [2,1,2] at 2 seconds.
+
+	- Continuing this process, the queue becomes [1,2,1] at 3 seconds.
+
+	- Continuing this process, the queue becomes [2,1] at 4 seconds. Note: the person at the front left the queue.
+
+	- Continuing this process, the queue becomes [1,1] at 5 seconds.
+
+	- Continuing this process, the queue becomes [1] at 6 seconds. The kth person has bought all their tickets, so return 6.
+
+**Example 2:**
+
+**Input:** tickets = [5,1,1,1], k = 0
+
+**Output:** 8
+
+**Explanation:**
+
+	- The queue starts as [5,1,1,1], where the kth person is underlined.
+
+	- After the person at the front has bought a ticket, the queue becomes [1,1,1,4] at 1 second.
+
+	- Continuing this process for 3 seconds, the queue becomes [4] at 4 seconds.
+
+	- Continuing this process for 4 seconds, the queue becomes [] at 8 seconds. The kth person has bought all their tickets, so return 8.
+
+### Raw Sample Test Cases
+```text
+[2,3,2]
+2
+---
+[5,1,1,1]
+0
+```
+
+## Constraints
+
+- `n == tickets.length`
+- - `1 <= n <= 100`
+- - `1 <= tickets[i] <= 100`
+- - `0 <= k < n`
+
+---
+
+## Complexity & Submission Metrics
+
+| Metric | Value |
+| --- | --- |
+| **Time Complexity** | `O(n)` *(estimated)* |
+| **Space Complexity** | `O(n)` *(estimated)* |
+| **Runtime** | 29 ms (Beats 5.0%) |
+| **Memory** | 42.6 MB (Beats 58.7%) |
+| **Language** | Java |
+| **Synced At** | 2026-12-13T14:29:10.424Z |
+
+## Hints
+<details>
+<summary>Hint 1</summary>
+
+Loop through the line of people and decrement the number of tickets for each to buy one at a time as if simulating the line moving forward. Keep track of how many tickets have been sold up until person k has no more tickets to buy.
+
+</details>
+
+<details>
+<summary>Hint 2</summary>
+
+Remember that those who have no more tickets to buy will leave the line.
+
+</details>
+
+---
+
+[← Back to Repository Dashboard](../../../README.md)

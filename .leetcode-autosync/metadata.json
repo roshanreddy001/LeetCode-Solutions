@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-13T12:27:15.325Z",
+  "updatedAt": "2026-12-13T14:29:11.322Z",
   "summary": {
-    "totalSolved": 33,
-    "easy": 19,
+    "totalSolved": 34,
+    "easy": 20,
     "medium": 14,
     "hard": 0
   },
@@ -635,6 +635,25 @@
       "url": "https://leetcode.com/problems/number-of-recent-calls/",
       "lastSyncedAt": "2026-12-13T12:27:10.951Z",
       "versionsCount": 2
+    },
+    {
+      "number": "2073",
+      "slug": "time-needed-to-buy-tickets",
+      "title": "Time Needed to Buy Tickets",
+      "difficulty": "Easy",
+      "primaryTopic": "Queue",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Queue/Easy/2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.java",
+      "runtime": "29 ms",
+      "memory": "42.6 MB",
+      "url": "https://leetcode.com/problems/time-needed-to-buy-tickets/",
+      "lastSyncedAt": "2026-12-13T14:29:07.035Z",
+      "versionsCount": 1
     }
   ]
 }
