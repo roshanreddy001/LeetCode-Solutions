@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-13T14:29:11.309Z",
+  "updatedAt": "2026-12-13T14:32:11.151Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1261,6 +1261,39 @@
       "url": "https://leetcode.com/problems/time-needed-to-buy-tickets/",
       "submittedAt": "2026-12-13T14:29:07.035Z",
       "syncedAt": "2026-12-13T14:29:10.424Z",
+      "syncStatus": "synced",
+      "commitSha": "3bd65f20870ebe3ef24a4aa59646b8bc488b2080"
+    },
+    {
+      "id": "time-needed-to-buy-tickets-java-1797172330436",
+      "submissionId": "2216211787",
+      "number": "2073",
+      "slug": "time-needed-to-buy-tickets",
+      "title": "Time Needed to Buy Tickets",
+      "difficulty": "Easy",
+      "primaryTopicId": "queue",
+      "primaryTopicLabel": "Queue",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Queue",
+        "Simulation"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "985019d0b5cc8b98760d995a504693150a7f31d8d1c37491e067278c57ae1236",
+      "version": 2,
+      "duplicateStatus": "updated-solution",
+      "filePath": "Queue/Easy/2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.java",
+      "runtime": "30 ms",
+      "runtimePercentile": 5.001399999999993,
+      "memory": "42.6 MB",
+      "memoryPercentile": 58.66470000000001,
+      "url": "https://leetcode.com/problems/time-needed-to-buy-tickets/",
+      "submittedAt": "2026-12-13T14:32:06.625Z",
+      "syncedAt": "2026-12-13T14:32:10.436Z",
       "syncStatus": "synced",
       "commitSha": null
     }

@@ -1,6 +1,6 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-13T14:29:11.322Z",
+  "updatedAt": "2026-12-13T14:32:11.164Z",
   "summary": {
     "totalSolved": 34,
     "easy": 20,
@@ -649,11 +649,11 @@
         "Java"
       ],
       "filePath": "Queue/Easy/2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.java",
-      "runtime": "29 ms",
+      "runtime": "30 ms",
       "memory": "42.6 MB",
       "url": "https://leetcode.com/problems/time-needed-to-buy-tickets/",
-      "lastSyncedAt": "2026-12-13T14:29:07.035Z",
-      "versionsCount": 1
+      "lastSyncedAt": "2026-12-13T14:32:06.625Z",
+      "versionsCount": 2
     }
   ]
 }

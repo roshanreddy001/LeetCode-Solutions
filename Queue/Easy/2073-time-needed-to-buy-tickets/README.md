@@ -86,10 +86,10 @@ Return the **time taken** for the person **initially** at position **k******(0-i
 | --- | --- |
 | **Time Complexity** | `O(n)` *(estimated)* |
 | **Space Complexity** | `O(n)` *(estimated)* |
-| **Runtime** | 29 ms (Beats 5.0%) |
+| **Runtime** | 30 ms (Beats 5.0%) |
 | **Memory** | 42.6 MB (Beats 58.7%) |
 | **Language** | Java |
-| **Synced At** | 2026-12-13T14:29:10.424Z |
+| **Synced At** | 2026-12-13T14:32:10.436Z |
 
 ## Hints
 <details>
