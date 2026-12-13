@@ -1,10 +1,27 @@
 [
   {
-    "id": "1797151644536-backup",
-    "timestamp": "2026-12-13T08:47:24.536Z",
+    "id": "1797164570012-wc3c3",
+    "timestamp": "2026-12-13T12:22:49.234Z",
     "level": "success",
+    "action": "synced",
+    "slug": "number-of-recent-calls",
+    "title": "Number of Recent Calls",
+    "filePath": "Design Data Structures/Easy/0933-number-of-recent-calls/0933-number-of-recent-calls.java",
+    "message": "Synced #933 Number of Recent Calls → Design Data Structures/Easy/0933-number-of-recent-calls/0933-number-of-recent-calls.java"
+  },
+  {
+    "action": "cloud-restore",
+    "id": "1797152441630-2g4ji",
+    "level": "info",
+    "message": "Restored 36 record(s) from GitHub (state.json). Total synced: 36.",
+    "timestamp": "2026-12-13T09:00:41.630Z"
+  },
+  {
     "action": "cloud-backup",
-    "message": "Backed up 36 submission(s), revision notes, and audit logs to GitHub."
+    "id": "1797151644536-backup",
+    "level": "success",
+    "message": "Backed up 36 submission(s), revision notes, and audit logs to GitHub.",
+    "timestamp": "2026-12-13T08:47:24.536Z"
   },
   {
     "action": "synced",

@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **32** |
-| Easy | 18 |
+| **Total Unique Solved** | **33** |
+| Easy | 19 |
 | Medium | 14 |
 | Hard | 0 |
 | **Overall DSA Readiness** | **2.4%** |
 | **DSA Topic Coverage** | **8 / 29** (27.6%) |
-| Current Streak | 12d (Longest: 12d) |
-| Weekly Target | 0 / 14 solved |
+| Current Streak | 13d (Longest: 13d) |
+| Weekly Target | 1 / 14 solved |
 | Milestones Unlocked | Builder (6 / 56 tiers) |
-| Synced Submissions | 36 |
+| Synced Submissions | 37 |
 
-Distribution: **Easy 56%** · **Medium 44%** · **Hard 0%**
+Distribution: **Easy 58%** · **Medium 42%** · **Hard 0%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -51,7 +51,7 @@ Distribution: **Easy 56%** · **Medium 44%** · **Hard 0%**
 | [Math and Number Theory](Math%20and%20Number%20Theory) | 2 | 0 | 0 | **2** | 2 / 100 | Beginner | `░░░░░░░░` 2% |
 | [Intervals](Intervals) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Matrix](Matrix) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
-| [Design Data Structures](Design%20Data%20Structures) | 0 | 2 | 0 | **2** | 6 / 100 | Beginner | `░░░░░░░░` 6% |
+| [Design Data Structures](Design%20Data%20Structures) | 1 | 2 | 0 | **3** | 7 / 100 | Beginner | `█░░░░░░░` 7% |
 
 ## Specialized Tracks (Database, Bash / Shell, JavaScript)
 
@@ -65,6 +65,7 @@ Distribution: **Easy 56%** · **Medium 44%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [933. Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | Design Data Structures | Java | 213 ms / 56.1 MB | [Solution](Design%20Data%20Structures/Easy/0933-number-of-recent-calls/0933-number-of-recent-calls.java) |
 | [622. Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | Medium | Design Data Structures | Java | 5 ms / 46.3 MB | [Solution](Design%20Data%20Structures/Medium/0622-design-circular-queue/0622-design-circular-queue.java) |
 | [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Linked List | Java | 0 ms / 43.5 MB | [Solution](Linked%20List/Easy/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.java) |
 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Two Pointers | Java | 1 ms / 46 MB | [Solution](Two%20Pointers/Easy/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 56%** · **Medium 44%** · **Hard 0%**
 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Arrays | Java | 3 ms / 46.4 MB | [Solution](Arrays/Easy/0001-two-sum.java) |
 | [349. Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Two Pointers | Java | 3 ms / 45.3 MB | [Solution](Two%20Pointers/Easy/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java) |
 | [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Two Pointers | Java | 0 ms / 43.9 MB | [Solution](Two%20Pointers/Easy/0088-merge-sorted-array/0088-merge-sorted-array.java) |
-| [202. Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Two Pointers | Java | 14 ms / 43.4 MB | [Solution](Two%20Pointers/Easy/0202-happy-number/0202-happy-number.java) |
 
 ---
 

@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-13T08:47:24.538Z",
+  "updatedAt": "2026-12-13T12:22:50.025Z",
   "summary": {
-    "totalSolved": 32,
-    "easy": 18,
+    "totalSolved": 33,
+    "easy": 19,
     "medium": 14,
     "hard": 0
   },
@@ -615,6 +615,25 @@
       "memory": "46.3 MB",
       "url": "https://leetcode.com/problems/design-circular-queue/",
       "lastSyncedAt": "2026-12-12T17:04:31.327Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "933",
+      "slug": "number-of-recent-calls",
+      "title": "Number of Recent Calls",
+      "difficulty": "Easy",
+      "primaryTopic": "Design Data Structures",
+      "secondaryTopics": [
+        "Queue"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Design Data Structures/Easy/0933-number-of-recent-calls/0933-number-of-recent-calls.java",
+      "runtime": "213 ms",
+      "memory": "56.1 MB",
+      "url": "https://leetcode.com/problems/number-of-recent-calls/",
+      "lastSyncedAt": "2026-12-13T12:22:45.654Z",
       "versionsCount": 1
     }
   ]
