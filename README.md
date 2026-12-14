@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **35** |
+| **Total Unique Solved** | **36** |
 | Easy | 21 |
 | Medium | 14 |
-| Hard | 0 |
-| **Overall DSA Readiness** | **2.5%** |
+| Hard | 1 |
+| **Overall DSA Readiness** | **2.7%** |
 | **DSA Topic Coverage** | **9 / 29** (31%) |
 | Current Streak | 14d (Longest: 14d) |
-| Weekly Target | 3 / 14 solved |
-| Milestones Unlocked | Builder (7 / 56 tiers) |
-| Synced Submissions | 41 |
+| Weekly Target | 4 / 14 solved |
+| Milestones Unlocked | Builder (8 / 56 tiers) |
+| Synced Submissions | 42 |
 
-Distribution: **Easy 60%** · **Medium 40%** · **Hard 0%**
+Distribution: **Easy 58%** · **Medium 39%** · **Hard 3%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -31,7 +31,7 @@ Distribution: **Easy 60%** · **Medium 40%** · **Hard 0%**
 | [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Sorting](Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Binary Search](Binary%20Search) | 2 | 2 | 0 | **4** | 8 / 100 | Beginner | `█░░░░░░░` 8% |
-| [Linked List](Linked%20List) | 8 | 9 | 0 | **17** | 35 / 100 | Developing | `███░░░░░` 35% |
+| [Linked List](Linked%20List) | 8 | 9 | 1 | **18** | 40 / 100 | Developing | `███░░░░░` 40% |
 | [Stack](Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Queue](Queue) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Monotonic Stack](Monotonic%20Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
@@ -65,6 +65,7 @@ Distribution: **Easy 60%** · **Medium 40%** · **Hard 0%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | Linked List | Java | 0 ms / 45.7 MB | [Solution](Linked%20List/Hard/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java) |
 | [234. Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy | Linked List | Java | 5 ms / 94.1 MB | [Solution](Linked%20List/Easy/0234-palindrome-linked-list/0234-palindrome-linked-list.java) |
 | [2073. Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Easy | Queue | Java | 30 ms / 42.6 MB | [Solution](Queue/Easy/2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.java) |
 | [933. Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | Design Data Structures | Java | 22 ms / 50.5 MB | [Solution](Design%20Data%20Structures/Easy/0933-number-of-recent-calls/0933-number-of-recent-calls.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 60%** · **Medium 40%** · **Hard 0%**
 | [707. Design Linked List](https://leetcode.com/problems/design-linked-list/) | Medium | Design Data Structures | Java | 10 ms / 46.3 MB | [Solution](Design%20Data%20Structures/Medium/0707-design-linked-list/0707-design-linked-list.java) |
 | [13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hashing | Java | 8 ms / 45.8 MB | [Solution](Hashing/Easy/0013-roman-to-integer/0013-roman-to-integer.java) |
 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math and Number Theory | Java | 14 ms / 45.2 MB | [Solution](Math%20and%20Number%20Theory/Easy/0009-palindrome-number.java) |
-| [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Arrays | Java | 3 ms / 46.4 MB | [Solution](Arrays/Easy/0001-two-sum.java) |
 
 ---
 

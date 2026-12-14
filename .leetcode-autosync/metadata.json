@@ -1,11 +1,11 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-14T10:05:03.256Z",
+  "updatedAt": "2026-12-14T13:43:48.898Z",
   "summary": {
-    "totalSolved": 35,
+    "totalSolved": 36,
     "easy": 21,
     "medium": 14,
-    "hard": 0
+    "hard": 1
   },
   "problems": [
     {
@@ -674,6 +674,25 @@
       "memory": "94.1 MB",
       "url": "https://leetcode.com/problems/palindrome-linked-list/",
       "lastSyncedAt": "2026-12-14T10:04:59.297Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "25",
+      "slug": "reverse-nodes-in-k-group",
+      "title": "Reverse Nodes in k-Group",
+      "difficulty": "Hard",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Recursion"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Hard/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java",
+      "runtime": "0 ms",
+      "memory": "45.7 MB",
+      "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+      "lastSyncedAt": "2026-12-14T13:43:44.492Z",
       "versionsCount": 1
     }
   ]

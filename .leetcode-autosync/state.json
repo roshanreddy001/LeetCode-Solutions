@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-14T10:05:03.242Z",
+  "updatedAt": "2026-12-14T13:43:48.884Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1331,6 +1331,38 @@
       "submittedAt": "2026-12-14T10:04:59.297Z",
       "syncedAt": "2026-12-14T10:05:02.591Z",
       "syncStatus": "synced",
+      "commitSha": "186069859cd32a4ff62da605b2f66e8142568b8a"
+    },
+    {
+      "id": "reverse-nodes-in-k-group-java-1797255828068",
+      "submissionId": "2216914353",
+      "number": "25",
+      "slug": "reverse-nodes-in-k-group",
+      "title": "Reverse Nodes in k-Group",
+      "difficulty": "Hard",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Recursion"
+      ],
+      "rawTags": [
+        "Linked List",
+        "Recursion"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "54eafd0869eea324bdfe7de3729e9a1c84bd0a3a6997a17048d6b39fc30a652c",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Hard/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java",
+      "runtime": "0 ms",
+      "runtimePercentile": 100,
+      "memory": "45.7 MB",
+      "memoryPercentile": 69.2667,
+      "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+      "submittedAt": "2026-12-14T13:43:44.492Z",
+      "syncedAt": "2026-12-14T13:43:48.068Z",
+      "syncStatus": "synced",
       "commitSha": null
     }
   ],
@@ -1342,13 +1374,19 @@
       "reviewCount": 1
     },
     "intersection-of-two-linked-lists": {
-      "flagged": true
+      "flagged": true,
+      "lastReviewedAt": "2026-12-14T10:10:19.347Z",
+      "nextReviewAt": "2026-12-17T10:10:19.347Z",
+      "reviewCount": 1
     },
     "linked-list-cycle-ii": {
       "flagged": true
     },
     "middle-of-the-linked-list": {
-      "flagged": true
+      "flagged": true,
+      "lastReviewedAt": "2026-12-14T10:11:26.499Z",
+      "nextReviewAt": "2026-12-17T10:11:26.499Z",
+      "reviewCount": 1
     },
     "remove-duplicates-from-sorted-array": {
       "flagged": true
@@ -1366,7 +1404,10 @@
       "flagged": true
     },
     "reverse-linked-list": {
-      "flagged": true
+      "flagged": true,
+      "lastReviewedAt": "2026-12-14T10:10:44.849Z",
+      "nextReviewAt": "2026-12-29T10:10:44.849Z",
+      "reviewCount": 5
     },
     "time-needed-to-buy-tickets": {
       "flagged": true
@@ -1383,7 +1424,7 @@
     "updateRepoReadme": true,
     "commitMessageTemplate": "[{difficulty}] {number}. {title} ({topic}) - {language}",
     "theme": "dark",
-    "themePalette": "indigo",
+    "themePalette": "lavender",
     "showLeetCodeOverlay": true,
     "defaultBranch": "main",
     "leetcodeOrigin": "https://leetcode.com",

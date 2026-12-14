@@ -1,13 +1,23 @@
 [
   {
-    "id": "1797242703241-jvpwe",
-    "timestamp": "2026-12-14T10:05:02.591Z",
+    "id": "1797255828882-bsec8",
+    "timestamp": "2026-12-14T13:43:48.068Z",
     "level": "success",
     "action": "synced",
-    "slug": "palindrome-linked-list",
-    "title": "Palindrome Linked List",
+    "slug": "reverse-nodes-in-k-group",
+    "title": "Reverse Nodes in k-Group",
+    "filePath": "Linked List/Hard/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java",
+    "message": "Synced #25 Reverse Nodes in k-Group → Linked List/Hard/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java"
+  },
+  {
+    "action": "synced",
     "filePath": "Linked List/Easy/0234-palindrome-linked-list/0234-palindrome-linked-list.java",
-    "message": "Synced #234 Palindrome Linked List → Linked List/Easy/0234-palindrome-linked-list/0234-palindrome-linked-list.java"
+    "id": "1797242703241-jvpwe",
+    "level": "success",
+    "message": "Synced #234 Palindrome Linked List → Linked List/Easy/0234-palindrome-linked-list/0234-palindrome-linked-list.java",
+    "slug": "palindrome-linked-list",
+    "timestamp": "2026-12-14T10:05:02.591Z",
+    "title": "Palindrome Linked List"
   },
   {
     "action": "ignored-non-accepted",
