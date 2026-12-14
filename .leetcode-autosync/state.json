@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-13T14:32:11.151Z",
+  "updatedAt": "2026-12-14T10:05:03.242Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1295,6 +1295,42 @@
       "submittedAt": "2026-12-13T14:32:06.625Z",
       "syncedAt": "2026-12-13T14:32:10.436Z",
       "syncStatus": "synced",
+      "commitSha": "1b4e4e7a4feb37155de58d3f80c7cd68ac4a4773"
+    },
+    {
+      "id": "palindrome-linked-list-java-1797242702591",
+      "submissionId": "2216786314",
+      "number": "234",
+      "slug": "palindrome-linked-list",
+      "title": "Palindrome Linked List",
+      "difficulty": "Easy",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers",
+        "Stack",
+        "Recursion"
+      ],
+      "rawTags": [
+        "Linked List",
+        "Two Pointers",
+        "Stack",
+        "Recursion"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "a62a39a5c2ebfa37cbf323f2fb2fa6b6678903e8107f83ae2e2fab333a4d8538",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Easy/0234-palindrome-linked-list/0234-palindrome-linked-list.java",
+      "runtime": "5 ms",
+      "runtimePercentile": 47.53960000000001,
+      "memory": "94.1 MB",
+      "memoryPercentile": 43.50650000000002,
+      "url": "https://leetcode.com/problems/palindrome-linked-list/",
+      "submittedAt": "2026-12-14T10:04:59.297Z",
+      "syncedAt": "2026-12-14T10:05:02.591Z",
+      "syncStatus": "synced",
       "commitSha": null
     }
   ],
@@ -1325,6 +1361,15 @@
     },
     "two-sum": {
       "flagged": false
+    },
+    "number-of-recent-calls": {
+      "flagged": true
+    },
+    "reverse-linked-list": {
+      "flagged": true
+    },
+    "time-needed-to-buy-tickets": {
+      "flagged": true
     }
   },
   "topicOverrides": {},

@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-13T14:32:11.164Z",
+  "updatedAt": "2026-12-14T10:05:03.256Z",
   "summary": {
-    "totalSolved": 34,
-    "easy": 20,
+    "totalSolved": 35,
+    "easy": 21,
     "medium": 14,
     "hard": 0
   },
@@ -654,6 +654,27 @@
       "url": "https://leetcode.com/problems/time-needed-to-buy-tickets/",
       "lastSyncedAt": "2026-12-13T14:32:06.625Z",
       "versionsCount": 2
+    },
+    {
+      "number": "234",
+      "slug": "palindrome-linked-list",
+      "title": "Palindrome Linked List",
+      "difficulty": "Easy",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers",
+        "Stack",
+        "Recursion"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Easy/0234-palindrome-linked-list/0234-palindrome-linked-list.java",
+      "runtime": "5 ms",
+      "memory": "94.1 MB",
+      "url": "https://leetcode.com/problems/palindrome-linked-list/",
+      "lastSyncedAt": "2026-12-14T10:04:59.297Z",
+      "versionsCount": 1
     }
   ]
 }
