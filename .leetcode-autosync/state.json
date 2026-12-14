@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-14T13:43:48.884Z",
+  "updatedAt": "2026-12-14T16:03:21.134Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1363,6 +1363,35 @@
       "submittedAt": "2026-12-14T13:43:44.492Z",
       "syncedAt": "2026-12-14T13:43:48.068Z",
       "syncStatus": "synced",
+      "commitSha": "2f29a745611e08c0d642d8f83fa8ab1d57501545"
+    },
+    {
+      "id": "odd-even-linked-list-java-1797264200443",
+      "submissionId": "2217015860",
+      "number": "328",
+      "slug": "odd-even-linked-list",
+      "title": "Odd Even Linked List",
+      "difficulty": "Medium",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [],
+      "rawTags": [
+        "Linked List"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "8987097a4216f7b946499ee1389a8d1bdcbbf76c0d8bf876bcf98fcd1b85853b",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Medium/0328-odd-even-linked-list/0328-odd-even-linked-list.java",
+      "runtime": "0 ms",
+      "runtimePercentile": 100,
+      "memory": "45.8 MB",
+      "memoryPercentile": 50.0262,
+      "url": "https://leetcode.com/problems/odd-even-linked-list/",
+      "submittedAt": "2026-12-14T16:03:16.974Z",
+      "syncedAt": "2026-12-14T16:03:20.443Z",
+      "syncStatus": "synced",
       "commitSha": null
     }
   ],
@@ -1424,7 +1453,7 @@
     "updateRepoReadme": true,
     "commitMessageTemplate": "[{difficulty}] {number}. {title} ({topic}) - {language}",
     "theme": "dark",
-    "themePalette": "lavender",
+    "themePalette": "sunset",
     "showLeetCodeOverlay": true,
     "defaultBranch": "main",
     "leetcodeOrigin": "https://leetcode.com",

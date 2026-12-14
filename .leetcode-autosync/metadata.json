@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-14T13:43:48.898Z",
+  "updatedAt": "2026-12-14T16:03:21.148Z",
   "summary": {
-    "totalSolved": 36,
+    "totalSolved": 37,
     "easy": 21,
-    "medium": 14,
+    "medium": 15,
     "hard": 1
   },
   "problems": [
@@ -693,6 +693,23 @@
       "memory": "45.7 MB",
       "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
       "lastSyncedAt": "2026-12-14T13:43:44.492Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "328",
+      "slug": "odd-even-linked-list",
+      "title": "Odd Even Linked List",
+      "difficulty": "Medium",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Medium/0328-odd-even-linked-list/0328-odd-even-linked-list.java",
+      "runtime": "0 ms",
+      "memory": "45.8 MB",
+      "url": "https://leetcode.com/problems/odd-even-linked-list/",
+      "lastSyncedAt": "2026-12-14T16:03:16.974Z",
       "versionsCount": 1
     }
   ]
