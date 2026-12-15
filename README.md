@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **37** |
+| **Total Unique Solved** | **38** |
 | Easy | 21 |
-| Medium | 15 |
+| Medium | 16 |
 | Hard | 1 |
-| **Overall DSA Readiness** | **2.8%** |
+| **Overall DSA Readiness** | **2.9%** |
 | **DSA Topic Coverage** | **9 / 29** (31%) |
-| Current Streak | 14d (Longest: 14d) |
-| Weekly Target | 5 / 14 solved |
+| Current Streak | 15d (Longest: 15d) |
+| Weekly Target | 6 / 14 solved |
 | Milestones Unlocked | Builder (8 / 56 tiers) |
-| Synced Submissions | 43 |
+| Synced Submissions | 44 |
 
-Distribution: **Easy 57%** · **Medium 41%** · **Hard 2%**
+Distribution: **Easy 55%** · **Medium 42%** · **Hard 3%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -31,7 +31,7 @@ Distribution: **Easy 57%** · **Medium 41%** · **Hard 2%**
 | [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Sorting](Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Binary Search](Binary%20Search) | 2 | 2 | 0 | **4** | 8 / 100 | Beginner | `█░░░░░░░` 8% |
-| [Linked List](Linked%20List) | 8 | 10 | 1 | **19** | 43 / 100 | Developing | `███░░░░░` 43% |
+| [Linked List](Linked%20List) | 8 | 11 | 1 | **20** | 46 / 100 | Developing | `████░░░░` 46% |
 | [Stack](Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Queue](Queue) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Monotonic Stack](Monotonic%20Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
@@ -65,6 +65,7 @@ Distribution: **Easy 57%** · **Medium 41%** · **Hard 2%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [92. Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Medium | Linked List | Java | 6 ms / 42.5 MB | [Solution](Linked%20List/Medium/0092-reverse-linked-list-ii/0092-reverse-linked-list-ii.java) |
 | [328. Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | Medium | Linked List | Java | 0 ms / 45.8 MB | [Solution](Linked%20List/Medium/0328-odd-even-linked-list/0328-odd-even-linked-list.java) |
 | [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | Linked List | Java | 0 ms / 45.7 MB | [Solution](Linked%20List/Hard/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java) |
 | [234. Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy | Linked List | Java | 5 ms / 94.1 MB | [Solution](Linked%20List/Easy/0234-palindrome-linked-list/0234-palindrome-linked-list.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 57%** · **Medium 41%** · **Hard 2%**
 | [1290. Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | Easy | Linked List | Java | 0 ms / 42.4 MB | [Solution](Linked%20List/Easy/1290-convert-binary-number-in-a-linked-list-to-integer/1290-convert-binary-number-in-a-linked-list-to-integer.java) |
 | [237. Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | Medium | Linked List | Java | 0 ms / 44.9 MB | [Solution](Linked%20List/Medium/0237-delete-node-in-a-linked-list/0237-delete-node-in-a-linked-list.java) |
 | [707. Design Linked List](https://leetcode.com/problems/design-linked-list/) | Medium | Design Data Structures | Java | 10 ms / 46.3 MB | [Solution](Design%20Data%20Structures/Medium/0707-design-linked-list/0707-design-linked-list.java) |
-| [13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hashing | Java | 8 ms / 45.8 MB | [Solution](Hashing/Easy/0013-roman-to-integer/0013-roman-to-integer.java) |
 
 ---
 

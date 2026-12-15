@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-14T16:03:21.134Z",
+  "updatedAt": "2026-12-15T05:53:28.042Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1392,6 +1392,35 @@
       "submittedAt": "2026-12-14T16:03:16.974Z",
       "syncedAt": "2026-12-14T16:03:20.443Z",
       "syncStatus": "synced",
+      "commitSha": "f409609591ff367fa9c30f5eb05468b11c4c04dd"
+    },
+    {
+      "id": "reverse-linked-list-ii-java-1797314006942",
+      "submissionId": "2217383947",
+      "number": "92",
+      "slug": "reverse-linked-list-ii",
+      "title": "Reverse Linked List II",
+      "difficulty": "Medium",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [],
+      "rawTags": [
+        "Linked List"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "43e67653aef7c5fec725cff542627c8a33f88f7dcd3fc9bbb6572c0952acda60",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Medium/0092-reverse-linked-list-ii/0092-reverse-linked-list-ii.java",
+      "runtime": "6 ms",
+      "runtimePercentile": 0.3689000000000022,
+      "memory": "42.5 MB",
+      "memoryPercentile": 42.54369999999999,
+      "url": "https://leetcode.com/problems/reverse-linked-list-ii/",
+      "submittedAt": "2026-12-15T05:53:23.069Z",
+      "syncedAt": "2026-12-15T05:53:26.942Z",
+      "syncStatus": "synced",
       "commitSha": null
     }
   ],
@@ -1453,7 +1482,7 @@
     "updateRepoReadme": true,
     "commitMessageTemplate": "[{difficulty}] {number}. {title} ({topic}) - {language}",
     "theme": "dark",
-    "themePalette": "sunset",
+    "themePalette": "tokyo",
     "showLeetCodeOverlay": true,
     "defaultBranch": "main",
     "leetcodeOrigin": "https://leetcode.com",
