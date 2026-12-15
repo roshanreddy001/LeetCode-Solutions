@@ -1,11 +1,11 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-15T05:53:28.055Z",
+  "updatedAt": "2026-12-15T11:30:09.937Z",
   "summary": {
-    "totalSolved": 38,
+    "totalSolved": 39,
     "easy": 21,
     "medium": 16,
-    "hard": 1
+    "hard": 2
   },
   "problems": [
     {
@@ -727,6 +727,27 @@
       "memory": "42.5 MB",
       "url": "https://leetcode.com/problems/reverse-linked-list-ii/",
       "lastSyncedAt": "2026-12-15T05:53:23.069Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "23",
+      "slug": "merge-k-sorted-lists",
+      "title": "Merge k Sorted Lists",
+      "difficulty": "Hard",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Heap / Priority Queue",
+        "Sorting",
+        "Recursion"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Hard/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java",
+      "runtime": "9 ms",
+      "memory": "45.7 MB",
+      "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+      "lastSyncedAt": "2026-12-15T11:30:05.425Z",
       "versionsCount": 1
     }
   ]

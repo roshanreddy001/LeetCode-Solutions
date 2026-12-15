@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-15T05:53:28.042Z",
+  "updatedAt": "2026-12-15T11:30:09.923Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1421,6 +1421,43 @@
       "submittedAt": "2026-12-15T05:53:23.069Z",
       "syncedAt": "2026-12-15T05:53:26.942Z",
       "syncStatus": "synced",
+      "commitSha": "1f996d519842e7bcfec5cfa6b12262f3e9dfb83c"
+    },
+    {
+      "id": "merge-k-sorted-lists-java-1797334209243",
+      "submissionId": "2217617532",
+      "number": "23",
+      "slug": "merge-k-sorted-lists",
+      "title": "Merge k Sorted Lists",
+      "difficulty": "Hard",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Heap / Priority Queue",
+        "Sorting",
+        "Recursion"
+      ],
+      "rawTags": [
+        "Linked List",
+        "Divide and Conquer",
+        "Heap (Priority Queue)",
+        "Merge Sort",
+        "Tournament Sort"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "319c523f2678957c92230432a7999d4906cff35829247eaaf701ac94920c602e",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Hard/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java",
+      "runtime": "9 ms",
+      "runtimePercentile": 18.72070000000001,
+      "memory": "45.7 MB",
+      "memoryPercentile": 96.2139,
+      "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+      "submittedAt": "2026-12-15T11:30:05.425Z",
+      "syncedAt": "2026-12-15T11:30:09.243Z",
+      "syncStatus": "synced",
       "commitSha": null
     }
   ],
@@ -1432,7 +1469,7 @@
       "reviewCount": 1
     },
     "intersection-of-two-linked-lists": {
-      "flagged": true,
+      "flagged": false,
       "lastReviewedAt": "2026-12-14T10:10:19.347Z",
       "nextReviewAt": "2026-12-17T10:10:19.347Z",
       "reviewCount": 1
@@ -1462,12 +1499,15 @@
       "flagged": true
     },
     "reverse-linked-list": {
-      "flagged": true,
+      "flagged": false,
       "lastReviewedAt": "2026-12-14T10:10:44.849Z",
       "nextReviewAt": "2026-12-29T10:10:44.849Z",
       "reviewCount": 5
     },
     "time-needed-to-buy-tickets": {
+      "flagged": true
+    },
+    "reverse-linked-list-ii": {
       "flagged": true
     }
   },
