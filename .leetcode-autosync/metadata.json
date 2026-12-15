@@ -1,6 +1,6 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-15T13:15:09.677Z",
+  "updatedAt": "2026-12-15T13:20:05.084Z",
   "summary": {
     "totalSolved": 41,
     "easy": 21,
@@ -783,10 +783,10 @@
       ],
       "filePath": "Linked List/Medium/0086-partition-list/0086-partition-list.java",
       "runtime": "0 ms",
-      "memory": "43 MB",
+      "memory": "43.2 MB",
       "url": "https://leetcode.com/problems/partition-list/",
-      "lastSyncedAt": "2026-12-15T13:15:05.808Z",
-      "versionsCount": 1
+      "lastSyncedAt": "2026-12-15T13:20:00.881Z",
+      "versionsCount": 2
     }
   ]
 }

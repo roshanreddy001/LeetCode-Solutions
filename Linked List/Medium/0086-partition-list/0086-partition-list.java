@@ -19,17 +19,15 @@ class Solution {
         ListNode ghead=g;
         ListNode lhead=l;
         while(temp!=null){
-            
+            ListNode next=temp.next;
             if(temp.val<x){
-                ListNode dummy=new ListNode(temp.val);
-                l.next=dummy;
+                l.next=temp;
                 l=l.next;
             }else{
-                ListNode dummy=new ListNode(temp.val);
-                g.next=dummy;
+                g.next=temp;
                 g=g.next;
             }
-            temp=temp.next;
+            temp=next;
         }
         g.next=null;
         l.next=ghead.next;

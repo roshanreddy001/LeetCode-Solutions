@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-15T13:15:09.665Z",
+  "updatedAt": "2026-12-15T13:20:05.069Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1521,6 +1521,38 @@
       "url": "https://leetcode.com/problems/partition-list/",
       "submittedAt": "2026-12-15T13:15:05.808Z",
       "syncedAt": "2026-12-15T13:15:08.754Z",
+      "syncStatus": "synced",
+      "commitSha": "185326328cec12baa3ab7e9a319e2ca58a4943a2"
+    },
+    {
+      "id": "partition-list-java-1797340804194",
+      "submissionId": "2217675617",
+      "number": "86",
+      "slug": "partition-list",
+      "title": "Partition List",
+      "difficulty": "Medium",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers"
+      ],
+      "rawTags": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "7d795e99e2d35cd5bda22ae08944b537acbcca6db95ea948b1dcd4b90059b3ba",
+      "version": 2,
+      "duplicateStatus": "updated-solution",
+      "filePath": "Linked List/Medium/0086-partition-list/0086-partition-list.java",
+      "runtime": "0 ms",
+      "runtimePercentile": 100,
+      "memory": "43.2 MB",
+      "memoryPercentile": 77.4604,
+      "url": "https://leetcode.com/problems/partition-list/",
+      "submittedAt": "2026-12-15T13:20:00.881Z",
+      "syncedAt": "2026-12-15T13:20:04.194Z",
       "syncStatus": "synced",
       "commitSha": null
     }
