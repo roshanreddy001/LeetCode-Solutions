@@ -1,13 +1,37 @@
 [
   {
-    "id": "1797334209921-vee05",
-    "timestamp": "2026-12-15T11:30:09.243Z",
+    "id": "1797335782547-nx93c",
+    "timestamp": "2026-12-15T11:56:21.825Z",
     "level": "success",
     "action": "synced",
-    "slug": "merge-k-sorted-lists",
-    "title": "Merge k Sorted Lists",
+    "slug": "rotate-list",
+    "title": "Rotate List",
+    "filePath": "Linked List/Medium/0061-rotate-list/0061-rotate-list.java",
+    "message": "Synced #61 Rotate List → Linked List/Medium/0061-rotate-list/0061-rotate-list.java"
+  },
+  {
+    "action": "mobile-date-import",
+    "id": "1797334339730-5drg3",
+    "level": "info",
+    "message": "Date import (2026-01-01 → 2026-12-31): synced 0, skipped 35, failed 0.",
+    "timestamp": "2026-12-15T11:32:19.730Z"
+  },
+  {
+    "action": "mobile-date-import",
+    "id": "1797334311203-mf6zy",
+    "level": "info",
+    "message": "Date import (2026-12-15): synced 0, skipped 2, failed 0.",
+    "timestamp": "2026-12-15T11:31:51.203Z"
+  },
+  {
+    "action": "synced",
     "filePath": "Linked List/Hard/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java",
-    "message": "Synced #23 Merge k Sorted Lists → Linked List/Hard/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java"
+    "id": "1797334209921-vee05",
+    "level": "success",
+    "message": "Synced #23 Merge k Sorted Lists → Linked List/Hard/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java",
+    "slug": "merge-k-sorted-lists",
+    "timestamp": "2026-12-15T11:30:09.243Z",
+    "title": "Merge k Sorted Lists"
   },
   {
     "action": "synced",

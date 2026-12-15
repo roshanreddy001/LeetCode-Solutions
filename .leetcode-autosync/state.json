@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-15T11:30:09.923Z",
+  "updatedAt": "2026-12-15T11:56:22.548Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1457,6 +1457,38 @@
       "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
       "submittedAt": "2026-12-15T11:30:05.425Z",
       "syncedAt": "2026-12-15T11:30:09.243Z",
+      "syncStatus": "synced",
+      "commitSha": "65d4c4cada8a266bab6ddd2a2cbfb5689dd5c142"
+    },
+    {
+      "id": "rotate-list-java-1797335781825",
+      "submissionId": "2217630026",
+      "number": "61",
+      "slug": "rotate-list",
+      "title": "Rotate List",
+      "difficulty": "Medium",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers"
+      ],
+      "rawTags": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "4b1805471634d9cfd145111330193285c17a617798db809e5bf35de8bbaa8843",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Medium/0061-rotate-list/0061-rotate-list.java",
+      "runtime": "3 ms",
+      "runtimePercentile": 2.0997000000000003,
+      "memory": "44.3 MB",
+      "memoryPercentile": 9.603500000000011,
+      "url": "https://leetcode.com/problems/rotate-list/",
+      "submittedAt": "2026-12-15T11:56:17.936Z",
+      "syncedAt": "2026-12-15T11:56:21.825Z",
       "syncStatus": "synced",
       "commitSha": null
     }
