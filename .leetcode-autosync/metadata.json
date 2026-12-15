@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-15T13:20:05.084Z",
+  "updatedAt": "2026-12-15T13:56:31.576Z",
   "summary": {
-    "totalSolved": 41,
+    "totalSolved": 42,
     "easy": 21,
-    "medium": 18,
+    "medium": 19,
     "hard": 2
   },
   "problems": [
@@ -787,6 +787,27 @@
       "url": "https://leetcode.com/problems/partition-list/",
       "lastSyncedAt": "2026-12-15T13:20:00.881Z",
       "versionsCount": 2
+    },
+    {
+      "number": "143",
+      "slug": "reorder-list",
+      "title": "Reorder List",
+      "difficulty": "Medium",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers",
+        "Stack",
+        "Recursion"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Medium/0143-reorder-list/0143-reorder-list.java",
+      "runtime": "2 ms",
+      "memory": "49 MB",
+      "url": "https://leetcode.com/problems/reorder-list/",
+      "lastSyncedAt": "2026-12-15T13:56:27.143Z",
+      "versionsCount": 1
     }
   ]
 }
