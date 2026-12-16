@@ -10,7 +10,6 @@
  */
 class Solution {
     public ListNode mergeInBetween(ListNode list1, int a, int b, ListNode list2) {
-        int index=0;
         ListNode temp=list1;
         for(int i =0;i<a-1;i++){
             temp=temp.next;
@@ -24,7 +23,6 @@ class Solution {
             temp=temp.next;
         }
         temp.next=temp2;
-        //System.out.println(temp3.val);
         return list1;     
     }
 }

@@ -1,13 +1,32 @@
 [
   {
-    "id": "1797342991559-oma3y",
-    "timestamp": "2026-12-15T13:56:30.941Z",
+    "id": "1797393029898-lvvrr",
+    "timestamp": "2026-12-16T03:50:29.234Z",
     "level": "success",
     "action": "synced",
+    "slug": "merge-in-between-linked-lists",
+    "title": "Merge In Between Linked Lists",
+    "filePath": "Linked List/Medium/1669-merge-in-between-linked-lists/1669-merge-in-between-linked-lists.java",
+    "message": "Synced #1669 Merge In Between Linked Lists → Linked List/Medium/1669-merge-in-between-linked-lists/1669-merge-in-between-linked-lists.java"
+  },
+  {
+    "action": "exact-duplicate",
+    "id": "1797343011703-hihmu",
+    "level": "info",
+    "message": "Identical solution for this problem and language is already synced.",
     "slug": "reorder-list",
-    "title": "Reorder List",
+    "timestamp": "2026-12-15T13:56:51.703Z",
+    "title": "Reorder List"
+  },
+  {
+    "action": "synced",
     "filePath": "Linked List/Medium/0143-reorder-list/0143-reorder-list.java",
-    "message": "Synced #143 Reorder List → Linked List/Medium/0143-reorder-list/0143-reorder-list.java"
+    "id": "1797342991559-oma3y",
+    "level": "success",
+    "message": "Synced #143 Reorder List → Linked List/Medium/0143-reorder-list/0143-reorder-list.java",
+    "slug": "reorder-list",
+    "timestamp": "2026-12-15T13:56:30.941Z",
+    "title": "Reorder List"
   },
   {
     "action": "synced",

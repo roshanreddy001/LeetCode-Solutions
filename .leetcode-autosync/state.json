@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-15T13:56:31.561Z",
+  "updatedAt": "2026-12-16T03:50:29.900Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1589,6 +1589,35 @@
       "url": "https://leetcode.com/problems/reorder-list/",
       "submittedAt": "2026-12-15T13:56:27.143Z",
       "syncedAt": "2026-12-15T13:56:30.941Z",
+      "syncStatus": "synced",
+      "commitSha": "b9523aebc2e2f6ef3d43265c5461bd640fcb9f8b"
+    },
+    {
+      "id": "merge-in-between-linked-lists-java-1797393029234",
+      "submissionId": "2218069953",
+      "number": "1669",
+      "slug": "merge-in-between-linked-lists",
+      "title": "Merge In Between Linked Lists",
+      "difficulty": "Medium",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [],
+      "rawTags": [
+        "Linked List"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "d16d092c8ab27980d4f78a1a9dd19427296617b30a95e135966af06f04e7c95a",
+      "version": 3,
+      "duplicateStatus": "updated-solution",
+      "filePath": "Linked List/Medium/1669-merge-in-between-linked-lists/1669-merge-in-between-linked-lists.java",
+      "runtime": "1 ms",
+      "runtimePercentile": 100,
+      "memory": "49.2 MB",
+      "memoryPercentile": 6.77969999999999,
+      "url": "https://leetcode.com/problems/merge-in-between-linked-lists/",
+      "submittedAt": "2026-12-16T03:50:25.444Z",
+      "syncedAt": "2026-12-16T03:50:29.234Z",
       "syncStatus": "synced",
       "commitSha": null
     }

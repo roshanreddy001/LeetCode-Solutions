@@ -73,9 +73,9 @@ Explanation: The blue edges and nodes in the above figure indicate the result.
 | **Time Complexity** | `O(n)` *(estimated)* |
 | **Space Complexity** | `O(n)` *(estimated)* |
 | **Runtime** | 1 ms (Beats 100.0%) |
-| **Memory** | 48.6 MB (Beats 85.0%) |
+| **Memory** | 49.2 MB (Beats 6.8%) |
 | **Language** | Java |
-| **Synced At** | 2026-12-05T05:32:31.757Z |
+| **Synced At** | 2026-12-16T03:50:29.234Z |
 
 ## Hints
 <details>
