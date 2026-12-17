@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-17T05:08:09.208Z",
+  "updatedAt": "2026-12-17T07:20:57.404Z",
   "summary": {
-    "totalSolved": 43,
+    "totalSolved": 44,
     "easy": 21,
-    "medium": 20,
+    "medium": 21,
     "hard": 2
   },
   "problems": [
@@ -824,6 +824,25 @@
       "memory": "197 MB",
       "url": "https://leetcode.com/problems/reverse-nodes-in-even-length-groups/",
       "lastSyncedAt": "2026-12-17T05:08:05.235Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "147",
+      "slug": "insertion-sort-list",
+      "title": "Insertion Sort List",
+      "difficulty": "Medium",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Sorting"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Medium/0147-insertion-sort-list/0147-insertion-sort-list.java",
+      "runtime": "3 ms",
+      "memory": "45.7 MB",
+      "url": "https://leetcode.com/problems/insertion-sort-list/",
+      "lastSyncedAt": "2026-12-17T07:20:53.309Z",
       "versionsCount": 1
     }
   ]

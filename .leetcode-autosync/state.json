@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-17T05:08:09.197Z",
+  "updatedAt": "2026-12-17T07:20:57.388Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1647,6 +1647,38 @@
       "url": "https://leetcode.com/problems/reverse-nodes-in-even-length-groups/",
       "submittedAt": "2026-12-17T05:08:05.235Z",
       "syncedAt": "2026-12-17T05:08:08.516Z",
+      "syncStatus": "synced",
+      "commitSha": "82f48d95b9c8a77f14688e14f63049df724deaa7"
+    },
+    {
+      "id": "insertion-sort-list-java-1797492056798",
+      "submissionId": "2218954051",
+      "number": "147",
+      "slug": "insertion-sort-list",
+      "title": "Insertion Sort List",
+      "difficulty": "Medium",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Sorting"
+      ],
+      "rawTags": [
+        "Linked List",
+        "Sorting"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "4f578c7835746948a0d7852902ec2d655c83baa2e1c9ca634668de41b1274dcf",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Medium/0147-insertion-sort-list/0147-insertion-sort-list.java",
+      "runtime": "3 ms",
+      "runtimePercentile": 98.1655,
+      "memory": "45.7 MB",
+      "memoryPercentile": 79.9198,
+      "url": "https://leetcode.com/problems/insertion-sort-list/",
+      "submittedAt": "2026-12-17T07:20:53.309Z",
+      "syncedAt": "2026-12-17T07:20:56.798Z",
       "syncStatus": "synced",
       "commitSha": null
     }

@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **43** |
+| **Total Unique Solved** | **44** |
 | Easy | 21 |
-| Medium | 20 |
+| Medium | 21 |
 | Hard | 2 |
-| **Overall DSA Readiness** | **3.6%** |
+| **Overall DSA Readiness** | **3.7%** |
 | **DSA Topic Coverage** | **9 / 29** (31%) |
 | Current Streak | 17d (Longest: 17d) |
-| Weekly Target | 12 / 14 solved |
+| Weekly Target | 13 / 14 solved |
 | Milestones Unlocked | Builder (8 / 56 tiers) |
-| Synced Submissions | 51 |
+| Synced Submissions | 52 |
 
-Distribution: **Easy 49%** · **Medium 47%** · **Hard 4%**
+Distribution: **Easy 48%** · **Medium 48%** · **Hard 4%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -31,7 +31,7 @@ Distribution: **Easy 49%** · **Medium 47%** · **Hard 4%**
 | [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Sorting](Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Binary Search](Binary%20Search) | 2 | 2 | 0 | **4** | 8 / 100 | Beginner | `█░░░░░░░` 8% |
-| [Linked List](Linked%20List) | 8 | 15 | 2 | **25** | 63 / 100 | Proficient | `█████░░░` 63% |
+| [Linked List](Linked%20List) | 8 | 16 | 2 | **26** | 66 / 100 | Developing | `█████░░░` 66% |
 | [Stack](Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Queue](Queue) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Monotonic Stack](Monotonic%20Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
@@ -65,6 +65,7 @@ Distribution: **Easy 49%** · **Medium 47%** · **Hard 4%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [147. Insertion Sort List](https://leetcode.com/problems/insertion-sort-list/) | Medium | Linked List | Java | 3 ms / 45.7 MB | [Solution](Linked%20List/Medium/0147-insertion-sort-list/0147-insertion-sort-list.java) |
 | [2074. Reverse Nodes in Even Length Groups](https://leetcode.com/problems/reverse-nodes-in-even-length-groups/) | Medium | Linked List | Java | 5 ms / 197 MB | [Solution](Linked%20List/Medium/2074-reverse-nodes-in-even-length-groups/2074-reverse-nodes-in-even-length-groups.java) |
 | [1669. Merge In Between Linked Lists](https://leetcode.com/problems/merge-in-between-linked-lists/) | Medium | Linked List | Java | 1 ms / 49.2 MB | [Solution](Linked%20List/Medium/1669-merge-in-between-linked-lists/1669-merge-in-between-linked-lists.java) |
 | [143. Reorder List](https://leetcode.com/problems/reorder-list/) | Medium | Linked List | Java | 2 ms / 49 MB | [Solution](Linked%20List/Medium/0143-reorder-list/0143-reorder-list.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 49%** · **Medium 47%** · **Hard 4%**
 | [876. Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | Linked List | Java | 0 ms / 42.6 MB | [Solution](Linked%20List/Easy/0876-middle-of-the-linked-list/0876-middle-of-the-linked-list.java) |
 | [19. Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Linked List | Java | 0 ms / 43 MB | [Solution](Linked%20List/Medium/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java) |
 | [3217. Delete Nodes From Linked List Present in Array](https://leetcode.com/problems/delete-nodes-from-linked-list-present-in-array/) | Medium | Linked List | Java | 30 ms / 177.4 MB | [Solution](Linked%20List/Medium/3217-delete-nodes-from-linked-list-present-in-array/3217-delete-nodes-from-linked-list-present-in-array.java) |
-| [2181. Merge Nodes in Between Zeros](https://leetcode.com/problems/merge-nodes-in-between-zeros/) | Medium | Linked List | Java | 4 ms / 224.6 MB | [Solution](Linked%20List/Medium/2181-merge-nodes-in-between-zeros/2181-merge-nodes-in-between-zeros.java) |
 
 ---
 
