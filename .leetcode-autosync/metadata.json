@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-18T10:10:08.809Z",
+  "updatedAt": "2026-12-18T10:55:36.002Z",
   "summary": {
-    "totalSolved": 45,
+    "totalSolved": 46,
     "easy": 21,
-    "medium": 22,
+    "medium": 23,
     "hard": 2
   },
   "problems": [
@@ -863,6 +863,26 @@
       "memory": "46.4 MB",
       "url": "https://leetcode.com/problems/add-two-numbers/",
       "lastSyncedAt": "2026-12-18T10:10:04.247Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "445",
+      "slug": "add-two-numbers-ii",
+      "title": "Add Two Numbers II",
+      "difficulty": "Medium",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Stack",
+        "Math and Number Theory"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Medium/0445-add-two-numbers-ii/0445-add-two-numbers-ii.java",
+      "runtime": "3 ms",
+      "memory": "46.2 MB",
+      "url": "https://leetcode.com/problems/add-two-numbers-ii/",
+      "lastSyncedAt": "2026-12-18T10:55:31.706Z",
       "versionsCount": 1
     }
   ]

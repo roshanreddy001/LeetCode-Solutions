@@ -1,13 +1,33 @@
 [
   {
-    "id": "1797588608789-hjucz",
-    "timestamp": "2026-12-18T10:10:08.088Z",
+    "id": "1797591335982-sz44e",
+    "timestamp": "2026-12-18T10:55:35.293Z",
     "level": "success",
     "action": "synced",
-    "slug": "add-two-numbers",
-    "title": "Add Two Numbers",
+    "slug": "add-two-numbers-ii",
+    "title": "Add Two Numbers II",
+    "filePath": "Linked List/Medium/0445-add-two-numbers-ii/0445-add-two-numbers-ii.java",
+    "message": "Synced #445 Add Two Numbers II → Linked List/Medium/0445-add-two-numbers-ii/0445-add-two-numbers-ii.java"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1797590944329-tc5yc",
+    "level": "info",
+    "message": "Ignored Wrong Answer submission (only Accepted solutions are uploaded).",
+    "slug": "add-two-numbers-ii",
+    "statusMsg": "Wrong Answer",
+    "timestamp": "2026-12-18T10:49:04.329Z",
+    "title": "Add Two Numbers II"
+  },
+  {
+    "action": "synced",
     "filePath": "Linked List/Medium/0002-add-two-numbers/0002-add-two-numbers.java",
-    "message": "Synced #2 Add Two Numbers → Linked List/Medium/0002-add-two-numbers/0002-add-two-numbers.java"
+    "id": "1797588608789-hjucz",
+    "level": "success",
+    "message": "Synced #2 Add Two Numbers → Linked List/Medium/0002-add-two-numbers/0002-add-two-numbers.java",
+    "slug": "add-two-numbers",
+    "timestamp": "2026-12-18T10:10:08.088Z",
+    "title": "Add Two Numbers"
   },
   {
     "action": "synced",
