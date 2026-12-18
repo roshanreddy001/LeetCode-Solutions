@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-17T07:20:57.388Z",
+  "updatedAt": "2026-12-18T10:10:08.793Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1680,6 +1680,40 @@
       "submittedAt": "2026-12-17T07:20:53.309Z",
       "syncedAt": "2026-12-17T07:20:56.798Z",
       "syncStatus": "synced",
+      "commitSha": "b85d16a96ab4c2c1857c2186b1d7ad7beb1e1e89"
+    },
+    {
+      "id": "add-two-numbers-java-1797588608088",
+      "submissionId": "2219754095",
+      "number": "2",
+      "slug": "add-two-numbers",
+      "title": "Add Two Numbers",
+      "difficulty": "Medium",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Recursion",
+        "Math and Number Theory"
+      ],
+      "rawTags": [
+        "Linked List",
+        "Math",
+        "Recursion"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "d0b34950326a5395def7cb51d1384189152c0e6cae56abe6ea0d73ca47179f79",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Medium/0002-add-two-numbers/0002-add-two-numbers.java",
+      "runtime": "2 ms",
+      "runtimePercentile": 99.5987,
+      "memory": "46.4 MB",
+      "memoryPercentile": 8.728399999999974,
+      "url": "https://leetcode.com/problems/add-two-numbers/",
+      "submittedAt": "2026-12-18T10:10:04.247Z",
+      "syncedAt": "2026-12-18T10:10:08.088Z",
+      "syncStatus": "synced",
       "commitSha": null
     }
   ],
@@ -1730,6 +1764,9 @@
       "flagged": true
     },
     "reverse-linked-list-ii": {
+      "flagged": true
+    },
+    "insertion-sort-list": {
       "flagged": true
     }
   },

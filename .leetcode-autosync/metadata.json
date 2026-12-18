@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-17T07:20:57.404Z",
+  "updatedAt": "2026-12-18T10:10:08.809Z",
   "summary": {
-    "totalSolved": 44,
+    "totalSolved": 45,
     "easy": 21,
-    "medium": 21,
+    "medium": 22,
     "hard": 2
   },
   "problems": [
@@ -843,6 +843,26 @@
       "memory": "45.7 MB",
       "url": "https://leetcode.com/problems/insertion-sort-list/",
       "lastSyncedAt": "2026-12-17T07:20:53.309Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "2",
+      "slug": "add-two-numbers",
+      "title": "Add Two Numbers",
+      "difficulty": "Medium",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Recursion",
+        "Math and Number Theory"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Medium/0002-add-two-numbers/0002-add-two-numbers.java",
+      "runtime": "2 ms",
+      "memory": "46.4 MB",
+      "url": "https://leetcode.com/problems/add-two-numbers/",
+      "lastSyncedAt": "2026-12-18T10:10:04.247Z",
       "versionsCount": 1
     }
   ]
