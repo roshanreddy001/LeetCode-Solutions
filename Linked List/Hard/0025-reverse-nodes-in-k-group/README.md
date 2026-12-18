@@ -65,10 +65,10 @@ Output: [3,2,1,4,5]
 | --- | --- |
 | **Time Complexity** | `O(n^2)` *(estimated)* |
 | **Space Complexity** | `O(n)` *(estimated)* |
-| **Runtime** | 0 ms (Beats 100.0%) |
-| **Memory** | 45.7 MB (Beats 69.3%) |
+| **Runtime** | 1 ms (Beats 43.3%) |
+| **Memory** | 46.1 MB (Beats 17.4%) |
 | **Language** | Java |
-| **Synced At** | 2026-12-14T13:43:48.068Z |
+| **Synced At** | 2026-12-18T11:52:00.995Z |
 
 ---
 

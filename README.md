@@ -15,7 +15,7 @@
 | Current Streak | 18d (Longest: 18d) |
 | Weekly Target | 16 / 14 solved |
 | Milestones Unlocked | Builder (9 / 56 tiers) |
-| Synced Submissions | 55 |
+| Synced Submissions | 56 |
 
 Distribution: **Easy 45%** · **Medium 51%** · **Hard 4%**
 
@@ -65,6 +65,7 @@ Distribution: **Easy 45%** · **Medium 51%** · **Hard 4%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | Linked List | Java | 1 ms / 46.1 MB | [Solution](Linked%20List/Hard/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java) |
 | [2816. Double a Number Represented as a Linked List](https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/) | Medium | Linked List | Java | 5 ms / 48.1 MB | [Solution](Linked%20List/Medium/2816-double-a-number-represented-as-a-linked-list/2816-double-a-number-represented-as-a-linked-list.java) |
 | [445. Add Two Numbers II](https://leetcode.com/problems/add-two-numbers-ii/) | Medium | Linked List | Java | 3 ms / 46.2 MB | [Solution](Linked%20List/Medium/0445-add-two-numbers-ii/0445-add-two-numbers-ii.java) |
 | [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked List | Java | 2 ms / 46.4 MB | [Solution](Linked%20List/Medium/0002-add-two-numbers/0002-add-two-numbers.java) |
@@ -77,7 +78,6 @@ Distribution: **Easy 45%** · **Medium 51%** · **Hard 4%**
 | [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | Linked List | Java | 9 ms / 45.7 MB | [Solution](Linked%20List/Hard/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java) |
 | [92. Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Medium | Linked List | Java | 6 ms / 42.5 MB | [Solution](Linked%20List/Medium/0092-reverse-linked-list-ii/0092-reverse-linked-list-ii.java) |
 | [328. Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | Medium | Linked List | Java | 0 ms / 45.8 MB | [Solution](Linked%20List/Medium/0328-odd-even-linked-list/0328-odd-even-linked-list.java) |
-| [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | Linked List | Java | 0 ms / 45.7 MB | [Solution](Linked%20List/Hard/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java) |
 | [234. Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy | Linked List | Java | 5 ms / 94.1 MB | [Solution](Linked%20List/Easy/0234-palindrome-linked-list/0234-palindrome-linked-list.java) |
 | [2073. Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Easy | Queue | Java | 30 ms / 42.6 MB | [Solution](Queue/Easy/2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.java) |
 | [933. Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | Design Data Structures | Java | 22 ms / 50.5 MB | [Solution](Design%20Data%20Structures/Easy/0933-number-of-recent-calls/0933-number-of-recent-calls.java) |

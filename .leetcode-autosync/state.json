@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-18T11:21:38.650Z",
+  "updatedAt": "2026-12-18T11:52:01.631Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1781,6 +1781,38 @@
       "url": "https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/",
       "submittedAt": "2026-12-18T11:21:32.104Z",
       "syncedAt": "2026-12-18T11:21:37.739Z",
+      "syncStatus": "synced",
+      "commitSha": "5dc1b0941984f512ac19e08ccb35675c03a0cffe"
+    },
+    {
+      "id": "reverse-nodes-in-k-group-java-1797594720995",
+      "submissionId": "2219802388",
+      "number": "25",
+      "slug": "reverse-nodes-in-k-group",
+      "title": "Reverse Nodes in k-Group",
+      "difficulty": "Hard",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Recursion"
+      ],
+      "rawTags": [
+        "Linked List",
+        "Recursion"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "bfd0d178f5e1271a7507708c452f64cae75fe351db45e676bc6a51e77bf67b11",
+      "version": 2,
+      "duplicateStatus": "updated-solution",
+      "filePath": "Linked List/Hard/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java",
+      "runtime": "1 ms",
+      "runtimePercentile": 43.2507,
+      "memory": "46.1 MB",
+      "memoryPercentile": 17.441499999999984,
+      "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+      "submittedAt": "2026-12-18T11:51:57.099Z",
+      "syncedAt": "2026-12-18T11:52:00.995Z",
       "syncStatus": "synced",
       "commitSha": null
     }

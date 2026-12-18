@@ -1,6 +1,6 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-18T11:21:38.666Z",
+  "updatedAt": "2026-12-18T11:52:01.634Z",
   "summary": {
     "totalSolved": 47,
     "easy": 21,
@@ -689,11 +689,11 @@
         "Java"
       ],
       "filePath": "Linked List/Hard/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java",
-      "runtime": "0 ms",
-      "memory": "45.7 MB",
+      "runtime": "1 ms",
+      "memory": "46.1 MB",
       "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
-      "lastSyncedAt": "2026-12-14T13:43:44.492Z",
-      "versionsCount": 1
+      "lastSyncedAt": "2026-12-18T11:51:57.099Z",
+      "versionsCount": 2
     },
     {
       "number": "328",

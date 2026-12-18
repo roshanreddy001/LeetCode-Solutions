@@ -9,42 +9,45 @@
  * }
  */
 class Solution {
-    public ListNode reverse(ListNode head,int k){
-        ListNode rev=null;
-        for(int i=0;i<k;i++){
-            ListNode curr=head.next;
-            head.next=rev;
-            rev=head;
-            head=curr;
-        }
-        return rev;
-    }
     public ListNode reverseKGroup(ListNode head, int k) {
-        ListNode newHead=null;
-        ListNode newTail=head;
-        ListNode temp=head;
-        while(temp!=null){
-            int c=0;
-            ListNode curr=temp;
-            while(curr!=null && c<k){
-                c++;
-                curr=curr.next;
-            }
-            if(c<k){
-                if(newHead==null) return head;
-                newTail.next=temp;
-                return newHead;
-            }
-            ListNode rev=reverse(temp,k);
-            if(newHead==null){
-                newHead=rev;
-            }else{
-                 newTail.next=rev;
-            }
-            newTail=temp;
-            temp=curr;
+        if (head == null || k == 1) {
+            return head;
         }
+        ListNode dummy = new ListNode(0);
+        dummy.next = head;
+        ListNode temp = dummy;
 
-        return newHead;
+        ListNode grouphead = head;
+        ListNode grouptail = dummy;
+
+        while (true) {
+            ListNode headbefore = grouptail;
+
+            for (int i = 0; i < k; i++) {
+                grouptail = grouptail.next;
+                if (grouptail == null) {
+                    return dummy.next;
+                }
+            }
+
+            ListNode tailnext = grouptail.next;
+
+            ListNode prev = null;
+            ListNode curr = grouphead;
+            while (curr != tailnext) {
+                ListNode next = curr.next;
+                curr.next = prev;
+                prev = curr;
+                curr = next;
+            }
+
+            headbefore.next = prev;
+            grouphead.next = tailnext;
+
+            grouptail = grouphead;
+            grouphead = curr;
+
+            temp = grouphead;
+        }
     }
 }
