@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **46** |
+| **Total Unique Solved** | **47** |
 | Easy | 21 |
-| Medium | 23 |
+| Medium | 24 |
 | Hard | 2 |
-| **Overall DSA Readiness** | **4%** |
+| **Overall DSA Readiness** | **4.1%** |
 | **DSA Topic Coverage** | **9 / 29** (31%) |
 | Current Streak | 18d (Longest: 18d) |
-| Weekly Target | 15 / 14 solved |
+| Weekly Target | 16 / 14 solved |
 | Milestones Unlocked | Builder (9 / 56 tiers) |
-| Synced Submissions | 54 |
+| Synced Submissions | 55 |
 
-Distribution: **Easy 46%** · **Medium 50%** · **Hard 4%**
+Distribution: **Easy 45%** · **Medium 51%** · **Hard 4%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -31,7 +31,7 @@ Distribution: **Easy 46%** · **Medium 50%** · **Hard 4%**
 | [Prefix Sum](Prefix%20Sum) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Sorting](Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Binary Search](Binary%20Search) | 2 | 2 | 0 | **4** | 8 / 100 | Beginner | `█░░░░░░░` 8% |
-| [Linked List](Linked%20List) | 8 | 18 | 2 | **28** | 72 / 100 | Developing | `██████░░` 72% |
+| [Linked List](Linked%20List) | 8 | 19 | 2 | **29** | 75 / 100 | Developing | `██████░░` 75% |
 | [Stack](Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Queue](Queue) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Monotonic Stack](Monotonic%20Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
@@ -65,6 +65,7 @@ Distribution: **Easy 46%** · **Medium 50%** · **Hard 4%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [2816. Double a Number Represented as a Linked List](https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/) | Medium | Linked List | Java | 5 ms / 48.1 MB | [Solution](Linked%20List/Medium/2816-double-a-number-represented-as-a-linked-list/2816-double-a-number-represented-as-a-linked-list.java) |
 | [445. Add Two Numbers II](https://leetcode.com/problems/add-two-numbers-ii/) | Medium | Linked List | Java | 3 ms / 46.2 MB | [Solution](Linked%20List/Medium/0445-add-two-numbers-ii/0445-add-two-numbers-ii.java) |
 | [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked List | Java | 2 ms / 46.4 MB | [Solution](Linked%20List/Medium/0002-add-two-numbers/0002-add-two-numbers.java) |
 | [147. Insertion Sort List](https://leetcode.com/problems/insertion-sort-list/) | Medium | Linked List | Java | 3 ms / 45.7 MB | [Solution](Linked%20List/Medium/0147-insertion-sort-list/0147-insertion-sort-list.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 46%** · **Medium 50%** · **Hard 4%**
 | [160. Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/) | Easy | Linked List | Java | 1 ms / 52.4 MB | [Solution](Linked%20List/Easy/0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.java) |
 | [142. Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | Linked List | Java | 1 ms / 45.5 MB | [Solution](Linked%20List/Medium/0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.java) |
 | [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Linked List | Java | 0 ms / 46.2 MB | [Solution](Linked%20List/Easy/0141-linked-list-cycle/0141-linked-list-cycle.java) |
-| [876. Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | Linked List | Java | 0 ms / 42.6 MB | [Solution](Linked%20List/Easy/0876-middle-of-the-linked-list/0876-middle-of-the-linked-list.java) |
 
 ---
 

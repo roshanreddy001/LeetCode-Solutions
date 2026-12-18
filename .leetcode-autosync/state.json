@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-18T10:55:35.985Z",
+  "updatedAt": "2026-12-18T11:21:38.650Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1747,6 +1747,40 @@
       "url": "https://leetcode.com/problems/add-two-numbers-ii/",
       "submittedAt": "2026-12-18T10:55:31.706Z",
       "syncedAt": "2026-12-18T10:55:35.293Z",
+      "syncStatus": "synced",
+      "commitSha": "a831cb9edec1d2da7fe4b631a4d41bac500fe093"
+    },
+    {
+      "id": "double-a-number-represented-as-a-linked-list-java-1797592897739",
+      "submissionId": "2219789941",
+      "number": "2816",
+      "slug": "double-a-number-represented-as-a-linked-list",
+      "title": "Double a Number Represented as a Linked List",
+      "difficulty": "Medium",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Stack",
+        "Math and Number Theory"
+      ],
+      "rawTags": [
+        "Linked List",
+        "Math",
+        "Stack"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "7b092549115ea4e3cff6706b1240bd968a0c59f08e95fb7435fc3a4b17b4f5b5",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Medium/2816-double-a-number-represented-as-a-linked-list/2816-double-a-number-represented-as-a-linked-list.java",
+      "runtime": "5 ms",
+      "runtimePercentile": 78.8301,
+      "memory": "48.1 MB",
+      "memoryPercentile": 22.1447,
+      "url": "https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/",
+      "submittedAt": "2026-12-18T11:21:32.104Z",
+      "syncedAt": "2026-12-18T11:21:37.739Z",
       "syncStatus": "synced",
       "commitSha": null
     }
