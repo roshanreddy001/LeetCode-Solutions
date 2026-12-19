@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-18T11:52:01.634Z",
+  "updatedAt": "2026-12-19T04:41:53.349Z",
   "summary": {
-    "totalSolved": 47,
-    "easy": 21,
+    "totalSolved": 48,
+    "easy": 22,
     "medium": 24,
     "hard": 2
   },
@@ -903,6 +903,25 @@
       "memory": "48.1 MB",
       "url": "https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/",
       "lastSyncedAt": "2026-12-18T11:21:32.104Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "682",
+      "slug": "baseball-game",
+      "title": "Baseball Game",
+      "difficulty": "Easy",
+      "primaryTopic": "Stack",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Stack/Easy/0682-baseball-game/0682-baseball-game.java",
+      "runtime": "5 ms",
+      "memory": "42.9 MB",
+      "url": "https://leetcode.com/problems/baseball-game/",
+      "lastSyncedAt": "2026-12-19T04:41:42.738Z",
       "versionsCount": 1
     }
   ]

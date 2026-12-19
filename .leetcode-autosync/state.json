@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-18T11:52:01.631Z",
+  "updatedAt": "2026-12-19T04:41:53.332Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1814,6 +1814,39 @@
       "submittedAt": "2026-12-18T11:51:57.099Z",
       "syncedAt": "2026-12-18T11:52:00.995Z",
       "syncStatus": "synced",
+      "commitSha": "2797148b7b5b80d6303281525f69ef89be1d4d5b"
+    },
+    {
+      "id": "baseball-game-java-1797655306358",
+      "submissionId": "2220195645",
+      "number": "682",
+      "slug": "baseball-game",
+      "title": "Baseball Game",
+      "difficulty": "Easy",
+      "primaryTopicId": "stack",
+      "primaryTopicLabel": "Stack",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Stack",
+        "Simulation"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "22d89243a833fbea3e3dcb78f9292d81adc8a24f683773a7acd51ee41200d047",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Stack/Easy/0682-baseball-game/0682-baseball-game.java",
+      "runtime": "5 ms",
+      "runtimePercentile": 4.208000000000007,
+      "memory": "42.9 MB",
+      "memoryPercentile": 61.987099999999984,
+      "url": "https://leetcode.com/problems/baseball-game/",
+      "submittedAt": "2026-12-19T04:41:42.738Z",
+      "syncedAt": "2026-12-19T04:41:46.358Z",
+      "syncStatus": "synced",
       "commitSha": null
     }
   ],
@@ -1870,7 +1903,9 @@
       "flagged": true
     }
   },
-  "topicOverrides": {},
+  "topicOverrides": {
+    "all-oone-data-structure": "linked-list"
+  },
   "settings": {
     "autoSync": true,
     "syncOnlyAccepted": true,
@@ -1881,7 +1916,7 @@
     "updateRepoReadme": true,
     "commitMessageTemplate": "[{difficulty}] {number}. {title} ({topic}) - {language}",
     "theme": "dark",
-    "themePalette": "catppuccin",
+    "themePalette": "lavender",
     "showLeetCodeOverlay": true,
     "defaultBranch": "main",
     "leetcodeOrigin": "https://leetcode.com",

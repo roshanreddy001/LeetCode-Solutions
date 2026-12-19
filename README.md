@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **47** |
-| Easy | 21 |
+| **Total Unique Solved** | **48** |
+| Easy | 22 |
 | Medium | 24 |
 | Hard | 2 |
 | **Overall DSA Readiness** | **4.1%** |
-| **DSA Topic Coverage** | **9 / 29** (31%) |
-| Current Streak | 18d (Longest: 18d) |
-| Weekly Target | 16 / 14 solved |
-| Milestones Unlocked | Builder (9 / 56 tiers) |
-| Synced Submissions | 56 |
+| **DSA Topic Coverage** | **10 / 29** (34.5%) |
+| Current Streak | 19d (Longest: 19d) |
+| Weekly Target | 17 / 14 solved |
+| Milestones Unlocked | Builder (10 / 56 tiers) |
+| Synced Submissions | 57 |
 
-Distribution: **Easy 45%** · **Medium 51%** · **Hard 4%**
+Distribution: **Easy 46%** · **Medium 50%** · **Hard 4%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -32,7 +32,7 @@ Distribution: **Easy 45%** · **Medium 51%** · **Hard 4%**
 | [Sorting](Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Binary Search](Binary%20Search) | 2 | 2 | 0 | **4** | 8 / 100 | Beginner | `█░░░░░░░` 8% |
 | [Linked List](Linked%20List) | 8 | 19 | 2 | **29** | 75 / 100 | Developing | `██████░░` 75% |
-| [Stack](Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Stack](Stack) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Queue](Queue) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Monotonic Stack](Monotonic%20Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Heap / Priority Queue](Heap%20and%20Priority%20Queue) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
@@ -65,6 +65,7 @@ Distribution: **Easy 45%** · **Medium 51%** · **Hard 4%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [682. Baseball Game](https://leetcode.com/problems/baseball-game/) | Easy | Stack | Java | 5 ms / 42.9 MB | [Solution](Stack/Easy/0682-baseball-game/0682-baseball-game.java) |
 | [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | Linked List | Java | 1 ms / 46.1 MB | [Solution](Linked%20List/Hard/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java) |
 | [2816. Double a Number Represented as a Linked List](https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/) | Medium | Linked List | Java | 5 ms / 48.1 MB | [Solution](Linked%20List/Medium/2816-double-a-number-represented-as-a-linked-list/2816-double-a-number-represented-as-a-linked-list.java) |
 | [445. Add Two Numbers II](https://leetcode.com/problems/add-two-numbers-ii/) | Medium | Linked List | Java | 3 ms / 46.2 MB | [Solution](Linked%20List/Medium/0445-add-two-numbers-ii/0445-add-two-numbers-ii.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 45%** · **Medium 51%** · **Hard 4%**
 | [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Linked List | Java | 0 ms / 43.3 MB | [Solution](Linked%20List/Easy/0206-reverse-linked-list/0206-reverse-linked-list.java) |
 | [160. Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/) | Easy | Linked List | Java | 1 ms / 52.4 MB | [Solution](Linked%20List/Easy/0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.java) |
 | [142. Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | Linked List | Java | 1 ms / 45.5 MB | [Solution](Linked%20List/Medium/0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.java) |
-| [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Linked List | Java | 0 ms / 46.2 MB | [Solution](Linked%20List/Easy/0141-linked-list-cycle/0141-linked-list-cycle.java) |
 
 ---
 
