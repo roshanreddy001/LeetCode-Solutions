@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-19T04:41:53.332Z",
+  "updatedAt": "2026-12-19T04:52:43.070Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1846,6 +1846,35 @@
       "url": "https://leetcode.com/problems/baseball-game/",
       "submittedAt": "2026-12-19T04:41:42.738Z",
       "syncedAt": "2026-12-19T04:41:46.358Z",
+      "syncStatus": "synced",
+      "commitSha": "a162b1f3bfd48ff0abafbe9bdf0418d0fd8992bf"
+    },
+    {
+      "id": "combine-two-tables-mysql-1797655962183",
+      "submissionId": "2220201737",
+      "number": "175",
+      "slug": "combine-two-tables",
+      "title": "Combine Two Tables",
+      "difficulty": "Easy",
+      "primaryTopicId": "database",
+      "primaryTopicLabel": "Database",
+      "secondaryTopics": [],
+      "rawTags": [
+        "Database"
+      ],
+      "language": "mysql",
+      "languageLabel": "MySQL",
+      "codeHash": "9ca68f850f7cf513192cf149863b3ba461eb4ac88d0c400080e42b6715c7e3bf",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Database/Easy/0175-combine-two-tables/0175-combine-two-tables.sql",
+      "runtime": "428 ms",
+      "runtimePercentile": 55.49790000000003,
+      "memory": "0B",
+      "memoryPercentile": 100,
+      "url": "https://leetcode.com/problems/combine-two-tables/",
+      "submittedAt": "2026-12-19T04:52:38.751Z",
+      "syncedAt": "2026-12-19T04:52:42.183Z",
       "syncStatus": "synced",
       "commitSha": null
     }

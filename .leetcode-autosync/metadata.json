@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-19T04:41:53.349Z",
+  "updatedAt": "2026-12-19T04:52:43.081Z",
   "summary": {
-    "totalSolved": 48,
-    "easy": 22,
+    "totalSolved": 49,
+    "easy": 23,
     "medium": 24,
     "hard": 2
   },
@@ -922,6 +922,23 @@
       "memory": "42.9 MB",
       "url": "https://leetcode.com/problems/baseball-game/",
       "lastSyncedAt": "2026-12-19T04:41:42.738Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "175",
+      "slug": "combine-two-tables",
+      "title": "Combine Two Tables",
+      "difficulty": "Easy",
+      "primaryTopic": "Database",
+      "secondaryTopics": [],
+      "languages": [
+        "MySQL"
+      ],
+      "filePath": "Database/Easy/0175-combine-two-tables/0175-combine-two-tables.sql",
+      "runtime": "428 ms",
+      "memory": "0B",
+      "url": "https://leetcode.com/problems/combine-two-tables/",
+      "lastSyncedAt": "2026-12-19T04:52:38.751Z",
       "versionsCount": 1
     }
   ]
