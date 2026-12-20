@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-19T04:52:43.081Z",
+  "updatedAt": "2026-12-20T06:04:50.696Z",
   "summary": {
-    "totalSolved": 49,
+    "totalSolved": 50,
     "easy": 23,
-    "medium": 24,
+    "medium": 25,
     "hard": 2
   },
   "problems": [
@@ -939,6 +939,25 @@
       "memory": "0B",
       "url": "https://leetcode.com/problems/combine-two-tables/",
       "lastSyncedAt": "2026-12-19T04:52:38.751Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "946",
+      "slug": "validate-stack-sequences",
+      "title": "Validate Stack Sequences",
+      "difficulty": "Medium",
+      "primaryTopic": "Stack",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Stack/Medium/0946-validate-stack-sequences/0946-validate-stack-sequences.java",
+      "runtime": "2 ms",
+      "memory": "46 MB",
+      "url": "https://leetcode.com/problems/validate-stack-sequences/",
+      "lastSyncedAt": "2026-12-20T06:04:46.262Z",
       "versionsCount": 1
     }
   ]

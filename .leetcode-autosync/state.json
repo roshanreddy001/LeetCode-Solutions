@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-19T04:52:43.070Z",
+  "updatedAt": "2026-12-20T06:04:50.673Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1875,6 +1875,39 @@
       "url": "https://leetcode.com/problems/combine-two-tables/",
       "submittedAt": "2026-12-19T04:52:38.751Z",
       "syncedAt": "2026-12-19T04:52:42.183Z",
+      "syncStatus": "synced",
+      "commitSha": "931cb054f3a40b133c24d8eaff39b0154553b9a2"
+    },
+    {
+      "id": "validate-stack-sequences-java-1797746690101",
+      "submissionId": "2220995872",
+      "number": "946",
+      "slug": "validate-stack-sequences",
+      "title": "Validate Stack Sequences",
+      "difficulty": "Medium",
+      "primaryTopicId": "stack",
+      "primaryTopicLabel": "Stack",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Stack",
+        "Simulation"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "921fc888613b7351b8d782c9177c85406c3dfff821cce1b50130e053b7fda78c",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Stack/Medium/0946-validate-stack-sequences/0946-validate-stack-sequences.java",
+      "runtime": "2 ms",
+      "runtimePercentile": 90.512,
+      "memory": "46 MB",
+      "memoryPercentile": 26.882600000000018,
+      "url": "https://leetcode.com/problems/validate-stack-sequences/",
+      "submittedAt": "2026-12-20T06:04:46.262Z",
+      "syncedAt": "2026-12-20T06:04:50.101Z",
       "syncStatus": "synced",
       "commitSha": null
     }
