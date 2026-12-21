@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-20T06:04:50.673Z",
+  "updatedAt": "2026-12-21T05:59:49.367Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1908,6 +1908,39 @@
       "url": "https://leetcode.com/problems/validate-stack-sequences/",
       "submittedAt": "2026-12-20T06:04:46.262Z",
       "syncedAt": "2026-12-20T06:04:50.101Z",
+      "syncStatus": "synced",
+      "commitSha": "46c0a4fbc5e50d624229c8bd5a0aacd98e1fece6"
+    },
+    {
+      "id": "valid-parentheses-java-1797832788735",
+      "submissionId": "2221605861",
+      "number": "20",
+      "slug": "valid-parentheses",
+      "title": "Valid Parentheses",
+      "difficulty": "Easy",
+      "primaryTopicId": "stack",
+      "primaryTopicLabel": "Stack",
+      "secondaryTopics": [
+        "Strings"
+      ],
+      "rawTags": [
+        "String",
+        "Stack",
+        "Bracket Sequences"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "272401bf4a639ffd46bbd1e2d1d435c3811ede1bdcaf121b5300309ee5c89133",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Stack/Easy/0020-valid-parentheses/0020-valid-parentheses.java",
+      "runtime": "4 ms",
+      "runtimePercentile": 56.01249999999999,
+      "memory": "43.3 MB",
+      "memoryPercentile": 5.7924000000000095,
+      "url": "https://leetcode.com/problems/valid-parentheses/",
+      "submittedAt": "2026-12-21T05:59:43.385Z",
+      "syncedAt": "2026-12-21T05:59:48.735Z",
       "syncStatus": "synced",
       "commitSha": null
     }

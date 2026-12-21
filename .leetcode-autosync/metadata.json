@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-20T06:04:50.696Z",
+  "updatedAt": "2026-12-21T05:59:49.379Z",
   "summary": {
-    "totalSolved": 50,
-    "easy": 23,
+    "totalSolved": 51,
+    "easy": 24,
     "medium": 25,
     "hard": 2
   },
@@ -958,6 +958,25 @@
       "memory": "46 MB",
       "url": "https://leetcode.com/problems/validate-stack-sequences/",
       "lastSyncedAt": "2026-12-20T06:04:46.262Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "20",
+      "slug": "valid-parentheses",
+      "title": "Valid Parentheses",
+      "difficulty": "Easy",
+      "primaryTopic": "Stack",
+      "secondaryTopics": [
+        "Strings"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Stack/Easy/0020-valid-parentheses/0020-valid-parentheses.java",
+      "runtime": "4 ms",
+      "memory": "43.3 MB",
+      "url": "https://leetcode.com/problems/valid-parentheses/",
+      "lastSyncedAt": "2026-12-21T05:59:43.385Z",
       "versionsCount": 1
     }
   ]
