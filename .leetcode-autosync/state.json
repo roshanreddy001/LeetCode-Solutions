@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-21T12:44:27.057Z",
+  "updatedAt": "2026-12-21T15:00:30.413Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2070,6 +2070,38 @@
       "submittedAt": "2026-12-21T12:44:21.600Z",
       "syncedAt": "2026-12-21T12:44:26.286Z",
       "syncStatus": "synced",
+      "commitSha": "dea5e4aeed4a0c2896fb626ab10a522b32fc97b5"
+    },
+    {
+      "id": "reverse-string-java-1797865229671",
+      "submissionId": "2221935923",
+      "number": "344",
+      "slug": "reverse-string",
+      "title": "Reverse String",
+      "difficulty": "Easy",
+      "primaryTopicId": "two-pointers",
+      "primaryTopicLabel": "Two Pointers",
+      "secondaryTopics": [
+        "Strings"
+      ],
+      "rawTags": [
+        "Two Pointers",
+        "String"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "a855193af82480031a55cbb2a7c1b413c3b8fb1205fda0ea52342a3b1bab3778",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Two Pointers/Easy/0344-reverse-string/0344-reverse-string.java",
+      "runtime": "1 ms",
+      "runtimePercentile": 99.4879,
+      "memory": "47.5 MB",
+      "memoryPercentile": 89.15119999999997,
+      "url": "https://leetcode.com/problems/reverse-string/",
+      "submittedAt": "2026-12-21T15:00:24.936Z",
+      "syncedAt": "2026-12-21T15:00:29.671Z",
+      "syncStatus": "synced",
       "commitSha": null
     }
   ],
@@ -2127,7 +2159,8 @@
     }
   },
   "topicOverrides": {
-    "all-oone-data-structure": "linked-list"
+    "all-oone-data-structure": "linked-list",
+    "fibonacci-number": "recursion"
   },
   "settings": {
     "autoSync": true,

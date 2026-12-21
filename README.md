@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **55** |
-| Easy | 28 |
+| **Total Unique Solved** | **56** |
+| Easy | 29 |
 | Medium | 25 |
 | Hard | 2 |
 | **Overall DSA Readiness** | **4.4%** |
 | **DSA Topic Coverage** | **12 / 29** (41.4%) |
 | Current Streak | 21d (Longest: 21d) |
-| Weekly Target | 6 / 14 solved |
+| Weekly Target | 7 / 14 solved |
 | Milestones Unlocked | Builder (12 / 56 tiers) |
-| Synced Submissions | 64 |
+| Synced Submissions | 65 |
 
-Distribution: **Easy 51%** · **Medium 45%** · **Hard 4%**
+Distribution: **Easy 52%** · **Medium 45%** · **Hard 3%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -26,7 +26,7 @@ Distribution: **Easy 51%** · **Medium 45%** · **Hard 4%**
 | [Arrays](Arrays) | 3 | 0 | 0 | **3** | 3 / 100 | Beginner | `░░░░░░░░` 3% |
 | [Strings](Strings) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Hashing](Hashing) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
-| [Two Pointers](Two%20Pointers) | 4 | 0 | 0 | **4** | 4 / 100 | Beginner | `░░░░░░░░` 4% |
+| [Two Pointers](Two%20Pointers) | 5 | 0 | 0 | **5** | 5 / 100 | Beginner | `░░░░░░░░` 5% |
 | [Sliding Window](Sliding%20Window) | 1 | 1 | 0 | **2** | 4 / 100 | Beginner | `░░░░░░░░` 4% |
 | [Prefix Sum](Prefix%20Sum) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Sorting](Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
@@ -65,6 +65,7 @@ Distribution: **Easy 51%** · **Medium 45%** · **Hard 4%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers | Java | 1 ms / 47.5 MB | [Solution](Two%20Pointers/Easy/0344-reverse-string/0344-reverse-string.java) |
 | [1480. Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Prefix Sum | Java | 0 ms / 44 MB | [Solution](Prefix%20Sum/Easy/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java) |
 | [1929. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Arrays | Java | 2 ms / 46.5 MB | [Solution](Arrays/Easy/1929-concatenation-of-array/1929-concatenation-of-array.java) |
 | [1920. Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | Arrays | Java | 1 ms / 46.8 MB | [Solution](Arrays/Easy/1920-build-array-from-permutation/1920-build-array-from-permutation.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 51%** · **Medium 45%** · **Hard 4%**
 | [234. Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy | Linked List | Java | 5 ms / 94.1 MB | [Solution](Linked%20List/Easy/0234-palindrome-linked-list/0234-palindrome-linked-list.java) |
 | [2073. Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Easy | Queue | Java | 30 ms / 42.6 MB | [Solution](Queue/Easy/2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.java) |
 | [933. Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | Design Data Structures | Java | 22 ms / 50.5 MB | [Solution](Design%20Data%20Structures/Easy/0933-number-of-recent-calls/0933-number-of-recent-calls.java) |
-| [622. Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | Medium | Design Data Structures | Java | 5 ms / 46.3 MB | [Solution](Design%20Data%20Structures/Medium/0622-design-circular-queue/0622-design-circular-queue.java) |
 
 ---
 
