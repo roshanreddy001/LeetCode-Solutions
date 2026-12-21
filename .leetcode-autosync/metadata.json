@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-21T07:09:20.251Z",
+  "updatedAt": "2026-12-21T12:36:18.803Z",
   "summary": {
-    "totalSolved": 52,
-    "easy": 25,
+    "totalSolved": 53,
+    "easy": 26,
     "medium": 25,
     "hard": 2
   },
@@ -998,6 +998,23 @@
       "memory": "44.7 MB",
       "url": "https://leetcode.com/problems/next-greater-element-i/",
       "lastSyncedAt": "2026-12-21T07:09:15.617Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "1920",
+      "slug": "build-array-from-permutation",
+      "title": "Build Array from Permutation",
+      "difficulty": "Easy",
+      "primaryTopic": "Arrays",
+      "secondaryTopics": [],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Arrays/Easy/1920-build-array-from-permutation/1920-build-array-from-permutation.java",
+      "runtime": "1 ms",
+      "memory": "46.8 MB",
+      "url": "https://leetcode.com/problems/build-array-from-permutation/",
+      "lastSyncedAt": "2026-12-21T12:36:14.094Z",
       "versionsCount": 1
     }
   ]

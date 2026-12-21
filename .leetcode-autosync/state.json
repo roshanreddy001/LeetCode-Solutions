@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-21T07:09:20.240Z",
+  "updatedAt": "2026-12-21T12:36:18.786Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -1977,6 +1977,36 @@
       "url": "https://leetcode.com/problems/next-greater-element-i/",
       "submittedAt": "2026-12-21T07:09:15.617Z",
       "syncedAt": "2026-12-21T07:09:19.375Z",
+      "syncStatus": "synced",
+      "commitSha": "5f8a41eec9c40fe7d252bf34482cd229f310090f"
+    },
+    {
+      "id": "build-array-from-permutation-java-1797856577760",
+      "submissionId": "2221843354",
+      "number": "1920",
+      "slug": "build-array-from-permutation",
+      "title": "Build Array from Permutation",
+      "difficulty": "Easy",
+      "primaryTopicId": "arrays",
+      "primaryTopicLabel": "Arrays",
+      "secondaryTopics": [],
+      "rawTags": [
+        "Array",
+        "Simulation"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "d0a8c2417e9862864f5b54a4993c082774b3dc5811c69b0347638ef22bfe71fc",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Arrays/Easy/1920-build-array-from-permutation/1920-build-array-from-permutation.java",
+      "runtime": "1 ms",
+      "runtimePercentile": 99.67,
+      "memory": "46.8 MB",
+      "memoryPercentile": 27.988499999999963,
+      "url": "https://leetcode.com/problems/build-array-from-permutation/",
+      "submittedAt": "2026-12-21T12:36:14.094Z",
+      "syncedAt": "2026-12-21T12:36:17.760Z",
       "syncStatus": "synced",
       "commitSha": null
     }
