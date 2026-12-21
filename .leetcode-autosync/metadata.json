@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-21T05:59:49.379Z",
+  "updatedAt": "2026-12-21T07:09:20.251Z",
   "summary": {
-    "totalSolved": 51,
-    "easy": 24,
+    "totalSolved": 52,
+    "easy": 25,
     "medium": 25,
     "hard": 2
   },
@@ -977,6 +977,27 @@
       "memory": "43.3 MB",
       "url": "https://leetcode.com/problems/valid-parentheses/",
       "lastSyncedAt": "2026-12-21T05:59:43.385Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "496",
+      "slug": "next-greater-element-i",
+      "title": "Next Greater Element I",
+      "difficulty": "Easy",
+      "primaryTopic": "Monotonic Stack",
+      "secondaryTopics": [
+        "Stack",
+        "Hashing",
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Monotonic Stack/Easy/0496-next-greater-element-i/0496-next-greater-element-i.java",
+      "runtime": "5 ms",
+      "memory": "44.7 MB",
+      "url": "https://leetcode.com/problems/next-greater-element-i/",
+      "lastSyncedAt": "2026-12-21T07:09:15.617Z",
       "versionsCount": 1
     }
   ]

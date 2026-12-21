@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **51** |
-| Easy | 24 |
+| **Total Unique Solved** | **52** |
+| Easy | 25 |
 | Medium | 25 |
 | Hard | 2 |
 | **Overall DSA Readiness** | **4.3%** |
-| **DSA Topic Coverage** | **10 / 29** (34.5%) |
+| **DSA Topic Coverage** | **11 / 29** (37.9%) |
 | Current Streak | 21d (Longest: 21d) |
-| Weekly Target | 2 / 14 solved |
+| Weekly Target | 3 / 14 solved |
 | Milestones Unlocked | Builder (12 / 56 tiers) |
-| Synced Submissions | 60 |
+| Synced Submissions | 61 |
 
-Distribution: **Easy 47%** · **Medium 49%** · **Hard 4%**
+Distribution: **Easy 48%** · **Medium 48%** · **Hard 4%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -34,7 +34,7 @@ Distribution: **Easy 47%** · **Medium 49%** · **Hard 4%**
 | [Linked List](Linked%20List) | 8 | 19 | 2 | **29** | 75 / 100 | Developing | `██████░░` 75% |
 | [Stack](Stack) | 2 | 1 | 0 | **3** | 5 / 100 | Beginner | `░░░░░░░░` 5% |
 | [Queue](Queue) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
-| [Monotonic Stack](Monotonic%20Stack) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Monotonic Stack](Monotonic%20Stack) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Heap / Priority Queue](Heap%20and%20Priority%20Queue) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Recursion](Recursion) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Backtracking](Backtracking) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
@@ -65,6 +65,7 @@ Distribution: **Easy 47%** · **Medium 49%** · **Hard 4%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [496. Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | Monotonic Stack | Java | 5 ms / 44.7 MB | [Solution](Monotonic%20Stack/Easy/0496-next-greater-element-i/0496-next-greater-element-i.java) |
 | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack | Java | 4 ms / 43.3 MB | [Solution](Stack/Easy/0020-valid-parentheses/0020-valid-parentheses.java) |
 | [946. Validate Stack Sequences](https://leetcode.com/problems/validate-stack-sequences/) | Medium | Stack | Java | 2 ms / 46 MB | [Solution](Stack/Medium/0946-validate-stack-sequences/0946-validate-stack-sequences.java) |
 | [175. Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | Easy | Database | MySQL | 428 ms / 0B | [Solution](Database/Easy/0175-combine-two-tables/0175-combine-two-tables.sql) |
@@ -89,7 +90,6 @@ Distribution: **Easy 47%** · **Medium 49%** · **Hard 4%**
 | [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Linked List | Java | 0 ms / 43.5 MB | [Solution](Linked%20List/Easy/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.java) |
 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Two Pointers | Java | 1 ms / 46 MB | [Solution](Two%20Pointers/Easy/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java) |
 | [1721. Swapping Nodes in a Linked List](https://leetcode.com/problems/swapping-nodes-in-a-linked-list/) | Medium | Linked List | Java | 2 ms / 117.5 MB | [Solution](Linked%20List/Medium/1721-swapping-nodes-in-a-linked-list/1721-swapping-nodes-in-a-linked-list.java) |
-| [24. Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Medium | Linked List | Java | 0 ms / 42 MB | [Solution](Linked%20List/Medium/0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.java) |
 
 ---
 
