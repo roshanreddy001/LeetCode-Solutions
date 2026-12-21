@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-21T15:00:30.413Z",
+  "updatedAt": "2026-12-21T15:30:49.168Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2102,6 +2102,41 @@
       "submittedAt": "2026-12-21T15:00:24.936Z",
       "syncedAt": "2026-12-21T15:00:29.671Z",
       "syncStatus": "synced",
+      "commitSha": "d6c1862e62cd8621ccd572033d16da5e429d1ffa"
+    },
+    {
+      "id": "fibonacci-number-java-1797867048581",
+      "submissionId": "2221957052",
+      "number": "509",
+      "slug": "fibonacci-number",
+      "title": "Fibonacci Number",
+      "difficulty": "Easy",
+      "primaryTopicId": "recursion",
+      "primaryTopicLabel": "Recursion",
+      "secondaryTopics": [
+        "Math and Number Theory",
+        "Dynamic Programming"
+      ],
+      "rawTags": [
+        "Math",
+        "Dynamic Programming",
+        "Recursion",
+        "Memoization"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "443b4c645913ac2ba17e043f5e3c8474adafc09bf2e3f59ec9e41bf5520c5eb0",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Recursion/Easy/0509-fibonacci-number/0509-fibonacci-number.java",
+      "runtime": "10 ms",
+      "runtimePercentile": 24.300700000000006,
+      "memory": "41.6 MB",
+      "memoryPercentile": 31.588199999999997,
+      "url": "https://leetcode.com/problems/fibonacci-number/",
+      "submittedAt": "2026-12-21T15:30:45.150Z",
+      "syncedAt": "2026-12-21T15:30:48.581Z",
+      "syncStatus": "synced",
       "commitSha": null
     }
   ],
@@ -2160,7 +2195,8 @@
   },
   "topicOverrides": {
     "all-oone-data-structure": "linked-list",
-    "fibonacci-number": "recursion"
+    "fibonacci-number": "recursion",
+    "power-of-four": "recursion"
   },
   "settings": {
     "autoSync": true,

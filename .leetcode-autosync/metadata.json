@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-21T15:00:30.429Z",
+  "updatedAt": "2026-12-21T15:30:49.184Z",
   "summary": {
-    "totalSolved": 56,
-    "easy": 29,
+    "totalSolved": 57,
+    "easy": 30,
     "medium": 25,
     "hard": 2
   },
@@ -1070,6 +1070,26 @@
       "memory": "47.5 MB",
       "url": "https://leetcode.com/problems/reverse-string/",
       "lastSyncedAt": "2026-12-21T15:00:24.936Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "509",
+      "slug": "fibonacci-number",
+      "title": "Fibonacci Number",
+      "difficulty": "Easy",
+      "primaryTopic": "Recursion",
+      "secondaryTopics": [
+        "Math and Number Theory",
+        "Dynamic Programming"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Recursion/Easy/0509-fibonacci-number/0509-fibonacci-number.java",
+      "runtime": "10 ms",
+      "memory": "41.6 MB",
+      "url": "https://leetcode.com/problems/fibonacci-number/",
+      "lastSyncedAt": "2026-12-21T15:30:45.150Z",
       "versionsCount": 1
     }
   ]

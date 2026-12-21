@@ -1,13 +1,93 @@
 [
   {
-    "id": "1797865230410-vuvty",
-    "timestamp": "2026-12-21T15:00:29.671Z",
+    "id": "1797867049164-yarh2",
+    "timestamp": "2026-12-21T15:30:48.581Z",
     "level": "success",
     "action": "synced",
-    "slug": "reverse-string",
-    "title": "Reverse String",
+    "slug": "fibonacci-number",
+    "title": "Fibonacci Number",
+    "filePath": "Recursion/Easy/0509-fibonacci-number/0509-fibonacci-number.java",
+    "message": "Synced #509 Fibonacci Number → Recursion/Easy/0509-fibonacci-number/0509-fibonacci-number.java"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1797866284056-tbm3t",
+    "level": "info",
+    "message": "Ignored Wrong Answer submission (only Accepted solutions are uploaded).",
+    "slug": "power-of-three",
+    "statusMsg": "Wrong Answer",
+    "timestamp": "2026-12-21T15:18:04.056Z",
+    "title": "Power of Three"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1797866097246-up5c2",
+    "level": "info",
+    "message": "Ignored Wrong Answer submission (only Accepted solutions are uploaded).",
+    "slug": "powx-n",
+    "statusMsg": "Wrong Answer",
+    "timestamp": "2026-12-21T15:14:57.246Z",
+    "title": "Pow(x, n)"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1797865994106-3y7dw",
+    "level": "info",
+    "message": "Ignored Runtime Error submission (only Accepted solutions are uploaded).",
+    "slug": "powx-n",
+    "statusMsg": "Runtime Error",
+    "timestamp": "2026-12-21T15:13:14.106Z",
+    "title": "Pow(x, n)"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1797865942537-9ez2k",
+    "level": "info",
+    "message": "Ignored Runtime Error submission (only Accepted solutions are uploaded).",
+    "slug": "powx-n",
+    "statusMsg": "Runtime Error",
+    "timestamp": "2026-12-21T15:12:22.537Z",
+    "title": "Pow(x, n)"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1797865851478-kxpun",
+    "level": "info",
+    "message": "Ignored Compile Error submission (only Accepted solutions are uploaded).",
+    "slug": "powx-n",
+    "statusMsg": "Compile Error",
+    "timestamp": "2026-12-21T15:10:51.478Z",
+    "title": "Pow(x, n)"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1797865797834-h9a2d",
+    "level": "info",
+    "message": "Ignored Compile Error submission (only Accepted solutions are uploaded).",
+    "slug": "powx-n",
+    "statusMsg": "Compile Error",
+    "timestamp": "2026-12-21T15:09:57.834Z",
+    "title": "Pow(x, n)"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1797865758245-r8ho3",
+    "level": "info",
+    "message": "Ignored Runtime Error submission (only Accepted solutions are uploaded).",
+    "slug": "powx-n",
+    "statusMsg": "Runtime Error",
+    "timestamp": "2026-12-21T15:09:18.246Z",
+    "title": "Pow(x, n)"
+  },
+  {
+    "action": "synced",
     "filePath": "Two Pointers/Easy/0344-reverse-string/0344-reverse-string.java",
-    "message": "Synced #344 Reverse String → Two Pointers/Easy/0344-reverse-string/0344-reverse-string.java"
+    "id": "1797865230410-vuvty",
+    "level": "success",
+    "message": "Synced #344 Reverse String → Two Pointers/Easy/0344-reverse-string/0344-reverse-string.java",
+    "slug": "reverse-string",
+    "timestamp": "2026-12-21T15:00:29.671Z",
+    "title": "Reverse String"
   },
   {
     "action": "synced",
