@@ -6,24 +6,24 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **53** |
-| Easy | 26 |
+| **Total Unique Solved** | **54** |
+| Easy | 27 |
 | Medium | 25 |
 | Hard | 2 |
-| **Overall DSA Readiness** | **4.3%** |
+| **Overall DSA Readiness** | **4.4%** |
 | **DSA Topic Coverage** | **11 / 29** (37.9%) |
 | Current Streak | 21d (Longest: 21d) |
-| Weekly Target | 4 / 14 solved |
+| Weekly Target | 5 / 14 solved |
 | Milestones Unlocked | Builder (12 / 56 tiers) |
-| Synced Submissions | 62 |
+| Synced Submissions | 63 |
 
-Distribution: **Easy 49%** · **Medium 47%** · **Hard 4%**
+Distribution: **Easy 50%** · **Medium 46%** · **Hard 4%**
 
 ## DSA Topics Breakdown (29 Categories)
 
 | Topic | Easy | Medium | Hard | Total | Points | Tier | Mastery |
 | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
-| [Arrays](Arrays) | 2 | 0 | 0 | **2** | 2 / 100 | Beginner | `░░░░░░░░` 2% |
+| [Arrays](Arrays) | 3 | 0 | 0 | **3** | 3 / 100 | Beginner | `░░░░░░░░` 3% |
 | [Strings](Strings) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Hashing](Hashing) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Two Pointers](Two%20Pointers) | 4 | 0 | 0 | **4** | 4 / 100 | Beginner | `░░░░░░░░` 4% |
@@ -65,6 +65,7 @@ Distribution: **Easy 49%** · **Medium 47%** · **Hard 4%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [1929. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Arrays | Java | 2 ms / 46.5 MB | [Solution](Arrays/Easy/1929-concatenation-of-array/1929-concatenation-of-array.java) |
 | [1920. Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | Arrays | Java | 1 ms / 46.8 MB | [Solution](Arrays/Easy/1920-build-array-from-permutation/1920-build-array-from-permutation.java) |
 | [496. Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | Monotonic Stack | Java | 5 ms / 44.7 MB | [Solution](Monotonic%20Stack/Easy/0496-next-greater-element-i/0496-next-greater-element-i.java) |
 | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack | Java | 4 ms / 43.3 MB | [Solution](Stack/Easy/0020-valid-parentheses/0020-valid-parentheses.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 49%** · **Medium 47%** · **Hard 4%**
 | [933. Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | Design Data Structures | Java | 22 ms / 50.5 MB | [Solution](Design%20Data%20Structures/Easy/0933-number-of-recent-calls/0933-number-of-recent-calls.java) |
 | [622. Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | Medium | Design Data Structures | Java | 5 ms / 46.3 MB | [Solution](Design%20Data%20Structures/Medium/0622-design-circular-queue/0622-design-circular-queue.java) |
 | [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Linked List | Java | 0 ms / 43.5 MB | [Solution](Linked%20List/Easy/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.java) |
-| [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Two Pointers | Java | 1 ms / 46 MB | [Solution](Two%20Pointers/Easy/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java) |
 
 ---
 

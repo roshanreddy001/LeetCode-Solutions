@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-21T12:36:18.786Z",
+  "updatedAt": "2026-12-21T12:41:48.636Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2007,6 +2007,36 @@
       "url": "https://leetcode.com/problems/build-array-from-permutation/",
       "submittedAt": "2026-12-21T12:36:14.094Z",
       "syncedAt": "2026-12-21T12:36:17.760Z",
+      "syncStatus": "synced",
+      "commitSha": "ce415b801309c76b06c7c056341dd168f7cb9c41"
+    },
+    {
+      "id": "concatenation-of-array-java-1797856908054",
+      "submissionId": "2221846251",
+      "number": "1929",
+      "slug": "concatenation-of-array",
+      "title": "Concatenation of Array",
+      "difficulty": "Easy",
+      "primaryTopicId": "arrays",
+      "primaryTopicLabel": "Arrays",
+      "secondaryTopics": [],
+      "rawTags": [
+        "Array",
+        "Simulation"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "d7afbb33eebe7b33f688fa8b8d1723905efc6c60fa923a433f92bee6d2b09215",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Arrays/Easy/1929-concatenation-of-array/1929-concatenation-of-array.java",
+      "runtime": "2 ms",
+      "runtimePercentile": 9.933800000000005,
+      "memory": "46.5 MB",
+      "memoryPercentile": 68.4136,
+      "url": "https://leetcode.com/problems/concatenation-of-array/",
+      "submittedAt": "2026-12-21T12:41:44.199Z",
+      "syncedAt": "2026-12-21T12:41:48.054Z",
       "syncStatus": "synced",
       "commitSha": null
     }

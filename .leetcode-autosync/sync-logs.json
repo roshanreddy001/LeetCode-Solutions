@@ -1,13 +1,23 @@
 [
   {
-    "id": "1797856578783-xx9n3",
-    "timestamp": "2026-12-21T12:36:17.760Z",
+    "id": "1797856908632-vflgs",
+    "timestamp": "2026-12-21T12:41:48.054Z",
     "level": "success",
     "action": "synced",
-    "slug": "build-array-from-permutation",
-    "title": "Build Array from Permutation",
+    "slug": "concatenation-of-array",
+    "title": "Concatenation of Array",
+    "filePath": "Arrays/Easy/1929-concatenation-of-array/1929-concatenation-of-array.java",
+    "message": "Synced #1929 Concatenation of Array → Arrays/Easy/1929-concatenation-of-array/1929-concatenation-of-array.java"
+  },
+  {
+    "action": "synced",
     "filePath": "Arrays/Easy/1920-build-array-from-permutation/1920-build-array-from-permutation.java",
-    "message": "Synced #1920 Build Array from Permutation → Arrays/Easy/1920-build-array-from-permutation/1920-build-array-from-permutation.java"
+    "id": "1797856578783-xx9n3",
+    "level": "success",
+    "message": "Synced #1920 Build Array from Permutation → Arrays/Easy/1920-build-array-from-permutation/1920-build-array-from-permutation.java",
+    "slug": "build-array-from-permutation",
+    "timestamp": "2026-12-21T12:36:17.760Z",
+    "title": "Build Array from Permutation"
   },
   {
     "action": "synced",

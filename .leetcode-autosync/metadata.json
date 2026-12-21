@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-21T12:36:18.803Z",
+  "updatedAt": "2026-12-21T12:41:48.650Z",
   "summary": {
-    "totalSolved": 53,
-    "easy": 26,
+    "totalSolved": 54,
+    "easy": 27,
     "medium": 25,
     "hard": 2
   },
@@ -1015,6 +1015,23 @@
       "memory": "46.8 MB",
       "url": "https://leetcode.com/problems/build-array-from-permutation/",
       "lastSyncedAt": "2026-12-21T12:36:14.094Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "1929",
+      "slug": "concatenation-of-array",
+      "title": "Concatenation of Array",
+      "difficulty": "Easy",
+      "primaryTopic": "Arrays",
+      "secondaryTopics": [],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Arrays/Easy/1929-concatenation-of-array/1929-concatenation-of-array.java",
+      "runtime": "2 ms",
+      "memory": "46.5 MB",
+      "url": "https://leetcode.com/problems/concatenation-of-array/",
+      "lastSyncedAt": "2026-12-21T12:41:44.199Z",
       "versionsCount": 1
     }
   ]
