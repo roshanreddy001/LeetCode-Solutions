@@ -1,13 +1,23 @@
 [
   {
-    "id": "1797856908632-vflgs",
-    "timestamp": "2026-12-21T12:41:48.054Z",
+    "id": "1797857067054-3gm67",
+    "timestamp": "2026-12-21T12:44:26.286Z",
     "level": "success",
     "action": "synced",
-    "slug": "concatenation-of-array",
-    "title": "Concatenation of Array",
+    "slug": "running-sum-of-1d-array",
+    "title": "Running Sum of 1d Array",
+    "filePath": "Prefix Sum/Easy/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java",
+    "message": "Synced #1480 Running Sum of 1d Array → Prefix Sum/Easy/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java"
+  },
+  {
+    "action": "synced",
     "filePath": "Arrays/Easy/1929-concatenation-of-array/1929-concatenation-of-array.java",
-    "message": "Synced #1929 Concatenation of Array → Arrays/Easy/1929-concatenation-of-array/1929-concatenation-of-array.java"
+    "id": "1797856908632-vflgs",
+    "level": "success",
+    "message": "Synced #1929 Concatenation of Array → Arrays/Easy/1929-concatenation-of-array/1929-concatenation-of-array.java",
+    "slug": "concatenation-of-array",
+    "timestamp": "2026-12-21T12:41:48.054Z",
+    "title": "Concatenation of Array"
   },
   {
     "action": "synced",

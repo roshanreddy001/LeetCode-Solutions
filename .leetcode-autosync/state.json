@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-21T12:41:48.636Z",
+  "updatedAt": "2026-12-21T12:44:27.057Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2037,6 +2037,38 @@
       "url": "https://leetcode.com/problems/concatenation-of-array/",
       "submittedAt": "2026-12-21T12:41:44.199Z",
       "syncedAt": "2026-12-21T12:41:48.054Z",
+      "syncStatus": "synced",
+      "commitSha": "c0ddef39e0ae87901ed1f8c4e0605de48039b605"
+    },
+    {
+      "id": "running-sum-of-1d-array-java-1797857066286",
+      "submissionId": "2221847601",
+      "number": "1480",
+      "slug": "running-sum-of-1d-array",
+      "title": "Running Sum of 1d Array",
+      "difficulty": "Easy",
+      "primaryTopicId": "prefix-sum",
+      "primaryTopicLabel": "Prefix Sum",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "88b096cc6f7fb307b36217c433228d63cb722ec41a676fa153b44b45af18a8b8",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Prefix Sum/Easy/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java",
+      "runtime": "0 ms",
+      "runtimePercentile": 100,
+      "memory": "44 MB",
+      "memoryPercentile": 16.069800000000008,
+      "url": "https://leetcode.com/problems/running-sum-of-1d-array/",
+      "submittedAt": "2026-12-21T12:44:21.600Z",
+      "syncedAt": "2026-12-21T12:44:26.286Z",
       "syncStatus": "synced",
       "commitSha": null
     }

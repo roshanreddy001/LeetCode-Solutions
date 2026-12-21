@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-21T12:41:48.650Z",
+  "updatedAt": "2026-12-21T12:44:27.071Z",
   "summary": {
-    "totalSolved": 54,
-    "easy": 27,
+    "totalSolved": 55,
+    "easy": 28,
     "medium": 25,
     "hard": 2
   },
@@ -1032,6 +1032,25 @@
       "memory": "46.5 MB",
       "url": "https://leetcode.com/problems/concatenation-of-array/",
       "lastSyncedAt": "2026-12-21T12:41:44.199Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "1480",
+      "slug": "running-sum-of-1d-array",
+      "title": "Running Sum of 1d Array",
+      "difficulty": "Easy",
+      "primaryTopic": "Prefix Sum",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Prefix Sum/Easy/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java",
+      "runtime": "0 ms",
+      "memory": "44 MB",
+      "url": "https://leetcode.com/problems/running-sum-of-1d-array/",
+      "lastSyncedAt": "2026-12-21T12:44:21.600Z",
       "versionsCount": 1
     }
   ]
