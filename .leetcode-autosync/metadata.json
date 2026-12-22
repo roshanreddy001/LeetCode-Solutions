@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-21T15:30:49.184Z",
+  "updatedAt": "2026-12-22T09:57:06.178Z",
   "summary": {
-    "totalSolved": 57,
-    "easy": 30,
+    "totalSolved": 58,
+    "easy": 31,
     "medium": 25,
     "hard": 2
   },
@@ -1090,6 +1090,25 @@
       "memory": "41.6 MB",
       "url": "https://leetcode.com/problems/fibonacci-number/",
       "lastSyncedAt": "2026-12-21T15:30:45.150Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "704",
+      "slug": "binary-search",
+      "title": "Binary Search",
+      "difficulty": "Easy",
+      "primaryTopic": "Binary Search",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Binary Search/Easy/0704-binary-search/0704-binary-search.java",
+      "runtime": "0 ms",
+      "memory": "48.2 MB",
+      "url": "https://leetcode.com/problems/binary-search/",
+      "lastSyncedAt": "2026-12-22T09:57:01.658Z",
       "versionsCount": 1
     }
   ]

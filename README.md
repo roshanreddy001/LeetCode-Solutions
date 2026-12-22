@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **57** |
-| Easy | 30 |
+| **Total Unique Solved** | **58** |
+| Easy | 31 |
 | Medium | 25 |
 | Hard | 2 |
 | **Overall DSA Readiness** | **4.5%** |
 | **DSA Topic Coverage** | **13 / 29** (44.8%) |
-| Current Streak | 21d (Longest: 21d) |
-| Weekly Target | 8 / 14 solved |
+| Current Streak | 22d (Longest: 22d) |
+| Weekly Target | 9 / 14 solved |
 | Milestones Unlocked | Builder (12 / 56 tiers) |
-| Synced Submissions | 66 |
+| Synced Submissions | 67 |
 
-Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
+Distribution: **Easy 53%** · **Medium 43%** · **Hard 4%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -30,7 +30,7 @@ Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
 | [Sliding Window](Sliding%20Window) | 1 | 1 | 0 | **2** | 4 / 100 | Beginner | `░░░░░░░░` 4% |
 | [Prefix Sum](Prefix%20Sum) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Sorting](Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
-| [Binary Search](Binary%20Search) | 2 | 2 | 0 | **4** | 8 / 100 | Beginner | `█░░░░░░░` 8% |
+| [Binary Search](Binary%20Search) | 3 | 2 | 0 | **5** | 9 / 100 | Beginner | `█░░░░░░░` 9% |
 | [Linked List](Linked%20List) | 8 | 19 | 2 | **29** | 75 / 100 | Developing | `██████░░` 75% |
 | [Stack](Stack) | 2 | 1 | 0 | **3** | 5 / 100 | Beginner | `░░░░░░░░` 5% |
 | [Queue](Queue) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
@@ -65,6 +65,7 @@ Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [704. Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Binary Search | Java | 0 ms / 48.2 MB | [Solution](Binary%20Search/Easy/0704-binary-search/0704-binary-search.java) |
 | [509. Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Recursion | Java | 10 ms / 41.6 MB | [Solution](Recursion/Easy/0509-fibonacci-number/0509-fibonacci-number.java) |
 | [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers | Java | 1 ms / 47.5 MB | [Solution](Two%20Pointers/Easy/0344-reverse-string/0344-reverse-string.java) |
 | [1480. Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Prefix Sum | Java | 0 ms / 44 MB | [Solution](Prefix%20Sum/Easy/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
 | [92. Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Medium | Linked List | Java | 6 ms / 42.5 MB | [Solution](Linked%20List/Medium/0092-reverse-linked-list-ii/0092-reverse-linked-list-ii.java) |
 | [328. Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | Medium | Linked List | Java | 0 ms / 45.8 MB | [Solution](Linked%20List/Medium/0328-odd-even-linked-list/0328-odd-even-linked-list.java) |
 | [234. Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy | Linked List | Java | 5 ms / 94.1 MB | [Solution](Linked%20List/Easy/0234-palindrome-linked-list/0234-palindrome-linked-list.java) |
-| [2073. Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Easy | Queue | Java | 30 ms / 42.6 MB | [Solution](Queue/Easy/2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.java) |
 
 ---
 
