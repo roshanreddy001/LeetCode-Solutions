@@ -1,6 +1,6 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-22T09:57:06.178Z",
+  "updatedAt": "2026-12-22T10:00:38.510Z",
   "summary": {
     "totalSolved": 58,
     "easy": 31,
@@ -381,10 +381,10 @@
       ],
       "filePath": "Binary Search/Easy/0035-search-insert-position/0035-search-insert-position.java",
       "runtime": "0 ms",
-      "memory": "42.8 MB",
+      "memory": "44.1 MB",
       "url": "https://leetcode.com/problems/search-insert-position/",
-      "lastSyncedAt": "2025-08-10T09:30:13.000Z",
-      "versionsCount": 1
+      "lastSyncedAt": "2026-12-22T10:00:34.497Z",
+      "versionsCount": 2
     },
     {
       "number": "1281",

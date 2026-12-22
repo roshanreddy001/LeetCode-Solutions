@@ -1,24 +1,19 @@
 class Solution {
-    public int HelperSearchInsert(int[] nums,int left,int right,int target){
-        if(left>right){
-            return left;
+    public static int helper(int[] nums, int target, int s, int e) {
+        if (s > e) {
+            return s;
         }
-       int mid=left+(right-left)/2;
-       if(nums[mid]==target){
-        return mid;
-       } 
-       else if(nums[mid]>target){
-        right=mid-1;
-        return HelperSearchInsert(nums,left,right,target);
-       }
-       else{
-        left=mid+1;
-        return HelperSearchInsert(nums,left,right,target);
-       }
+        int mid = s + (e - s) / 2;
+        if (nums[mid] == target) {
+            return mid;
+        }
+        if (nums[mid] > target) {
+            return helper(nums, target, s, mid - 1);
+        }
+        return helper(nums, target, mid + 1, e);
+
     }
     public int searchInsert(int[] nums, int target) {
-        int start=0;
-        int end=nums.length;
-        return HelperSearchInsert(nums,start,end-1,target);
+        return helper(nums,target,0,nums.length-1);
     }
 }

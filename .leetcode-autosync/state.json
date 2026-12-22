@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-22T09:57:06.161Z",
+  "updatedAt": "2026-12-22T10:00:38.493Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2168,6 +2168,38 @@
       "url": "https://leetcode.com/problems/binary-search/",
       "submittedAt": "2026-12-22T09:57:01.658Z",
       "syncedAt": "2026-12-22T09:57:05.185Z",
+      "syncStatus": "synced",
+      "commitSha": "8ea59929ba3226a813acd27ccfaa5c601b4cc0dd"
+    },
+    {
+      "id": "search-insert-position-java-1797933637943",
+      "submissionId": "2222495343",
+      "number": "35",
+      "slug": "search-insert-position",
+      "title": "Search Insert Position",
+      "difficulty": "Easy",
+      "primaryTopicId": "binary-search",
+      "primaryTopicLabel": "Binary Search",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Binary Search"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "ea5f02ca2df95e708dc120af3eb103c2869dabc5ae3d18e767b5c47375517d8f",
+      "version": 2,
+      "duplicateStatus": "updated-solution",
+      "filePath": "Binary Search/Easy/0035-search-insert-position/0035-search-insert-position.java",
+      "runtime": "0 ms",
+      "runtimePercentile": 100,
+      "memory": "44.1 MB",
+      "memoryPercentile": 76.95570000000001,
+      "url": "https://leetcode.com/problems/search-insert-position/",
+      "submittedAt": "2026-12-22T10:00:34.497Z",
+      "syncedAt": "2026-12-22T10:00:37.943Z",
       "syncStatus": "synced",
       "commitSha": null
     }

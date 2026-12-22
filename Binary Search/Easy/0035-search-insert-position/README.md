@@ -68,10 +68,10 @@ Output: 4
 | --- | --- |
 | **Time Complexity** | `O(log n)` *(estimated)* |
 | **Space Complexity** | `O(1)` *(estimated)* |
-| **Runtime** | 0 ms |
-| **Memory** | 42.8 MB |
+| **Runtime** | 0 ms (Beats 100.0%) |
+| **Memory** | 44.1 MB (Beats 77.0%) |
 | **Language** | Java |
-| **Synced At** | 2026-12-06T06:29:16.075Z |
+| **Synced At** | 2026-12-22T10:00:37.943Z |
 
 ---
 

@@ -13,9 +13,9 @@
 | **Overall DSA Readiness** | **4.5%** |
 | **DSA Topic Coverage** | **13 / 29** (44.8%) |
 | Current Streak | 22d (Longest: 22d) |
-| Weekly Target | 9 / 14 solved |
+| Weekly Target | 10 / 14 solved |
 | Milestones Unlocked | Builder (12 / 56 tiers) |
-| Synced Submissions | 67 |
+| Synced Submissions | 68 |
 
 Distribution: **Easy 53%** · **Medium 43%** · **Hard 4%**
 
@@ -65,6 +65,7 @@ Distribution: **Easy 53%** · **Medium 43%** · **Hard 4%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Binary Search | Java | 0 ms / 44.1 MB | [Solution](Binary%20Search/Easy/0035-search-insert-position/0035-search-insert-position.java) |
 | [704. Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Binary Search | Java | 0 ms / 48.2 MB | [Solution](Binary%20Search/Easy/0704-binary-search/0704-binary-search.java) |
 | [509. Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Recursion | Java | 10 ms / 41.6 MB | [Solution](Recursion/Easy/0509-fibonacci-number/0509-fibonacci-number.java) |
 | [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers | Java | 1 ms / 47.5 MB | [Solution](Two%20Pointers/Easy/0344-reverse-string/0344-reverse-string.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 53%** · **Medium 43%** · **Hard 4%**
 | [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | Linked List | Java | 9 ms / 45.7 MB | [Solution](Linked%20List/Hard/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java) |
 | [92. Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Medium | Linked List | Java | 6 ms / 42.5 MB | [Solution](Linked%20List/Medium/0092-reverse-linked-list-ii/0092-reverse-linked-list-ii.java) |
 | [328. Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | Medium | Linked List | Java | 0 ms / 45.8 MB | [Solution](Linked%20List/Medium/0328-odd-even-linked-list/0328-odd-even-linked-list.java) |
-| [234. Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy | Linked List | Java | 5 ms / 94.1 MB | [Solution](Linked%20List/Easy/0234-palindrome-linked-list/0234-palindrome-linked-list.java) |
 
 ---
 
