@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-22T10:00:38.493Z",
+  "updatedAt": "2026-12-23T05:15:35.773Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2200,6 +2200,38 @@
       "url": "https://leetcode.com/problems/search-insert-position/",
       "submittedAt": "2026-12-22T10:00:34.497Z",
       "syncedAt": "2026-12-22T10:00:37.943Z",
+      "syncStatus": "synced",
+      "commitSha": "1f8e0498b0a251a6fee95d8155c24d579e036867"
+    },
+    {
+      "id": "copy-list-with-random-pointer-java-1798002934952",
+      "submissionId": "2223034562",
+      "number": "138",
+      "slug": "copy-list-with-random-pointer",
+      "title": "Copy List with Random Pointer",
+      "difficulty": "Medium",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Hashing"
+      ],
+      "rawTags": [
+        "Hash Table",
+        "Linked List"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "791764eec8ce45a9346d93c566ba7852f42e031f960e7824998bc3f2c91ce54c",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Medium/0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java",
+      "runtime": "0 ms",
+      "runtimePercentile": 100,
+      "memory": "46.1 MB",
+      "memoryPercentile": 30.64199999999998,
+      "url": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+      "submittedAt": "2026-12-23T05:15:31.460Z",
+      "syncedAt": "2026-12-23T05:15:34.952Z",
       "syncStatus": "synced",
       "commitSha": null
     }
