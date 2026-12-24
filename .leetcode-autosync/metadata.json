@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-23T05:15:35.789Z",
+  "updatedAt": "2026-12-24T06:09:14.357Z",
   "summary": {
-    "totalSolved": 59,
+    "totalSolved": 60,
     "easy": 31,
-    "medium": 26,
+    "medium": 27,
     "hard": 2
   },
   "problems": [
@@ -1128,6 +1128,25 @@
       "memory": "46.1 MB",
       "url": "https://leetcode.com/problems/copy-list-with-random-pointer/",
       "lastSyncedAt": "2026-12-23T05:15:31.460Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "155",
+      "slug": "min-stack",
+      "title": "Min Stack",
+      "difficulty": "Medium",
+      "primaryTopic": "Design Data Structures",
+      "secondaryTopics": [
+        "Stack"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Design Data Structures/Medium/0155-min-stack/0155-min-stack.java",
+      "runtime": "25 ms",
+      "memory": "104 MB",
+      "url": "https://leetcode.com/problems/min-stack/",
+      "lastSyncedAt": "2026-12-24T06:09:09.743Z",
       "versionsCount": 1
     }
   ]

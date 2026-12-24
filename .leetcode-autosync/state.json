@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-23T05:15:35.773Z",
+  "updatedAt": "2026-12-24T06:09:14.342Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2232,6 +2232,38 @@
       "url": "https://leetcode.com/problems/copy-list-with-random-pointer/",
       "submittedAt": "2026-12-23T05:15:31.460Z",
       "syncedAt": "2026-12-23T05:15:34.952Z",
+      "syncStatus": "synced",
+      "commitSha": "05627583e34765404743e5f3610849edc1f8c177"
+    },
+    {
+      "id": "min-stack-java-1798092553468",
+      "submissionId": "2223758934",
+      "number": "155",
+      "slug": "min-stack",
+      "title": "Min Stack",
+      "difficulty": "Medium",
+      "primaryTopicId": "design-data-structures",
+      "primaryTopicLabel": "Design Data Structures",
+      "secondaryTopics": [
+        "Stack"
+      ],
+      "rawTags": [
+        "Stack",
+        "Design"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "9e23cce53a56cb16d11a51d4d96f60b1c9fa44fb2cd22fbd5099f58b4cbeb0e4",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Design Data Structures/Medium/0155-min-stack/0155-min-stack.java",
+      "runtime": "25 ms",
+      "runtimePercentile": 99.9944,
+      "memory": "104 MB",
+      "memoryPercentile": 8.914999999999985,
+      "url": "https://leetcode.com/problems/min-stack/",
+      "submittedAt": "2026-12-24T06:09:09.743Z",
+      "syncedAt": "2026-12-24T06:09:13.468Z",
       "syncStatus": "synced",
       "commitSha": null
     }

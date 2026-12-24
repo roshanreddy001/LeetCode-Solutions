@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **59** |
+| **Total Unique Solved** | **60** |
 | Easy | 31 |
-| Medium | 26 |
+| Medium | 27 |
 | Hard | 2 |
-| **Overall DSA Readiness** | **4.6%** |
+| **Overall DSA Readiness** | **4.7%** |
 | **DSA Topic Coverage** | **13 / 29** (44.8%) |
-| Current Streak | 23d (Longest: 23d) |
-| Weekly Target | 11 / 14 solved |
+| Current Streak | 24d (Longest: 24d) |
+| Weekly Target | 12 / 14 solved |
 | Milestones Unlocked | Builder (12 / 56 tiers) |
-| Synced Submissions | 69 |
+| Synced Submissions | 70 |
 
-Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
+Distribution: **Easy 52%** · **Medium 45%** · **Hard 3%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -51,7 +51,7 @@ Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
 | [Math and Number Theory](Math%20and%20Number%20Theory) | 2 | 0 | 0 | **2** | 2 / 100 | Beginner | `░░░░░░░░` 2% |
 | [Intervals](Intervals) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Matrix](Matrix) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
-| [Design Data Structures](Design%20Data%20Structures) | 1 | 2 | 0 | **3** | 7 / 100 | Beginner | `█░░░░░░░` 7% |
+| [Design Data Structures](Design%20Data%20Structures) | 1 | 3 | 0 | **4** | 10 / 100 | Beginner | `█░░░░░░░` 10% |
 
 ## Specialized Tracks (Database, Bash / Shell, JavaScript)
 
@@ -65,6 +65,7 @@ Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [155. Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Design Data Structures | Java | 25 ms / 104 MB | [Solution](Design%20Data%20Structures/Medium/0155-min-stack/0155-min-stack.java) |
 | [138. Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | Linked List | Java | 0 ms / 46.1 MB | [Solution](Linked%20List/Medium/0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java) |
 | [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Binary Search | Java | 0 ms / 44.1 MB | [Solution](Binary%20Search/Easy/0035-search-insert-position/0035-search-insert-position.java) |
 | [704. Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Binary Search | Java | 0 ms / 48.2 MB | [Solution](Binary%20Search/Easy/0704-binary-search/0704-binary-search.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
 | [86. Partition List](https://leetcode.com/problems/partition-list/) | Medium | Linked List | Java | 0 ms / 43.2 MB | [Solution](Linked%20List/Medium/0086-partition-list/0086-partition-list.java) |
 | [61. Rotate List](https://leetcode.com/problems/rotate-list/) | Medium | Linked List | Java | 3 ms / 44.3 MB | [Solution](Linked%20List/Medium/0061-rotate-list/0061-rotate-list.java) |
 | [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | Linked List | Java | 9 ms / 45.7 MB | [Solution](Linked%20List/Hard/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java) |
-| [92. Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Medium | Linked List | Java | 6 ms / 42.5 MB | [Solution](Linked%20List/Medium/0092-reverse-linked-list-ii/0092-reverse-linked-list-ii.java) |
 
 ---
 

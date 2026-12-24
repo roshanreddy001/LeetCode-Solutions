@@ -1,13 +1,33 @@
 [
   {
-    "id": "1798002935771-oiekt",
-    "timestamp": "2026-12-23T05:15:34.952Z",
+    "id": "1798092554339-2nsxz",
+    "timestamp": "2026-12-24T06:09:13.468Z",
     "level": "success",
     "action": "synced",
-    "slug": "copy-list-with-random-pointer",
-    "title": "Copy List with Random Pointer",
+    "slug": "min-stack",
+    "title": "Min Stack",
+    "filePath": "Design Data Structures/Medium/0155-min-stack/0155-min-stack.java",
+    "message": "Synced #155 Min Stack → Design Data Structures/Medium/0155-min-stack/0155-min-stack.java"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1798091885049-go26o",
+    "level": "info",
+    "message": "Ignored Internal Error submission (only Accepted solutions are uploaded).",
+    "slug": "min-stack",
+    "statusMsg": "Internal Error",
+    "timestamp": "2026-12-24T05:58:05.049Z",
+    "title": "Min Stack"
+  },
+  {
+    "action": "synced",
     "filePath": "Linked List/Medium/0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java",
-    "message": "Synced #138 Copy List with Random Pointer → Linked List/Medium/0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java"
+    "id": "1798002935771-oiekt",
+    "level": "success",
+    "message": "Synced #138 Copy List with Random Pointer → Linked List/Medium/0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java",
+    "slug": "copy-list-with-random-pointer",
+    "timestamp": "2026-12-23T05:15:34.952Z",
+    "title": "Copy List with Random Pointer"
   },
   {
     "action": "synced",
