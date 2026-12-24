@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-24T06:09:14.342Z",
+  "updatedAt": "2026-12-24T15:27:59.875Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2265,7 +2265,7 @@
       "submittedAt": "2026-12-24T06:09:09.743Z",
       "syncedAt": "2026-12-24T06:09:13.468Z",
       "syncStatus": "synced",
-      "commitSha": null
+      "commitSha": "af6a0637a5b7a1931d774e89fca3b8c1f83b4fa9"
     }
   ],
   "revisions": {
@@ -2274,6 +2274,9 @@
       "lastReviewedAt": "2026-12-04T14:27:08.238Z",
       "nextReviewAt": "2026-12-07T14:27:08.237Z",
       "reviewCount": 1
+    },
+    "insertion-sort-list": {
+      "flagged": true
     },
     "intersection-of-two-linked-lists": {
       "flagged": false,
@@ -2290,6 +2293,9 @@
       "nextReviewAt": "2026-12-17T10:11:26.499Z",
       "reviewCount": 1
     },
+    "number-of-recent-calls": {
+      "flagged": true
+    },
     "remove-duplicates-from-sorted-array": {
       "flagged": true
     },
@@ -2299,26 +2305,20 @@
     "remove-nth-node-from-end-of-list": {
       "flagged": true
     },
-    "two-sum": {
-      "flagged": false
-    },
-    "number-of-recent-calls": {
-      "flagged": true
-    },
     "reverse-linked-list": {
       "flagged": false,
       "lastReviewedAt": "2026-12-14T10:10:44.849Z",
       "nextReviewAt": "2026-12-29T10:10:44.849Z",
       "reviewCount": 5
     },
-    "time-needed-to-buy-tickets": {
-      "flagged": true
-    },
     "reverse-linked-list-ii": {
       "flagged": true
     },
-    "insertion-sort-list": {
+    "time-needed-to-buy-tickets": {
       "flagged": true
+    },
+    "two-sum": {
+      "flagged": false
     }
   },
   "topicOverrides": {
