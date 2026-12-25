@@ -63,12 +63,12 @@ The array has one each of 0, 1, and 2, arranged in-place in the order 0, 1, 2.
 
 | Metric | Value |
 | --- | --- |
-| **Time Complexity** | `O(n log n)` *(estimated)* |
+| **Time Complexity** | `O(n^2)` *(estimated)* |
 | **Space Complexity** | `O(1)` *(estimated)* |
 | **Runtime** | 3 ms (Beats 7.1%) |
-| **Memory** | 42.9 MB (Beats 53.1%) |
+| **Memory** | 42.3 MB (Beats 99.1%) |
 | **Language** | Java |
-| **Synced At** | 2026-12-25T14:52:21.466Z |
+| **Synced At** | 2026-12-25T15:01:57.186Z |
 
 ## Hints
 <details>

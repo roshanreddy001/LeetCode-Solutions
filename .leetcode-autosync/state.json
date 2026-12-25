@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-25T14:52:22.023Z",
+  "updatedAt": "2026-12-25T15:01:58.248Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2471,6 +2471,42 @@
       "url": "https://leetcode.com/problems/sort-colors/",
       "submittedAt": "2026-12-25T14:52:17.952Z",
       "syncedAt": "2026-12-25T14:52:21.466Z",
+      "syncStatus": "synced",
+      "commitSha": "de99bd376211606234100bcadae7eae6ca9c4434"
+    },
+    {
+      "id": "sort-colors-java-1798210917186",
+      "submissionId": "2224628961",
+      "number": "75",
+      "slug": "sort-colors",
+      "title": "Sort Colors",
+      "difficulty": "Medium",
+      "primaryTopicId": "two-pointers",
+      "primaryTopicLabel": "Two Pointers",
+      "secondaryTopics": [
+        "Sorting",
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Two Pointers",
+        "Sorting",
+        "Quicksort",
+        "Bubble Sort"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "5179c9093b82a1fe371d6c85a9882a4f8a22c23b4d67752f85888ce8268fa3d2",
+      "version": 2,
+      "duplicateStatus": "updated-solution",
+      "filePath": "Two Pointers/Medium/0075-sort-colors/0075-sort-colors.java",
+      "runtime": "3 ms",
+      "runtimePercentile": 7.131099999999998,
+      "memory": "42.3 MB",
+      "memoryPercentile": 99.11799999999998,
+      "url": "https://leetcode.com/problems/sort-colors/",
+      "submittedAt": "2026-12-25T15:01:53.406Z",
+      "syncedAt": "2026-12-25T15:01:57.186Z",
       "syncStatus": "synced",
       "commitSha": null
     }
