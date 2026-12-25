@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-24T15:30:03.735Z",
+  "updatedAt": "2026-12-25T02:29:50.611Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2266,6 +2266,40 @@
       "syncedAt": "2026-12-24T06:09:13.468Z",
       "syncStatus": "synced",
       "commitSha": "af6a0637a5b7a1931d774e89fca3b8c1f83b4fa9"
+    },
+    {
+      "id": "contains-duplicate-java-1798165790110",
+      "submissionId": "2224292698",
+      "number": "217",
+      "slug": "contains-duplicate",
+      "title": "Contains Duplicate",
+      "difficulty": "Easy",
+      "primaryTopicId": "sorting",
+      "primaryTopicLabel": "Sorting",
+      "secondaryTopics": [
+        "Hashing",
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Hash Table",
+        "Sorting"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "e31dfc3f16d8da17e7ef84ee04736bbed216e86e43b23c2e363cb7b9d556b405",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Sorting/Easy/0217-contains-duplicate/0217-contains-duplicate.java",
+      "runtime": "43 ms",
+      "runtimePercentile": 5.1842,
+      "memory": "110 MB",
+      "memoryPercentile": 8.692799999999659,
+      "url": "https://leetcode.com/problems/contains-duplicate/",
+      "submittedAt": "2026-12-25T02:29:46.591Z",
+      "syncedAt": "2026-12-25T02:29:50.110Z",
+      "syncStatus": "synced",
+      "commitSha": null
     }
   ],
   "revisions": {
@@ -2336,7 +2370,7 @@
     "updateRepoReadme": true,
     "commitMessageTemplate": "[{difficulty}] {number}. {title} ({topic}) - {language}",
     "theme": "dark",
-    "themePalette": "lavender",
+    "themePalette": "tokyo",
     "showLeetCodeOverlay": true,
     "defaultBranch": "main",
     "leetcodeOrigin": "https://leetcode.com",

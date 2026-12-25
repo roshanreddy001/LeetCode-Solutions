@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-24T15:30:03.736Z",
+  "updatedAt": "2026-12-25T02:29:50.626Z",
   "summary": {
-    "totalSolved": 60,
-    "easy": 31,
+    "totalSolved": 61,
+    "easy": 32,
     "medium": 27,
     "hard": 2
   },
@@ -1147,6 +1147,26 @@
       "memory": "104 MB",
       "url": "https://leetcode.com/problems/min-stack/",
       "lastSyncedAt": "2026-12-24T06:09:09.743Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "217",
+      "slug": "contains-duplicate",
+      "title": "Contains Duplicate",
+      "difficulty": "Easy",
+      "primaryTopic": "Sorting",
+      "secondaryTopics": [
+        "Hashing",
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Sorting/Easy/0217-contains-duplicate/0217-contains-duplicate.java",
+      "runtime": "43 ms",
+      "memory": "110 MB",
+      "url": "https://leetcode.com/problems/contains-duplicate/",
+      "lastSyncedAt": "2026-12-25T02:29:46.591Z",
       "versionsCount": 1
     }
   ]
