@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-25T03:01:01.871Z",
+  "updatedAt": "2026-12-25T03:12:25.021Z",
   "summary": {
-    "totalSolved": 62,
-    "easy": 33,
+    "totalSolved": 63,
+    "easy": 34,
     "medium": 27,
     "hard": 2
   },
@@ -1186,6 +1186,25 @@
       "memory": "46.7 MB",
       "url": "https://leetcode.com/problems/ransom-note/",
       "lastSyncedAt": "2026-12-25T02:54:44.264Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "1207",
+      "slug": "unique-number-of-occurrences",
+      "title": "Unique Number of Occurrences",
+      "difficulty": "Easy",
+      "primaryTopic": "Hashing",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Hashing/Easy/1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.java",
+      "runtime": "2 ms",
+      "memory": "43.1 MB",
+      "url": "https://leetcode.com/problems/unique-number-of-occurrences/",
+      "lastSyncedAt": "2026-12-25T03:12:21.147Z",
       "versionsCount": 1
     }
   ]

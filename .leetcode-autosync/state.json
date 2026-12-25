@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-25T03:01:01.871Z",
+  "updatedAt": "2026-12-25T03:12:25.006Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2333,6 +2333,38 @@
       "syncedAt": "2026-12-25T02:54:47.602Z",
       "syncStatus": "synced",
       "commitSha": "9c5bdf80bd15421e841fb55d2f5ece4fdbac81ca"
+    },
+    {
+      "id": "unique-number-of-occurrences-java-1798168344500",
+      "submissionId": "2224302054",
+      "number": "1207",
+      "slug": "unique-number-of-occurrences",
+      "title": "Unique Number of Occurrences",
+      "difficulty": "Easy",
+      "primaryTopicId": "hashing",
+      "primaryTopicLabel": "Hashing",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Hash Table"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "396c91e51ab296676b7ab8e195e1eb148b4b36243a4ea5d653088726a1c6d818",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Hashing/Easy/1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.java",
+      "runtime": "2 ms",
+      "runtimePercentile": 98.98349999999999,
+      "memory": "43.1 MB",
+      "memoryPercentile": 48.87389999999999,
+      "url": "https://leetcode.com/problems/unique-number-of-occurrences/",
+      "submittedAt": "2026-12-25T03:12:21.147Z",
+      "syncedAt": "2026-12-25T03:12:24.500Z",
+      "syncStatus": "synced",
+      "commitSha": null
     }
   ],
   "revisions": {
