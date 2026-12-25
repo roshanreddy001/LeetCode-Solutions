@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-25T14:48:11.344Z",
+  "updatedAt": "2026-12-25T14:52:22.039Z",
   "summary": {
-    "totalSolved": 65,
+    "totalSolved": 66,
     "easy": 35,
-    "medium": 28,
+    "medium": 29,
     "hard": 2
   },
   "problems": [
@@ -1246,6 +1246,26 @@
       "memory": "75.4 MB",
       "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
       "lastSyncedAt": "2026-12-25T14:48:06.585Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "75",
+      "slug": "sort-colors",
+      "title": "Sort Colors",
+      "difficulty": "Medium",
+      "primaryTopic": "Two Pointers",
+      "secondaryTopics": [
+        "Sorting",
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Two Pointers/Medium/0075-sort-colors/0075-sort-colors.java",
+      "runtime": "3 ms",
+      "memory": "42.9 MB",
+      "url": "https://leetcode.com/problems/sort-colors/",
+      "lastSyncedAt": "2026-12-25T14:52:17.952Z",
       "versionsCount": 1
     }
   ]
