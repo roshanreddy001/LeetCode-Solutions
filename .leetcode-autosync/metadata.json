@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-25T02:29:50.626Z",
+  "updatedAt": "2026-12-25T02:54:48.459Z",
   "summary": {
-    "totalSolved": 61,
-    "easy": 32,
+    "totalSolved": 62,
+    "easy": 33,
     "medium": 27,
     "hard": 2
   },
@@ -1167,6 +1167,25 @@
       "memory": "110 MB",
       "url": "https://leetcode.com/problems/contains-duplicate/",
       "lastSyncedAt": "2026-12-25T02:29:46.591Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "383",
+      "slug": "ransom-note",
+      "title": "Ransom Note",
+      "difficulty": "Easy",
+      "primaryTopic": "Hashing",
+      "secondaryTopics": [
+        "Strings"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Hashing/Easy/0383-ransom-note/0383-ransom-note.java",
+      "runtime": "20 ms",
+      "memory": "46.7 MB",
+      "url": "https://leetcode.com/problems/ransom-note/",
+      "lastSyncedAt": "2026-12-25T02:54:44.264Z",
       "versionsCount": 1
     }
   ]

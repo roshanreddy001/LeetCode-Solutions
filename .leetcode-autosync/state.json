@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-25T02:29:50.611Z",
+  "updatedAt": "2026-12-25T02:54:48.443Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2298,6 +2298,39 @@
       "url": "https://leetcode.com/problems/contains-duplicate/",
       "submittedAt": "2026-12-25T02:29:46.591Z",
       "syncedAt": "2026-12-25T02:29:50.110Z",
+      "syncStatus": "synced",
+      "commitSha": "c323eddcf02e0ae710a0052ef4c7796e0f539734"
+    },
+    {
+      "id": "ransom-note-java-1798167287602",
+      "submissionId": "2224297895",
+      "number": "383",
+      "slug": "ransom-note",
+      "title": "Ransom Note",
+      "difficulty": "Easy",
+      "primaryTopicId": "hashing",
+      "primaryTopicLabel": "Hashing",
+      "secondaryTopics": [
+        "Strings"
+      ],
+      "rawTags": [
+        "Hash Table",
+        "String",
+        "Counting"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "dc69bd075a41082089e9f0bd2f9523f9bdbce9e1a859040ccbdd05943df6dcc2",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Hashing/Easy/0383-ransom-note/0383-ransom-note.java",
+      "runtime": "20 ms",
+      "runtimePercentile": 18.25560000000001,
+      "memory": "46.7 MB",
+      "memoryPercentile": 21.61629999999998,
+      "url": "https://leetcode.com/problems/ransom-note/",
+      "submittedAt": "2026-12-25T02:54:44.264Z",
+      "syncedAt": "2026-12-25T02:54:47.602Z",
       "syncStatus": "synced",
       "commitSha": null
     }
