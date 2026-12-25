@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-25T14:29:27.826Z",
+  "updatedAt": "2026-12-25T14:48:11.344Z",
   "summary": {
-    "totalSolved": 64,
+    "totalSolved": 65,
     "easy": 35,
-    "medium": 27,
+    "medium": 28,
     "hard": 2
   },
   "problems": [
@@ -1225,6 +1225,27 @@
       "memory": "46.4 MB",
       "url": "https://leetcode.com/problems/first-unique-character-in-a-string/",
       "lastSyncedAt": "2026-12-25T14:29:23.164Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "215",
+      "slug": "kth-largest-element-in-an-array",
+      "title": "Kth Largest Element in an Array",
+      "difficulty": "Medium",
+      "primaryTopic": "Heap / Priority Queue",
+      "secondaryTopics": [
+        "Sorting",
+        "Recursion",
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Heap and Priority Queue/Medium/0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.java",
+      "runtime": "30 ms",
+      "memory": "75.4 MB",
+      "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+      "lastSyncedAt": "2026-12-25T14:48:06.585Z",
       "versionsCount": 1
     }
   ]

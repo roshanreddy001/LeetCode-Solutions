@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-25T14:29:27.812Z",
+  "updatedAt": "2026-12-25T14:48:11.327Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2398,6 +2398,43 @@
       "url": "https://leetcode.com/problems/first-unique-character-in-a-string/",
       "submittedAt": "2026-12-25T14:29:23.164Z",
       "syncedAt": "2026-12-25T14:29:27.259Z",
+      "syncStatus": "synced",
+      "commitSha": "391b6ae11ae7b161d2eca8cfc4abd92d302780d5"
+    },
+    {
+      "id": "kth-largest-element-in-an-array-java-1798210090424",
+      "submissionId": "2224621452",
+      "number": "215",
+      "slug": "kth-largest-element-in-an-array",
+      "title": "Kth Largest Element in an Array",
+      "difficulty": "Medium",
+      "primaryTopicId": "heap-priority-queue",
+      "primaryTopicLabel": "Heap / Priority Queue",
+      "secondaryTopics": [
+        "Sorting",
+        "Recursion",
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Divide and Conquer",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Quickselect"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "f9747c1fa312cc6e43610b5f46146b946b97f239cd01283a6149e083e9ef8ea8",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Heap and Priority Queue/Medium/0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.java",
+      "runtime": "30 ms",
+      "runtimePercentile": 94.63469999999998,
+      "memory": "75.4 MB",
+      "memoryPercentile": 23.68230000000005,
+      "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+      "submittedAt": "2026-12-25T14:48:06.585Z",
+      "syncedAt": "2026-12-25T14:48:10.424Z",
       "syncStatus": "synced",
       "commitSha": null
     }
