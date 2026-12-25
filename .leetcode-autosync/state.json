@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-25T15:01:58.248Z",
+  "updatedAt": "2026-12-25T15:26:12.421Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2508,6 +2508,43 @@
       "submittedAt": "2026-12-25T15:01:53.406Z",
       "syncedAt": "2026-12-25T15:01:57.186Z",
       "syncStatus": "synced",
+      "commitSha": "9964de3b82b90922270bfb9607b29cb3bc72e0f9"
+    },
+    {
+      "id": "sort-list-java-1798212371869",
+      "submissionId": "2224640889",
+      "number": "148",
+      "slug": "sort-list",
+      "title": "Sort List",
+      "difficulty": "Medium",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers",
+        "Sorting",
+        "Recursion"
+      ],
+      "rawTags": [
+        "Linked List",
+        "Two Pointers",
+        "Divide and Conquer",
+        "Sorting",
+        "Merge Sort"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "ff1484b2a8976c2113c7cd5808cb28122bc7ada5cecd1d0be6a045b157991b8b",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Medium/0148-sort-list/0148-sort-list.java",
+      "runtime": "1789 ms",
+      "runtimePercentile": null,
+      "memory": "61.6 MB",
+      "memoryPercentile": null,
+      "url": "https://leetcode.com/problems/sort-list/",
+      "submittedAt": "2026-12-25T15:23:05.000Z",
+      "syncedAt": "2026-12-25T15:26:11.869Z",
+      "syncStatus": "synced",
       "commitSha": null
     }
   ],
@@ -2567,7 +2604,8 @@
   "topicOverrides": {
     "all-oone-data-structure": "linked-list",
     "fibonacci-number": "recursion",
-    "power-of-four": "recursion"
+    "power-of-four": "recursion",
+    "kth-largest-element-in-an-array": "sorting"
   },
   "settings": {
     "autoSync": true,

@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-25T15:01:58.284Z",
+  "updatedAt": "2026-12-25T15:26:12.429Z",
   "summary": {
-    "totalSolved": 66,
+    "totalSolved": 67,
     "easy": 35,
-    "medium": 29,
+    "medium": 30,
     "hard": 2
   },
   "problems": [
@@ -1267,6 +1267,27 @@
       "url": "https://leetcode.com/problems/sort-colors/",
       "lastSyncedAt": "2026-12-25T15:01:53.406Z",
       "versionsCount": 2
+    },
+    {
+      "number": "148",
+      "slug": "sort-list",
+      "title": "Sort List",
+      "difficulty": "Medium",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers",
+        "Sorting",
+        "Recursion"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Medium/0148-sort-list/0148-sort-list.java",
+      "runtime": "1789 ms",
+      "memory": "61.6 MB",
+      "url": "https://leetcode.com/problems/sort-list/",
+      "lastSyncedAt": "2026-12-25T15:23:05.000Z",
+      "versionsCount": 1
     }
   ]
 }

@@ -1,13 +1,109 @@
 [
   {
-    "id": "1798210918246-3qoti",
-    "timestamp": "2026-12-25T15:01:57.186Z",
+    "id": "1798212372420-09x4l",
+    "timestamp": "2026-12-25T15:26:11.869Z",
     "level": "success",
     "action": "synced",
-    "slug": "sort-colors",
-    "title": "Sort Colors",
+    "slug": "sort-list",
+    "title": "Sort List",
+    "filePath": "Linked List/Medium/0148-sort-list/0148-sort-list.java",
+    "message": "Synced #148 Sort List → Linked List/Medium/0148-sort-list/0148-sort-list.java"
+  },
+  {
+    "action": "cloud-restore",
+    "id": "1798212350421-tmgpi",
+    "level": "info",
+    "message": "Restored 77 record(s) from GitHub (state.json). Total synced: 77.",
+    "timestamp": "2026-12-25T15:25:50.421Z"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1798212188447-pjepx",
+    "level": "info",
+    "message": "Ignored Internal Error submission (only Accepted solutions are uploaded).",
+    "slug": "sort-list",
+    "statusMsg": "Internal Error",
+    "timestamp": "2026-12-25T15:23:08.447Z",
+    "title": "Sort List"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1798212171970-l0hly",
+    "level": "info",
+    "message": "Ignored Internal Error submission (only Accepted solutions are uploaded).",
+    "slug": "sort-list",
+    "statusMsg": "Internal Error",
+    "timestamp": "2026-12-25T15:22:51.970Z",
+    "title": "Sort List"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1798211936026-lz00q",
+    "level": "info",
+    "message": "Ignored Internal Error submission (only Accepted solutions are uploaded).",
+    "slug": "sort-list",
+    "statusMsg": "Internal Error",
+    "timestamp": "2026-12-25T15:18:56.026Z",
+    "title": "Sort List"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1798211899630-zypa4",
+    "level": "info",
+    "message": "Ignored Internal Error submission (only Accepted solutions are uploaded).",
+    "slug": "sort-list",
+    "statusMsg": "Internal Error",
+    "timestamp": "2026-12-25T15:18:19.630Z",
+    "title": "Sort List"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1798211867733-fff8p",
+    "level": "info",
+    "message": "Ignored Internal Error submission (only Accepted solutions are uploaded).",
+    "slug": "sort-list",
+    "statusMsg": "Internal Error",
+    "timestamp": "2026-12-25T15:17:47.733Z",
+    "title": "Sort List"
+  },
+  {
+    "action": "exact-duplicate",
+    "id": "1798211030354-tncgs",
+    "level": "info",
+    "message": "Identical solution for this problem and language is already synced.",
+    "slug": "kth-largest-element-in-an-array",
+    "timestamp": "2026-12-25T15:03:50.354Z",
+    "title": "Kth Largest Element in an Array"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1798211003584-49s6m",
+    "level": "info",
+    "message": "Ignored Internal Error submission (only Accepted solutions are uploaded).",
+    "slug": "kth-largest-element-in-an-array",
+    "statusMsg": "Internal Error",
+    "timestamp": "2026-12-25T15:03:23.584Z",
+    "title": "Kth Largest Element in an Array"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1798210952109-nammw",
+    "level": "info",
+    "message": "Ignored Internal Error submission (only Accepted solutions are uploaded).",
+    "slug": "kth-largest-element-in-an-array",
+    "statusMsg": "Internal Error",
+    "timestamp": "2026-12-25T15:02:32.109Z",
+    "title": "Kth Largest Element in an Array"
+  },
+  {
+    "action": "synced",
     "filePath": "Two Pointers/Medium/0075-sort-colors/0075-sort-colors.java",
-    "message": "Synced #75 Sort Colors → Two Pointers/Medium/0075-sort-colors/0075-sort-colors.java"
+    "id": "1798210918246-3qoti",
+    "level": "success",
+    "message": "Synced #75 Sort Colors → Two Pointers/Medium/0075-sort-colors/0075-sort-colors.java",
+    "slug": "sort-colors",
+    "timestamp": "2026-12-25T15:01:57.186Z",
+    "title": "Sort Colors"
   },
   {
     "action": "synced",

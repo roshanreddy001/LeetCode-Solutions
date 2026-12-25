@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **66** |
+| **Total Unique Solved** | **67** |
 | Easy | 35 |
-| Medium | 29 |
+| Medium | 30 |
 | Hard | 2 |
-| **Overall DSA Readiness** | **5.1%** |
+| **Overall DSA Readiness** | **5.2%** |
 | **DSA Topic Coverage** | **15 / 29** (51.7%) |
 | Current Streak | 25d (Longest: 25d) |
-| Weekly Target | 18 / 14 solved |
+| Weekly Target | 19 / 14 solved |
 | Milestones Unlocked | Challenger (14 / 56 tiers) |
-| Synced Submissions | 77 |
+| Synced Submissions | 78 |
 
-Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
+Distribution: **Easy 52%** · **Medium 45%** · **Hard 3%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -31,7 +31,7 @@ Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
 | [Prefix Sum](Prefix%20Sum) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Sorting](Sorting) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Binary Search](Binary%20Search) | 3 | 2 | 0 | **5** | 9 / 100 | Beginner | `█░░░░░░░` 9% |
-| [Linked List](Linked%20List) | 8 | 20 | 2 | **30** | 78 / 100 | Developing | `██████░░` 78% |
+| [Linked List](Linked%20List) | 8 | 21 | 2 | **31** | 81 / 100 | Developing | `██████░░` 81% |
 | [Stack](Stack) | 2 | 1 | 0 | **3** | 5 / 100 | Beginner | `░░░░░░░░` 5% |
 | [Queue](Queue) | 2 | 0 | 0 | **2** | 2 / 100 | Beginner | `░░░░░░░░` 2% |
 | [Monotonic Stack](Monotonic%20Stack) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
@@ -65,6 +65,7 @@ Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [148. Sort List](https://leetcode.com/problems/sort-list/) | Medium | Linked List | Java | 1789 ms / 61.6 MB | [Solution](Linked%20List/Medium/0148-sort-list/0148-sort-list.java) |
 | [75. Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Two Pointers | Java | 3 ms / 42.3 MB | [Solution](Two%20Pointers/Medium/0075-sort-colors/0075-sort-colors.java) |
 | [215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | Heap / Priority Queue | Java | 30 ms / 75.4 MB | [Solution](Heap%20and%20Priority%20Queue/Medium/0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.java) |
 | [387. First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Queue | Java | 48 ms / 46.4 MB | [Solution](Queue/Easy/0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
 | [2816. Double a Number Represented as a Linked List](https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/) | Medium | Linked List | Java | 5 ms / 48.1 MB | [Solution](Linked%20List/Medium/2816-double-a-number-represented-as-a-linked-list/2816-double-a-number-represented-as-a-linked-list.java) |
 | [445. Add Two Numbers II](https://leetcode.com/problems/add-two-numbers-ii/) | Medium | Linked List | Java | 3 ms / 46.2 MB | [Solution](Linked%20List/Medium/0445-add-two-numbers-ii/0445-add-two-numbers-ii.java) |
 | [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked List | Java | 2 ms / 46.4 MB | [Solution](Linked%20List/Medium/0002-add-two-numbers/0002-add-two-numbers.java) |
-| [147. Insertion Sort List](https://leetcode.com/problems/insertion-sort-list/) | Medium | Linked List | Java | 3 ms / 45.7 MB | [Solution](Linked%20List/Medium/0147-insertion-sort-list/0147-insertion-sort-list.java) |
 
 ---
 
