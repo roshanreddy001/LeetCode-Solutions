@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-25T03:12:25.021Z",
+  "updatedAt": "2026-12-25T14:29:27.826Z",
   "summary": {
-    "totalSolved": 63,
-    "easy": 34,
+    "totalSolved": 64,
+    "easy": 35,
     "medium": 27,
     "hard": 2
   },
@@ -1205,6 +1205,26 @@
       "memory": "43.1 MB",
       "url": "https://leetcode.com/problems/unique-number-of-occurrences/",
       "lastSyncedAt": "2026-12-25T03:12:21.147Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "387",
+      "slug": "first-unique-character-in-a-string",
+      "title": "First Unique Character in a String",
+      "difficulty": "Easy",
+      "primaryTopic": "Queue",
+      "secondaryTopics": [
+        "Hashing",
+        "Strings"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Queue/Easy/0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java",
+      "runtime": "48 ms",
+      "memory": "46.4 MB",
+      "url": "https://leetcode.com/problems/first-unique-character-in-a-string/",
+      "lastSyncedAt": "2026-12-25T14:29:23.164Z",
       "versionsCount": 1
     }
   ]

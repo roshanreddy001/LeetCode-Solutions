@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-25T03:12:25.006Z",
+  "updatedAt": "2026-12-25T14:29:27.812Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2363,6 +2363,41 @@
       "url": "https://leetcode.com/problems/unique-number-of-occurrences/",
       "submittedAt": "2026-12-25T03:12:21.147Z",
       "syncedAt": "2026-12-25T03:12:24.500Z",
+      "syncStatus": "synced",
+      "commitSha": "529b876aa843af63421e3efa4179175d485b1def"
+    },
+    {
+      "id": "first-unique-character-in-a-string-java-1798208967259",
+      "submissionId": "2224611540",
+      "number": "387",
+      "slug": "first-unique-character-in-a-string",
+      "title": "First Unique Character in a String",
+      "difficulty": "Easy",
+      "primaryTopicId": "queue",
+      "primaryTopicLabel": "Queue",
+      "secondaryTopics": [
+        "Hashing",
+        "Strings"
+      ],
+      "rawTags": [
+        "Hash Table",
+        "String",
+        "Queue",
+        "Counting"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "ec16b8e879f6148e918f68754b6cf15b1e6639784c90de462bed867692f0bfe4",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Queue/Easy/0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java",
+      "runtime": "48 ms",
+      "runtimePercentile": 5.858799999999984,
+      "memory": "46.4 MB",
+      "memoryPercentile": 57.561499999999995,
+      "url": "https://leetcode.com/problems/first-unique-character-in-a-string/",
+      "submittedAt": "2026-12-25T14:29:23.164Z",
+      "syncedAt": "2026-12-25T14:29:27.259Z",
       "syncStatus": "synced",
       "commitSha": null
     }

@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **63** |
-| Easy | 34 |
+| **Total Unique Solved** | **64** |
+| Easy | 35 |
 | Medium | 27 |
 | Hard | 2 |
 | **Overall DSA Readiness** | **4.9%** |
 | **DSA Topic Coverage** | **14 / 29** (48.3%) |
 | Current Streak | 25d (Longest: 25d) |
-| Weekly Target | 15 / 14 solved |
+| Weekly Target | 16 / 14 solved |
 | Milestones Unlocked | Builder (13 / 56 tiers) |
-| Synced Submissions | 73 |
+| Synced Submissions | 74 |
 
-Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
+Distribution: **Easy 55%** · **Medium 42%** · **Hard 3%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -33,7 +33,7 @@ Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 | [Binary Search](Binary%20Search) | 3 | 2 | 0 | **5** | 9 / 100 | Beginner | `█░░░░░░░` 9% |
 | [Linked List](Linked%20List) | 8 | 20 | 2 | **30** | 78 / 100 | Developing | `██████░░` 78% |
 | [Stack](Stack) | 2 | 1 | 0 | **3** | 5 / 100 | Beginner | `░░░░░░░░` 5% |
-| [Queue](Queue) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
+| [Queue](Queue) | 2 | 0 | 0 | **2** | 2 / 100 | Beginner | `░░░░░░░░` 2% |
 | [Monotonic Stack](Monotonic%20Stack) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Heap / Priority Queue](Heap%20and%20Priority%20Queue) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Recursion](Recursion) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
@@ -65,6 +65,7 @@ Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [387. First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Queue | Java | 48 ms / 46.4 MB | [Solution](Queue/Easy/0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java) |
 | [1207. Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | Easy | Hashing | Java | 2 ms / 43.1 MB | [Solution](Hashing/Easy/1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.java) |
 | [383. Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | Hashing | Java | 20 ms / 46.7 MB | [Solution](Hashing/Easy/0383-ransom-note/0383-ransom-note.java) |
 | [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Sorting | Java | 43 ms / 110 MB | [Solution](Sorting/Easy/0217-contains-duplicate/0217-contains-duplicate.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 | [147. Insertion Sort List](https://leetcode.com/problems/insertion-sort-list/) | Medium | Linked List | Java | 3 ms / 45.7 MB | [Solution](Linked%20List/Medium/0147-insertion-sort-list/0147-insertion-sort-list.java) |
 | [2074. Reverse Nodes in Even Length Groups](https://leetcode.com/problems/reverse-nodes-in-even-length-groups/) | Medium | Linked List | Java | 5 ms / 197 MB | [Solution](Linked%20List/Medium/2074-reverse-nodes-in-even-length-groups/2074-reverse-nodes-in-even-length-groups.java) |
 | [1669. Merge In Between Linked Lists](https://leetcode.com/problems/merge-in-between-linked-lists/) | Medium | Linked List | Java | 1 ms / 49.2 MB | [Solution](Linked%20List/Medium/1669-merge-in-between-linked-lists/1669-merge-in-between-linked-lists.java) |
-| [143. Reorder List](https://leetcode.com/problems/reorder-list/) | Medium | Linked List | Java | 2 ms / 49 MB | [Solution](Linked%20List/Medium/0143-reorder-list/0143-reorder-list.java) |
 
 ---
 

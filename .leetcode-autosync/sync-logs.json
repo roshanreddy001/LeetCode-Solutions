@@ -1,13 +1,23 @@
 [
   {
-    "id": "1798168345004-x5aey",
-    "timestamp": "2026-12-25T03:12:24.500Z",
+    "id": "1798208967810-gucts",
+    "timestamp": "2026-12-25T14:29:27.259Z",
     "level": "success",
     "action": "synced",
-    "slug": "unique-number-of-occurrences",
-    "title": "Unique Number of Occurrences",
+    "slug": "first-unique-character-in-a-string",
+    "title": "First Unique Character in a String",
+    "filePath": "Queue/Easy/0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java",
+    "message": "Synced #387 First Unique Character in a String → Queue/Easy/0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java"
+  },
+  {
+    "action": "synced",
     "filePath": "Hashing/Easy/1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.java",
-    "message": "Synced #1207 Unique Number of Occurrences → Hashing/Easy/1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.java"
+    "id": "1798168345004-x5aey",
+    "level": "success",
+    "message": "Synced #1207 Unique Number of Occurrences → Hashing/Easy/1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.java",
+    "slug": "unique-number-of-occurrences",
+    "timestamp": "2026-12-25T03:12:24.500Z",
+    "title": "Unique Number of Occurrences"
   },
   {
     "action": "cloud-backup",
