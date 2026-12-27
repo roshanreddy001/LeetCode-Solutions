@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-25T15:26:12.421Z",
+  "updatedAt": "2026-12-27T01:45:21.770Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2544,6 +2544,38 @@
       "url": "https://leetcode.com/problems/sort-list/",
       "submittedAt": "2026-12-25T15:23:05.000Z",
       "syncedAt": "2026-12-25T15:26:11.869Z",
+      "syncStatus": "synced",
+      "commitSha": "09a3dcec6af67e0ffe6156e674b778cb83f7677a"
+    },
+    {
+      "id": "remove-element-java-1798335921104",
+      "submissionId": "2225503270",
+      "number": "27",
+      "slug": "remove-element",
+      "title": "Remove Element",
+      "difficulty": "Easy",
+      "primaryTopicId": "two-pointers",
+      "primaryTopicLabel": "Two Pointers",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Two Pointers"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "6d4eeedb8a693339eb2cee55572da4ef9a6834589f41460647fe457bdbd95d02",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Two Pointers/Easy/0027-remove-element/0027-remove-element.java",
+      "runtime": "0 ms",
+      "runtimePercentile": 100,
+      "memory": "42.7 MB",
+      "memoryPercentile": 92.14599999999997,
+      "url": "https://leetcode.com/problems/remove-element/",
+      "submittedAt": "2026-12-27T01:45:17.350Z",
+      "syncedAt": "2026-12-27T01:45:21.104Z",
       "syncStatus": "synced",
       "commitSha": null
     }

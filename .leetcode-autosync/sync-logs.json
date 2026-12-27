@@ -1,13 +1,47 @@
 [
   {
-    "id": "1798212372420-09x4l",
-    "timestamp": "2026-12-25T15:26:11.869Z",
+    "id": "1798335921768-afgcu",
+    "timestamp": "2026-12-27T01:45:21.104Z",
     "level": "success",
     "action": "synced",
+    "slug": "remove-element",
+    "title": "Remove Element",
+    "filePath": "Two Pointers/Easy/0027-remove-element/0027-remove-element.java",
+    "message": "Synced #27 Remove Element → Two Pointers/Easy/0027-remove-element/0027-remove-element.java"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1798212430419-794zw",
+    "level": "info",
+    "message": "Ignored Internal Error submission (only Accepted solutions are uploaded).",
     "slug": "sort-list",
-    "title": "Sort List",
+    "statusMsg": "Internal Error",
+    "timestamp": "2026-12-25T15:27:10.419Z",
+    "title": "Sort List"
+  },
+  {
+    "action": "mobile-date-import",
+    "id": "1798212385387-kaebn",
+    "level": "info",
+    "message": "Date import (2026-12-19 → 2026-12-25): synced 0, skipped 21, failed 0.",
+    "timestamp": "2026-12-25T15:26:25.387Z"
+  },
+  {
+    "action": "mobile-date-import",
+    "id": "1798212376445-0wk0a",
+    "level": "info",
+    "message": "Date import (2026-12-25): synced 1, skipped 6, failed 0.",
+    "timestamp": "2026-12-25T15:26:16.445Z"
+  },
+  {
+    "action": "synced",
     "filePath": "Linked List/Medium/0148-sort-list/0148-sort-list.java",
-    "message": "Synced #148 Sort List → Linked List/Medium/0148-sort-list/0148-sort-list.java"
+    "id": "1798212372420-09x4l",
+    "level": "success",
+    "message": "Synced #148 Sort List → Linked List/Medium/0148-sort-list/0148-sort-list.java",
+    "slug": "sort-list",
+    "timestamp": "2026-12-25T15:26:11.869Z",
+    "title": "Sort List"
   },
   {
     "action": "cloud-restore",
