@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-27T02:03:01.546Z",
+  "updatedAt": "2026-12-27T02:07:16.252Z",
   "summary": {
-    "totalSolved": 69,
-    "easy": 37,
+    "totalSolved": 70,
+    "easy": 38,
     "medium": 30,
     "hard": 2
   },
@@ -1325,6 +1325,23 @@
       "memory": "47.1 MB",
       "url": "https://leetcode.com/problems/move-zeroes/",
       "lastSyncedAt": "2026-12-27T02:02:57.021Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "1757",
+      "slug": "recyclable-and-low-fat-products",
+      "title": "Recyclable and Low Fat Products",
+      "difficulty": "Easy",
+      "primaryTopic": "Database",
+      "secondaryTopics": [],
+      "languages": [
+        "MySQL"
+      ],
+      "filePath": "Database/Easy/1757-recyclable-and-low-fat-products/1757-recyclable-and-low-fat-products.sql",
+      "runtime": "397 ms",
+      "memory": "0.0B",
+      "url": "https://leetcode.com/problems/recyclable-and-low-fat-products/",
+      "lastSyncedAt": "2026-12-26T17:13:24.000Z",
       "versionsCount": 1
     }
   ]

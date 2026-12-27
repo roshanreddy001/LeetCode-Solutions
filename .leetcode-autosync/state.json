@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-27T02:03:01.527Z",
+  "updatedAt": "2026-12-27T02:07:16.244Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2608,6 +2608,35 @@
       "url": "https://leetcode.com/problems/move-zeroes/",
       "submittedAt": "2026-12-27T02:02:57.021Z",
       "syncedAt": "2026-12-27T02:03:00.726Z",
+      "syncStatus": "synced",
+      "commitSha": "24845f1fa660f9a58ece916c734c5b7b49ec47de"
+    },
+    {
+      "id": "recyclable-and-low-fat-products-mysql-1798337234921",
+      "submissionId": "2225343839",
+      "number": "1757",
+      "slug": "recyclable-and-low-fat-products",
+      "title": "Recyclable and Low Fat Products",
+      "difficulty": "Easy",
+      "primaryTopicId": "database",
+      "primaryTopicLabel": "Database",
+      "secondaryTopics": [],
+      "rawTags": [
+        "Database"
+      ],
+      "language": "mysql",
+      "languageLabel": "MySQL",
+      "codeHash": "7ed2a98b1f51e5b157694f225e7228cc0fa6bf9d596982a708c0bb6113384597",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Database/Easy/1757-recyclable-and-low-fat-products/1757-recyclable-and-low-fat-products.sql",
+      "runtime": "397 ms",
+      "runtimePercentile": null,
+      "memory": "0.0B",
+      "memoryPercentile": null,
+      "url": "https://leetcode.com/problems/recyclable-and-low-fat-products/",
+      "submittedAt": "2026-12-26T17:13:24.000Z",
+      "syncedAt": "2026-12-27T02:07:14.921Z",
       "syncStatus": "synced",
       "commitSha": null
     }

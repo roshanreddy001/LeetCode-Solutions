@@ -6,16 +6,16 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **69** |
-| Easy | 37 |
+| **Total Unique Solved** | **70** |
+| Easy | 38 |
 | Medium | 30 |
 | Hard | 2 |
 | **Overall DSA Readiness** | **5.3%** |
 | **DSA Topic Coverage** | **15 / 29** (51.7%) |
-| Current Streak | 1d (Longest: 25d) |
+| Current Streak | 27d (Longest: 27d) |
 | Weekly Target | 2 / 14 solved |
 | Milestones Unlocked | Challenger (14 / 56 tiers) |
-| Synced Submissions | 80 |
+| Synced Submissions | 81 |
 
 Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 
@@ -57,7 +57,7 @@ Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 
 | Track | Easy | Medium | Hard | Solved / Pool | Points | Tier | Readiness |
 | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
-| [Database](Database) | 1 | 0 | 0 | **1** / 323 | 1 / 100 | Beginner | `░░░░░░░░` 1% |
+| [Database](Database) | 2 | 0 | 0 | **2** / 323 | 2 / 100 | Beginner | `░░░░░░░░` 2% |
 | [Bash / Shell](Bash%20and%20Shell) | 0 | 0 | 0 | **0** / 4 | 0 / 8 | Unexplored | `░░░░░░░░` 0% |
 | [JavaScript](JavaScript) | 0 | 0 | 0 | **0** / 67 | 0 / 65 | Unexplored | `░░░░░░░░` 0% |
 
@@ -67,6 +67,7 @@ Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 | --- | --- | --- | --- | --- | --- |
 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Two Pointers | Java | 2 ms / 47.1 MB | [Solution](Two%20Pointers/Easy/0283-move-zeroes/0283-move-zeroes.java) |
 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Two Pointers | Java | 0 ms / 42.7 MB | [Solution](Two%20Pointers/Easy/0027-remove-element/0027-remove-element.java) |
+| [1757. Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/) | Easy | Database | MySQL | 397 ms / 0.0B | [Solution](Database/Easy/1757-recyclable-and-low-fat-products/1757-recyclable-and-low-fat-products.sql) |
 | [148. Sort List](https://leetcode.com/problems/sort-list/) | Medium | Linked List | Java | 1789 ms / 61.6 MB | [Solution](Linked%20List/Medium/0148-sort-list/0148-sort-list.java) |
 | [75. Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Two Pointers | Java | 3 ms / 42.3 MB | [Solution](Two%20Pointers/Medium/0075-sort-colors/0075-sort-colors.java) |
 | [215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | Heap / Priority Queue | Java | 30 ms / 75.4 MB | [Solution](Heap%20and%20Priority%20Queue/Medium/0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 | [175. Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | Easy | Database | MySQL | 428 ms / 0B | [Solution](Database/Easy/0175-combine-two-tables/0175-combine-two-tables.sql) |
 | [682. Baseball Game](https://leetcode.com/problems/baseball-game/) | Easy | Stack | Java | 5 ms / 42.9 MB | [Solution](Stack/Easy/0682-baseball-game/0682-baseball-game.java) |
 | [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | Linked List | Java | 1 ms / 46.1 MB | [Solution](Linked%20List/Hard/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java) |
-| [2816. Double a Number Represented as a Linked List](https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/) | Medium | Linked List | Java | 5 ms / 48.1 MB | [Solution](Linked%20List/Medium/2816-double-a-number-represented-as-a-linked-list/2816-double-a-number-represented-as-a-linked-list.java) |
 
 ---
 
