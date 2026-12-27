@@ -1,13 +1,43 @@
 [
   {
-    "id": "1798335921768-afgcu",
-    "timestamp": "2026-12-27T01:45:21.104Z",
+    "id": "1798336981525-p9mlh",
+    "timestamp": "2026-12-27T02:03:00.726Z",
     "level": "success",
     "action": "synced",
-    "slug": "remove-element",
-    "title": "Remove Element",
+    "slug": "move-zeroes",
+    "title": "Move Zeroes",
+    "filePath": "Two Pointers/Easy/0283-move-zeroes/0283-move-zeroes.java",
+    "message": "Synced #283 Move Zeroes → Two Pointers/Easy/0283-move-zeroes/0283-move-zeroes.java"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1798336648734-hqglc",
+    "level": "info",
+    "message": "Ignored Wrong Answer submission (only Accepted solutions are uploaded).",
+    "slug": "move-zeroes",
+    "statusMsg": "Wrong Answer",
+    "timestamp": "2026-12-27T01:57:28.734Z",
+    "title": "Move Zeroes"
+  },
+  {
+    "action": "ignored-non-accepted",
+    "id": "1798336483154-l28ta",
+    "level": "info",
+    "message": "Ignored Wrong Answer submission (only Accepted solutions are uploaded).",
+    "slug": "move-zeroes",
+    "statusMsg": "Wrong Answer",
+    "timestamp": "2026-12-27T01:54:43.154Z",
+    "title": "Move Zeroes"
+  },
+  {
+    "action": "synced",
     "filePath": "Two Pointers/Easy/0027-remove-element/0027-remove-element.java",
-    "message": "Synced #27 Remove Element → Two Pointers/Easy/0027-remove-element/0027-remove-element.java"
+    "id": "1798335921768-afgcu",
+    "level": "success",
+    "message": "Synced #27 Remove Element → Two Pointers/Easy/0027-remove-element/0027-remove-element.java",
+    "slug": "remove-element",
+    "timestamp": "2026-12-27T01:45:21.104Z",
+    "title": "Remove Element"
   },
   {
     "action": "ignored-non-accepted",

@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-27T01:45:21.783Z",
+  "updatedAt": "2026-12-27T02:03:01.546Z",
   "summary": {
-    "totalSolved": 68,
-    "easy": 36,
+    "totalSolved": 69,
+    "easy": 37,
     "medium": 30,
     "hard": 2
   },
@@ -1306,6 +1306,25 @@
       "memory": "42.7 MB",
       "url": "https://leetcode.com/problems/remove-element/",
       "lastSyncedAt": "2026-12-27T01:45:17.350Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "283",
+      "slug": "move-zeroes",
+      "title": "Move Zeroes",
+      "difficulty": "Easy",
+      "primaryTopic": "Two Pointers",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Two Pointers/Easy/0283-move-zeroes/0283-move-zeroes.java",
+      "runtime": "2 ms",
+      "memory": "47.1 MB",
+      "url": "https://leetcode.com/problems/move-zeroes/",
+      "lastSyncedAt": "2026-12-27T02:02:57.021Z",
       "versionsCount": 1
     }
   ]

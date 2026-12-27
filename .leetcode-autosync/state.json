@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-27T01:45:21.770Z",
+  "updatedAt": "2026-12-27T02:03:01.527Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2576,6 +2576,38 @@
       "url": "https://leetcode.com/problems/remove-element/",
       "submittedAt": "2026-12-27T01:45:17.350Z",
       "syncedAt": "2026-12-27T01:45:21.104Z",
+      "syncStatus": "synced",
+      "commitSha": "c284b4d1cd5e03ead3e993c0703aafc5b2c1d77f"
+    },
+    {
+      "id": "move-zeroes-java-1798336980726",
+      "submissionId": "2225506938",
+      "number": "283",
+      "slug": "move-zeroes",
+      "title": "Move Zeroes",
+      "difficulty": "Easy",
+      "primaryTopicId": "two-pointers",
+      "primaryTopicLabel": "Two Pointers",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Two Pointers"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "c2fa35b03d0f86f63f3ff07e03530ab1acde51e201cd609f7d0ebcd60758506c",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Two Pointers/Easy/0283-move-zeroes/0283-move-zeroes.java",
+      "runtime": "2 ms",
+      "runtimePercentile": 97.8117,
+      "memory": "47.1 MB",
+      "memoryPercentile": 72.89599999999999,
+      "url": "https://leetcode.com/problems/move-zeroes/",
+      "submittedAt": "2026-12-27T02:02:57.021Z",
+      "syncedAt": "2026-12-27T02:03:00.726Z",
       "syncStatus": "synced",
       "commitSha": null
     }

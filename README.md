@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **68** |
-| Easy | 36 |
+| **Total Unique Solved** | **69** |
+| Easy | 37 |
 | Medium | 30 |
 | Hard | 2 |
 | **Overall DSA Readiness** | **5.3%** |
 | **DSA Topic Coverage** | **15 / 29** (51.7%) |
 | Current Streak | 1d (Longest: 25d) |
-| Weekly Target | 1 / 14 solved |
+| Weekly Target | 2 / 14 solved |
 | Milestones Unlocked | Challenger (14 / 56 tiers) |
-| Synced Submissions | 79 |
+| Synced Submissions | 80 |
 
-Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
+Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -26,7 +26,7 @@ Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
 | [Arrays](Arrays) | 3 | 0 | 0 | **3** | 3 / 100 | Beginner | `░░░░░░░░` 3% |
 | [Strings](Strings) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Hashing](Hashing) | 3 | 0 | 0 | **3** | 3 / 100 | Beginner | `░░░░░░░░` 3% |
-| [Two Pointers](Two%20Pointers) | 6 | 1 | 0 | **7** | 9 / 100 | Beginner | `█░░░░░░░` 9% |
+| [Two Pointers](Two%20Pointers) | 7 | 1 | 0 | **8** | 10 / 100 | Beginner | `█░░░░░░░` 10% |
 | [Sliding Window](Sliding%20Window) | 1 | 1 | 0 | **2** | 4 / 100 | Beginner | `░░░░░░░░` 4% |
 | [Prefix Sum](Prefix%20Sum) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Sorting](Sorting) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
@@ -65,6 +65,7 @@ Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Two Pointers | Java | 2 ms / 47.1 MB | [Solution](Two%20Pointers/Easy/0283-move-zeroes/0283-move-zeroes.java) |
 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Two Pointers | Java | 0 ms / 42.7 MB | [Solution](Two%20Pointers/Easy/0027-remove-element/0027-remove-element.java) |
 | [148. Sort List](https://leetcode.com/problems/sort-list/) | Medium | Linked List | Java | 1789 ms / 61.6 MB | [Solution](Linked%20List/Medium/0148-sort-list/0148-sort-list.java) |
 | [75. Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Two Pointers | Java | 3 ms / 42.3 MB | [Solution](Two%20Pointers/Medium/0075-sort-colors/0075-sort-colors.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
 | [682. Baseball Game](https://leetcode.com/problems/baseball-game/) | Easy | Stack | Java | 5 ms / 42.9 MB | [Solution](Stack/Easy/0682-baseball-game/0682-baseball-game.java) |
 | [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | Linked List | Java | 1 ms / 46.1 MB | [Solution](Linked%20List/Hard/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java) |
 | [2816. Double a Number Represented as a Linked List](https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/) | Medium | Linked List | Java | 5 ms / 48.1 MB | [Solution](Linked%20List/Medium/2816-double-a-number-represented-as-a-linked-list/2816-double-a-number-represented-as-a-linked-list.java) |
-| [445. Add Two Numbers II](https://leetcode.com/problems/add-two-numbers-ii/) | Medium | Linked List | Java | 3 ms / 46.2 MB | [Solution](Linked%20List/Medium/0445-add-two-numbers-ii/0445-add-two-numbers-ii.java) |
 
 ---
 
