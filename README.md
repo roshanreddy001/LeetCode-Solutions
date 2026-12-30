@@ -6,16 +6,16 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **72** |
-| Easy | 38 |
+| **Total Unique Solved** | **73** |
+| Easy | 39 |
 | Medium | 32 |
 | Hard | 2 |
 | **Overall DSA Readiness** | **5.5%** |
 | **DSA Topic Coverage** | **16 / 29** (55.2%) |
 | Current Streak | 1d (Longest: 27d) |
-| Weekly Target | 4 / 14 solved |
+| Weekly Target | 5 / 14 solved |
 | Milestones Unlocked | Challenger (14 / 56 tiers) |
-| Synced Submissions | 83 |
+| Synced Submissions | 84 |
 
 Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
 
@@ -25,7 +25,7 @@ Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
 | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | [Arrays](Arrays) | 3 | 0 | 0 | **3** | 3 / 100 | Beginner | `░░░░░░░░` 3% |
 | [Strings](Strings) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
-| [Hashing](Hashing) | 3 | 0 | 0 | **3** | 3 / 100 | Beginner | `░░░░░░░░` 3% |
+| [Hashing](Hashing) | 4 | 0 | 0 | **4** | 4 / 100 | Beginner | `░░░░░░░░` 4% |
 | [Two Pointers](Two%20Pointers) | 7 | 1 | 0 | **8** | 10 / 100 | Beginner | `█░░░░░░░` 10% |
 | [Sliding Window](Sliding%20Window) | 1 | 1 | 0 | **2** | 4 / 100 | Beginner | `░░░░░░░░` 4% |
 | [Prefix Sum](Prefix%20Sum) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
@@ -67,6 +67,7 @@ Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
 | --- | --- | --- | --- | --- | --- |
 | [738. Monotone Increasing Digits](https://leetcode.com/problems/monotone-increasing-digits/) | Medium | Greedy | Java | 1 ms / 42.4 MB | [Solution](Greedy/Medium/0738-monotone-increasing-digits/0738-monotone-increasing-digits.java) |
 | [901. Online Stock Span](https://leetcode.com/problems/online-stock-span/) | Medium | Design Data Structures | Java | 33 ms / 56.2 MB | [Solution](Design%20Data%20Structures/Medium/0901-online-stock-span/0901-online-stock-span.java) |
+| [997. Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | Easy | Hashing | Java | 3 ms / 53.2 MB | [Solution](Hashing/Easy/0997-find-the-town-judge/0997-find-the-town-judge.java) |
 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Two Pointers | Java | 2 ms / 47.1 MB | [Solution](Two%20Pointers/Easy/0283-move-zeroes/0283-move-zeroes.java) |
 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Two Pointers | Java | 0 ms / 42.7 MB | [Solution](Two%20Pointers/Easy/0027-remove-element/0027-remove-element.java) |
 | [1757. Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/) | Easy | Database | MySQL | 397 ms / 0.0B | [Solution](Database/Easy/1757-recyclable-and-low-fat-products/1757-recyclable-and-low-fat-products.sql) |
@@ -89,7 +90,6 @@ Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
 | [496. Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | Monotonic Stack | Java | 5 ms / 44.7 MB | [Solution](Monotonic%20Stack/Easy/0496-next-greater-element-i/0496-next-greater-element-i.java) |
 | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack | Java | 4 ms / 43.3 MB | [Solution](Stack/Easy/0020-valid-parentheses/0020-valid-parentheses.java) |
 | [946. Validate Stack Sequences](https://leetcode.com/problems/validate-stack-sequences/) | Medium | Stack | Java | 2 ms / 46 MB | [Solution](Stack/Medium/0946-validate-stack-sequences/0946-validate-stack-sequences.java) |
-| [175. Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | Easy | Database | MySQL | 428 ms / 0B | [Solution](Database/Easy/0175-combine-two-tables/0175-combine-two-tables.sql) |
 
 ---
 

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-30T15:28:46.418Z",
+  "updatedAt": "2026-12-30T15:29:22.398Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2704,6 +2704,39 @@
       "url": "https://leetcode.com/problems/monotone-increasing-digits/",
       "submittedAt": "2026-12-30T15:28:42.206Z",
       "syncedAt": "2026-12-30T15:28:45.801Z",
+      "syncStatus": "synced",
+      "commitSha": "bb2f7ddc0d28e395cda7839194ba0deb8c8942ea"
+    },
+    {
+      "id": "find-the-town-judge-java-1798644561871",
+      "submissionId": "2228069308",
+      "number": "997",
+      "slug": "find-the-town-judge",
+      "title": "Find the Town Judge",
+      "difficulty": "Easy",
+      "primaryTopicId": "hashing",
+      "primaryTopicLabel": "Hashing",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Hash Table",
+        "Graph Theory"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "b992a3147f6caf9af13d38cd269f2688728f0c08da05e6dcf7679b102b695712",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Hashing/Easy/0997-find-the-town-judge/0997-find-the-town-judge.java",
+      "runtime": "3 ms",
+      "runtimePercentile": null,
+      "memory": "53.2 MB",
+      "memoryPercentile": null,
+      "url": "https://leetcode.com/problems/find-the-town-judge/",
+      "submittedAt": "2026-12-30T10:10:40.000Z",
+      "syncedAt": "2026-12-30T15:29:21.871Z",
       "syncStatus": "synced",
       "commitSha": null
     }

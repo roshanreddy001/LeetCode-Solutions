@@ -1,13 +1,23 @@
 [
   {
-    "id": "1798644526415-kblda",
-    "timestamp": "2026-12-30T15:28:45.801Z",
+    "id": "1798644562397-uwlh5",
+    "timestamp": "2026-12-30T15:29:21.871Z",
     "level": "success",
     "action": "synced",
-    "slug": "monotone-increasing-digits",
-    "title": "Monotone Increasing Digits",
+    "slug": "find-the-town-judge",
+    "title": "Find the Town Judge",
+    "filePath": "Hashing/Easy/0997-find-the-town-judge/0997-find-the-town-judge.java",
+    "message": "Synced #997 Find the Town Judge → Hashing/Easy/0997-find-the-town-judge/0997-find-the-town-judge.java"
+  },
+  {
+    "action": "synced",
     "filePath": "Greedy/Medium/0738-monotone-increasing-digits/0738-monotone-increasing-digits.java",
-    "message": "Synced #738 Monotone Increasing Digits → Greedy/Medium/0738-monotone-increasing-digits/0738-monotone-increasing-digits.java"
+    "id": "1798644526415-kblda",
+    "level": "success",
+    "message": "Synced #738 Monotone Increasing Digits → Greedy/Medium/0738-monotone-increasing-digits/0738-monotone-increasing-digits.java",
+    "slug": "monotone-increasing-digits",
+    "timestamp": "2026-12-30T15:28:45.801Z",
+    "title": "Monotone Increasing Digits"
   },
   {
     "action": "synced",

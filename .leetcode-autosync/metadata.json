@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-30T15:28:46.435Z",
+  "updatedAt": "2026-12-30T15:29:22.399Z",
   "summary": {
-    "totalSolved": 72,
-    "easy": 38,
+    "totalSolved": 73,
+    "easy": 39,
     "medium": 32,
     "hard": 2
   },
@@ -1381,6 +1381,25 @@
       "memory": "42.4 MB",
       "url": "https://leetcode.com/problems/monotone-increasing-digits/",
       "lastSyncedAt": "2026-12-30T15:28:42.206Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "997",
+      "slug": "find-the-town-judge",
+      "title": "Find the Town Judge",
+      "difficulty": "Easy",
+      "primaryTopic": "Hashing",
+      "secondaryTopics": [
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Hashing/Easy/0997-find-the-town-judge/0997-find-the-town-judge.java",
+      "runtime": "3 ms",
+      "memory": "53.2 MB",
+      "url": "https://leetcode.com/problems/find-the-town-judge/",
+      "lastSyncedAt": "2026-12-30T10:10:40.000Z",
       "versionsCount": 1
     }
   ]
