@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **71** |
+| **Total Unique Solved** | **72** |
 | Easy | 38 |
-| Medium | 31 |
+| Medium | 32 |
 | Hard | 2 |
-| **Overall DSA Readiness** | **5.4%** |
-| **DSA Topic Coverage** | **15 / 29** (51.7%) |
+| **Overall DSA Readiness** | **5.5%** |
+| **DSA Topic Coverage** | **16 / 29** (55.2%) |
 | Current Streak | 1d (Longest: 27d) |
-| Weekly Target | 3 / 14 solved |
+| Weekly Target | 4 / 14 solved |
 | Milestones Unlocked | Challenger (14 / 56 tiers) |
-| Synced Submissions | 82 |
+| Synced Submissions | 83 |
 
-Distribution: **Easy 54%** · **Medium 44%** · **Hard 2%**
+Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -45,7 +45,7 @@ Distribution: **Easy 54%** · **Medium 44%** · **Hard 2%**
 | [BFS and DFS](BFS%20and%20DFS) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Topological Sorting](Topological%20Sorting) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Union Find / DSU](Union%20Find%20(DSU)) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
-| [Greedy](Greedy) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
+| [Greedy](Greedy) | 0 | 1 | 0 | **1** | 3 / 100 | Beginner | `░░░░░░░░` 3% |
 | [Dynamic Programming](Dynamic%20Programming) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Bit Manipulation](Bit%20Manipulation) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Math and Number Theory](Math%20and%20Number%20Theory) | 2 | 0 | 0 | **2** | 2 / 100 | Beginner | `░░░░░░░░` 2% |
@@ -65,6 +65,7 @@ Distribution: **Easy 54%** · **Medium 44%** · **Hard 2%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [738. Monotone Increasing Digits](https://leetcode.com/problems/monotone-increasing-digits/) | Medium | Greedy | Java | 1 ms / 42.4 MB | [Solution](Greedy/Medium/0738-monotone-increasing-digits/0738-monotone-increasing-digits.java) |
 | [901. Online Stock Span](https://leetcode.com/problems/online-stock-span/) | Medium | Design Data Structures | Java | 33 ms / 56.2 MB | [Solution](Design%20Data%20Structures/Medium/0901-online-stock-span/0901-online-stock-span.java) |
 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Two Pointers | Java | 2 ms / 47.1 MB | [Solution](Two%20Pointers/Easy/0283-move-zeroes/0283-move-zeroes.java) |
 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Two Pointers | Java | 0 ms / 42.7 MB | [Solution](Two%20Pointers/Easy/0027-remove-element/0027-remove-element.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 54%** · **Medium 44%** · **Hard 2%**
 | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack | Java | 4 ms / 43.3 MB | [Solution](Stack/Easy/0020-valid-parentheses/0020-valid-parentheses.java) |
 | [946. Validate Stack Sequences](https://leetcode.com/problems/validate-stack-sequences/) | Medium | Stack | Java | 2 ms / 46 MB | [Solution](Stack/Medium/0946-validate-stack-sequences/0946-validate-stack-sequences.java) |
 | [175. Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | Easy | Database | MySQL | 428 ms / 0B | [Solution](Database/Easy/0175-combine-two-tables/0175-combine-two-tables.sql) |
-| [682. Baseball Game](https://leetcode.com/problems/baseball-game/) | Easy | Stack | Java | 5 ms / 42.9 MB | [Solution](Stack/Easy/0682-baseball-game/0682-baseball-game.java) |
 
 ---
 

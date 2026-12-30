@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-30T15:27:36.460Z",
+  "updatedAt": "2026-12-30T15:28:46.435Z",
   "summary": {
-    "totalSolved": 71,
+    "totalSolved": 72,
     "easy": 38,
-    "medium": 31,
+    "medium": 32,
     "hard": 2
   },
   "problems": [
@@ -1362,6 +1362,25 @@
       "memory": "56.2 MB",
       "url": "https://leetcode.com/problems/online-stock-span/",
       "lastSyncedAt": "2026-12-30T15:27:31.779Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "738",
+      "slug": "monotone-increasing-digits",
+      "title": "Monotone Increasing Digits",
+      "difficulty": "Medium",
+      "primaryTopic": "Greedy",
+      "secondaryTopics": [
+        "Math and Number Theory"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Greedy/Medium/0738-monotone-increasing-digits/0738-monotone-increasing-digits.java",
+      "runtime": "1 ms",
+      "memory": "42.4 MB",
+      "url": "https://leetcode.com/problems/monotone-increasing-digits/",
+      "lastSyncedAt": "2026-12-30T15:28:42.206Z",
       "versionsCount": 1
     }
   ]
