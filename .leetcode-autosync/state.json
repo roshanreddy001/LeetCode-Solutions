@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-30T15:29:22.398Z",
+  "updatedAt": "2026-12-30T15:29:28.659Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2737,6 +2737,35 @@
       "url": "https://leetcode.com/problems/find-the-town-judge/",
       "submittedAt": "2026-12-30T10:10:40.000Z",
       "syncedAt": "2026-12-30T15:29:21.871Z",
+      "syncStatus": "synced",
+      "commitSha": "577a77b8e385b2dd5be7841d670b5d41b3a24e47"
+    },
+    {
+      "id": "big-countries-mysql-1798644568079",
+      "submissionId": "2227231934",
+      "number": "595",
+      "slug": "big-countries",
+      "title": "Big Countries",
+      "difficulty": "Easy",
+      "primaryTopicId": "database",
+      "primaryTopicLabel": "Database",
+      "secondaryTopics": [],
+      "rawTags": [
+        "Database"
+      ],
+      "language": "mysql",
+      "languageLabel": "MySQL",
+      "codeHash": "1fcaa4b8573df496fc76a05a8934b768130c716043200f2517c9b6762f9d51a5",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Database/Easy/0595-big-countries/0595-big-countries.sql",
+      "runtime": "505 ms",
+      "runtimePercentile": null,
+      "memory": "0.0B",
+      "memoryPercentile": null,
+      "url": "https://leetcode.com/problems/big-countries/",
+      "submittedAt": "2026-12-29T08:05:58.000Z",
+      "syncedAt": "2026-12-30T15:29:28.079Z",
       "syncStatus": "synced",
       "commitSha": null
     }
