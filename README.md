@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **70** |
+| **Total Unique Solved** | **71** |
 | Easy | 38 |
-| Medium | 30 |
+| Medium | 31 |
 | Hard | 2 |
-| **Overall DSA Readiness** | **5.3%** |
+| **Overall DSA Readiness** | **5.4%** |
 | **DSA Topic Coverage** | **15 / 29** (51.7%) |
-| Current Streak | 27d (Longest: 27d) |
-| Weekly Target | 2 / 14 solved |
+| Current Streak | 1d (Longest: 27d) |
+| Weekly Target | 3 / 14 solved |
 | Milestones Unlocked | Challenger (14 / 56 tiers) |
-| Synced Submissions | 81 |
+| Synced Submissions | 82 |
 
-Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
+Distribution: **Easy 54%** · **Medium 44%** · **Hard 2%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -51,7 +51,7 @@ Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 | [Math and Number Theory](Math%20and%20Number%20Theory) | 2 | 0 | 0 | **2** | 2 / 100 | Beginner | `░░░░░░░░` 2% |
 | [Intervals](Intervals) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Matrix](Matrix) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
-| [Design Data Structures](Design%20Data%20Structures) | 1 | 3 | 0 | **4** | 10 / 100 | Beginner | `█░░░░░░░` 10% |
+| [Design Data Structures](Design%20Data%20Structures) | 1 | 4 | 0 | **5** | 13 / 100 | Beginner | `█░░░░░░░` 13% |
 
 ## Specialized Tracks (Database, Bash / Shell, JavaScript)
 
@@ -65,6 +65,7 @@ Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [901. Online Stock Span](https://leetcode.com/problems/online-stock-span/) | Medium | Design Data Structures | Java | 33 ms / 56.2 MB | [Solution](Design%20Data%20Structures/Medium/0901-online-stock-span/0901-online-stock-span.java) |
 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Two Pointers | Java | 2 ms / 47.1 MB | [Solution](Two%20Pointers/Easy/0283-move-zeroes/0283-move-zeroes.java) |
 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Two Pointers | Java | 0 ms / 42.7 MB | [Solution](Two%20Pointers/Easy/0027-remove-element/0027-remove-element.java) |
 | [1757. Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/) | Easy | Database | MySQL | 397 ms / 0.0B | [Solution](Database/Easy/1757-recyclable-and-low-fat-products/1757-recyclable-and-low-fat-products.sql) |
@@ -89,7 +90,6 @@ Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 | [946. Validate Stack Sequences](https://leetcode.com/problems/validate-stack-sequences/) | Medium | Stack | Java | 2 ms / 46 MB | [Solution](Stack/Medium/0946-validate-stack-sequences/0946-validate-stack-sequences.java) |
 | [175. Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | Easy | Database | MySQL | 428 ms / 0B | [Solution](Database/Easy/0175-combine-two-tables/0175-combine-two-tables.sql) |
 | [682. Baseball Game](https://leetcode.com/problems/baseball-game/) | Easy | Stack | Java | 5 ms / 42.9 MB | [Solution](Stack/Easy/0682-baseball-game/0682-baseball-game.java) |
-| [25. Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | Linked List | Java | 1 ms / 46.1 MB | [Solution](Linked%20List/Hard/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java) |
 
 ---
 

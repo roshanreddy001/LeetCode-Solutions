@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-27T02:07:16.244Z",
+  "updatedAt": "2026-12-30T15:27:36.445Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2637,6 +2637,41 @@
       "url": "https://leetcode.com/problems/recyclable-and-low-fat-products/",
       "submittedAt": "2026-12-26T17:13:24.000Z",
       "syncedAt": "2026-12-27T02:07:14.921Z",
+      "syncStatus": "synced",
+      "commitSha": "83a1460dc041102b7de13a6fe0ee23904dcb87eb"
+    },
+    {
+      "id": "online-stock-span-java-1798644455721",
+      "submissionId": "2228262348",
+      "number": "901",
+      "slug": "online-stock-span",
+      "title": "Online Stock Span",
+      "difficulty": "Medium",
+      "primaryTopicId": "design-data-structures",
+      "primaryTopicLabel": "Design Data Structures",
+      "secondaryTopics": [
+        "Monotonic Stack",
+        "Stack"
+      ],
+      "rawTags": [
+        "Stack",
+        "Design",
+        "Monotonic Stack",
+        "Data Stream"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "d7f3f33c1f74c3027966290b0026232ec115e42fab0836597916c0754b53e8d1",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Design Data Structures/Medium/0901-online-stock-span/0901-online-stock-span.java",
+      "runtime": "33 ms",
+      "runtimePercentile": 62.931500000000014,
+      "memory": "56.2 MB",
+      "memoryPercentile": 17.543099999999935,
+      "url": "https://leetcode.com/problems/online-stock-span/",
+      "submittedAt": "2026-12-30T15:27:31.779Z",
+      "syncedAt": "2026-12-30T15:27:35.722Z",
       "syncStatus": "synced",
       "commitSha": null
     }

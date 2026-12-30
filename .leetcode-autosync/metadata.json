@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-27T02:07:16.252Z",
+  "updatedAt": "2026-12-30T15:27:36.460Z",
   "summary": {
-    "totalSolved": 70,
+    "totalSolved": 71,
     "easy": 38,
-    "medium": 30,
+    "medium": 31,
     "hard": 2
   },
   "problems": [
@@ -1342,6 +1342,26 @@
       "memory": "0.0B",
       "url": "https://leetcode.com/problems/recyclable-and-low-fat-products/",
       "lastSyncedAt": "2026-12-26T17:13:24.000Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "901",
+      "slug": "online-stock-span",
+      "title": "Online Stock Span",
+      "difficulty": "Medium",
+      "primaryTopic": "Design Data Structures",
+      "secondaryTopics": [
+        "Monotonic Stack",
+        "Stack"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Design Data Structures/Medium/0901-online-stock-span/0901-online-stock-span.java",
+      "runtime": "33 ms",
+      "memory": "56.2 MB",
+      "url": "https://leetcode.com/problems/online-stock-span/",
+      "lastSyncedAt": "2026-12-30T15:27:31.779Z",
       "versionsCount": 1
     }
   ]
