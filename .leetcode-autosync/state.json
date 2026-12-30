@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-30T15:29:33.739Z",
+  "updatedAt": "2026-12-30T15:33:30.675Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2796,7 +2796,7 @@
       "submittedAt": "2026-12-28T14:56:37.000Z",
       "syncedAt": "2026-12-30T15:29:33.117Z",
       "syncStatus": "synced",
-      "commitSha": null
+      "commitSha": "cab059ff14bf367d721038603124d67c26cc95d9"
     }
   ],
   "revisions": {
@@ -2855,8 +2855,8 @@
   "topicOverrides": {
     "all-oone-data-structure": "linked-list",
     "fibonacci-number": "recursion",
-    "power-of-four": "recursion",
-    "kth-largest-element-in-an-array": "sorting"
+    "kth-largest-element-in-an-array": "sorting",
+    "power-of-four": "recursion"
   },
   "settings": {
     "autoSync": true,
