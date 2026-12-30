@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-30T15:29:28.659Z",
+  "updatedAt": "2026-12-30T15:29:33.739Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2766,6 +2766,35 @@
       "url": "https://leetcode.com/problems/big-countries/",
       "submittedAt": "2026-12-29T08:05:58.000Z",
       "syncedAt": "2026-12-30T15:29:28.079Z",
+      "syncStatus": "synced",
+      "commitSha": "eeec6650eb1c75f9ce33fd47fcd32d7a5770ebfc"
+    },
+    {
+      "id": "find-customer-referee-mysql-1798644573117",
+      "submissionId": "2226725278",
+      "number": "584",
+      "slug": "find-customer-referee",
+      "title": "Find Customer Referee",
+      "difficulty": "Easy",
+      "primaryTopicId": "database",
+      "primaryTopicLabel": "Database",
+      "secondaryTopics": [],
+      "rawTags": [
+        "Database"
+      ],
+      "language": "mysql",
+      "languageLabel": "MySQL",
+      "codeHash": "5ea53ee4f59fcada8432b2bb7a49bfe3535618f215ed7cbe97166d7ad8702b86",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Database/Easy/0584-find-customer-referee/0584-find-customer-referee.sql",
+      "runtime": "425 ms",
+      "runtimePercentile": null,
+      "memory": "0.0B",
+      "memoryPercentile": null,
+      "url": "https://leetcode.com/problems/find-customer-referee/",
+      "submittedAt": "2026-12-28T14:56:37.000Z",
+      "syncedAt": "2026-12-30T15:29:33.117Z",
       "syncStatus": "synced",
       "commitSha": null
     }
