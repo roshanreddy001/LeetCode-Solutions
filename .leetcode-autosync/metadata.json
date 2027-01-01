@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2026-12-30T15:33:33.507Z",
+  "updatedAt": "2027-01-01T07:34:31.101Z",
   "summary": {
-    "totalSolved": 75,
+    "totalSolved": 76,
     "easy": 41,
-    "medium": 32,
+    "medium": 33,
     "hard": 2
   },
   "problems": [
@@ -1434,6 +1434,26 @@
       "memory": "0.0B",
       "url": "https://leetcode.com/problems/find-customer-referee/",
       "lastSyncedAt": "2026-12-28T14:56:37.000Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "189",
+      "slug": "rotate-array",
+      "title": "Rotate Array",
+      "difficulty": "Medium",
+      "primaryTopic": "Two Pointers",
+      "secondaryTopics": [
+        "Math and Number Theory",
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Two Pointers/Medium/0189-rotate-array/0189-rotate-array.java",
+      "runtime": "5 ms",
+      "memory": "268.5 MB",
+      "url": "https://leetcode.com/problems/rotate-array/",
+      "lastSyncedAt": "2027-01-01T07:34:26.524Z",
       "versionsCount": 1
     }
   ]

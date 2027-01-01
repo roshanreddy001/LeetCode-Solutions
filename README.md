@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **75** |
+| **Total Unique Solved** | **76** |
 | Easy | 41 |
-| Medium | 32 |
+| Medium | 33 |
 | Hard | 2 |
-| **Overall DSA Readiness** | **5.5%** |
+| **Overall DSA Readiness** | **5.7%** |
 | **DSA Topic Coverage** | **16 / 29** (55.2%) |
-| Current Streak | 30d (Longest: 30d) |
-| Weekly Target | 7 / 14 solved |
+| Current Streak | 1d (Longest: 30d) |
+| Weekly Target | 8 / 14 solved |
 | Milestones Unlocked | Challenger (15 / 56 tiers) |
-| Synced Submissions | 86 |
+| Synced Submissions | 87 |
 
-Distribution: **Easy 55%** · **Medium 43%** · **Hard 2%**
+Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -26,7 +26,7 @@ Distribution: **Easy 55%** · **Medium 43%** · **Hard 2%**
 | [Arrays](Arrays) | 3 | 0 | 0 | **3** | 3 / 100 | Beginner | `░░░░░░░░` 3% |
 | [Strings](Strings) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Hashing](Hashing) | 4 | 0 | 0 | **4** | 4 / 100 | Beginner | `░░░░░░░░` 4% |
-| [Two Pointers](Two%20Pointers) | 7 | 1 | 0 | **8** | 10 / 100 | Beginner | `█░░░░░░░` 10% |
+| [Two Pointers](Two%20Pointers) | 7 | 2 | 0 | **9** | 13 / 100 | Beginner | `█░░░░░░░` 13% |
 | [Sliding Window](Sliding%20Window) | 1 | 1 | 0 | **2** | 4 / 100 | Beginner | `░░░░░░░░` 4% |
 | [Prefix Sum](Prefix%20Sum) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Sorting](Sorting) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
@@ -65,6 +65,7 @@ Distribution: **Easy 55%** · **Medium 43%** · **Hard 2%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Two Pointers | Java | 5 ms / 268.5 MB | [Solution](Two%20Pointers/Medium/0189-rotate-array/0189-rotate-array.java) |
 | [738. Monotone Increasing Digits](https://leetcode.com/problems/monotone-increasing-digits/) | Medium | Greedy | Java | 1 ms / 42.4 MB | [Solution](Greedy/Medium/0738-monotone-increasing-digits/0738-monotone-increasing-digits.java) |
 | [901. Online Stock Span](https://leetcode.com/problems/online-stock-span/) | Medium | Design Data Structures | Java | 33 ms / 56.2 MB | [Solution](Design%20Data%20Structures/Medium/0901-online-stock-span/0901-online-stock-span.java) |
 | [997. Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | Easy | Hashing | Java | 3 ms / 53.2 MB | [Solution](Hashing/Easy/0997-find-the-town-judge/0997-find-the-town-judge.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 55%** · **Medium 43%** · **Hard 2%**
 | [1480. Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Prefix Sum | Java | 0 ms / 44 MB | [Solution](Prefix%20Sum/Easy/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java) |
 | [1929. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Arrays | Java | 2 ms / 46.5 MB | [Solution](Arrays/Easy/1929-concatenation-of-array/1929-concatenation-of-array.java) |
 | [1920. Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | Arrays | Java | 1 ms / 46.8 MB | [Solution](Arrays/Easy/1920-build-array-from-permutation/1920-build-array-from-permutation.java) |
-| [496. Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | Monotonic Stack | Java | 5 ms / 44.7 MB | [Solution](Monotonic%20Stack/Easy/0496-next-greater-element-i/0496-next-greater-element-i.java) |
 
 ---
 
