@@ -1,6 +1,6 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2027-01-01T07:34:31.101Z",
+  "updatedAt": "2027-01-01T07:38:24.164Z",
   "summary": {
     "totalSolved": 76,
     "easy": 41,
@@ -1451,10 +1451,10 @@
       ],
       "filePath": "Two Pointers/Medium/0189-rotate-array/0189-rotate-array.java",
       "runtime": "5 ms",
-      "memory": "268.5 MB",
+      "memory": "267.7 MB",
       "url": "https://leetcode.com/problems/rotate-array/",
-      "lastSyncedAt": "2027-01-01T07:34:26.524Z",
-      "versionsCount": 1
+      "lastSyncedAt": "2027-01-01T07:38:19.696Z",
+      "versionsCount": 2
     }
   ]
 }

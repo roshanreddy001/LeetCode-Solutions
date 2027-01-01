@@ -69,9 +69,9 @@ rotate 2 steps to the right: [3,99,-1,-100]
 | **Time Complexity** | `O(n)` *(estimated)* |
 | **Space Complexity** | `O(1)` *(estimated)* |
 | **Runtime** | 5 ms (Beats 98.8%) |
-| **Memory** | 268.5 MB (Beats 28.2%) |
+| **Memory** | 267.7 MB (Beats 91.6%) |
 | **Language** | Java |
-| **Synced At** | 2027-01-01T07:34:30.191Z |
+| **Synced At** | 2027-01-01T07:38:23.615Z |
 
 ## Hints
 <details>

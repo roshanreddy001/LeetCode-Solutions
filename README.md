@@ -15,7 +15,7 @@
 | Current Streak | 1d (Longest: 30d) |
 | Weekly Target | 8 / 14 solved |
 | Milestones Unlocked | Challenger (15 / 56 tiers) |
-| Synced Submissions | 87 |
+| Synced Submissions | 88 |
 
 Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 
@@ -65,7 +65,7 @@ Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
-| [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Two Pointers | Java | 5 ms / 268.5 MB | [Solution](Two%20Pointers/Medium/0189-rotate-array/0189-rotate-array.java) |
+| [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Two Pointers | Java | 5 ms / 267.7 MB | [Solution](Two%20Pointers/Medium/0189-rotate-array/0189-rotate-array.java) |
 | [738. Monotone Increasing Digits](https://leetcode.com/problems/monotone-increasing-digits/) | Medium | Greedy | Java | 1 ms / 42.4 MB | [Solution](Greedy/Medium/0738-monotone-increasing-digits/0738-monotone-increasing-digits.java) |
 | [901. Online Stock Span](https://leetcode.com/problems/online-stock-span/) | Medium | Design Data Structures | Java | 33 ms / 56.2 MB | [Solution](Design%20Data%20Structures/Medium/0901-online-stock-span/0901-online-stock-span.java) |
 | [997. Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | Easy | Hashing | Java | 3 ms / 53.2 MB | [Solution](Hashing/Easy/0997-find-the-town-judge/0997-find-the-town-judge.java) |
