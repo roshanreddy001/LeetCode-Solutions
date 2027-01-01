@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **76** |
-| Easy | 41 |
+| **Total Unique Solved** | **77** |
+| Easy | 42 |
 | Medium | 33 |
 | Hard | 2 |
 | **Overall DSA Readiness** | **5.7%** |
 | **DSA Topic Coverage** | **16 / 29** (55.2%) |
 | Current Streak | 1d (Longest: 30d) |
-| Weekly Target | 9 / 14 solved |
+| Weekly Target | 10 / 14 solved |
 | Milestones Unlocked | Challenger (15 / 56 tiers) |
-| Synced Submissions | 89 |
+| Synced Submissions | 90 |
 
-Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
+Distribution: **Easy 55%** · **Medium 43%** · **Hard 2%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -26,7 +26,7 @@ Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 | [Arrays](Arrays) | 3 | 0 | 0 | **3** | 3 / 100 | Beginner | `░░░░░░░░` 3% |
 | [Strings](Strings) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Hashing](Hashing) | 4 | 0 | 0 | **4** | 4 / 100 | Beginner | `░░░░░░░░` 4% |
-| [Two Pointers](Two%20Pointers) | 7 | 2 | 0 | **9** | 13 / 100 | Beginner | `█░░░░░░░` 13% |
+| [Two Pointers](Two%20Pointers) | 8 | 2 | 0 | **10** | 14 / 100 | Beginner | `█░░░░░░░` 14% |
 | [Sliding Window](Sliding%20Window) | 1 | 1 | 0 | **2** | 4 / 100 | Beginner | `░░░░░░░░` 4% |
 | [Prefix Sum](Prefix%20Sum) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Sorting](Sorting) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
@@ -65,6 +65,7 @@ Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [557. Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | Easy | Two Pointers | Java | 6 ms / 46.6 MB | [Solution](Two%20Pointers/Easy/0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.java) |
 | [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers | Java | 1 ms / 48.3 MB | [Solution](Two%20Pointers/Easy/0344-reverse-string/0344-reverse-string.java) |
 | [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Two Pointers | Java | 5 ms / 267.7 MB | [Solution](Two%20Pointers/Medium/0189-rotate-array/0189-rotate-array.java) |
 | [738. Monotone Increasing Digits](https://leetcode.com/problems/monotone-increasing-digits/) | Medium | Greedy | Java | 1 ms / 42.4 MB | [Solution](Greedy/Medium/0738-monotone-increasing-digits/0738-monotone-increasing-digits.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 | [509. Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Recursion | Java | 10 ms / 41.6 MB | [Solution](Recursion/Easy/0509-fibonacci-number/0509-fibonacci-number.java) |
 | [1480. Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Prefix Sum | Java | 0 ms / 44 MB | [Solution](Prefix%20Sum/Easy/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java) |
 | [1929. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Arrays | Java | 2 ms / 46.5 MB | [Solution](Arrays/Easy/1929-concatenation-of-array/1929-concatenation-of-array.java) |
-| [1920. Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | Arrays | Java | 1 ms / 46.8 MB | [Solution](Arrays/Easy/1920-build-array-from-permutation/1920-build-array-from-permutation.java) |
 
 ---
 

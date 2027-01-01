@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2027-01-01T08:00:18.694Z",
+  "updatedAt": "2027-01-01T08:15:14.018Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2895,6 +2895,38 @@
       "url": "https://leetcode.com/problems/reverse-string/",
       "submittedAt": "2027-01-01T08:00:13.657Z",
       "syncedAt": "2027-01-01T08:00:17.174Z",
+      "syncStatus": "synced",
+      "commitSha": "4ee1aaca30644362774f8cbab018636fb8cf6f39"
+    },
+    {
+      "id": "reverse-words-in-a-string-iii-java-1798791313340",
+      "submissionId": "2229318894",
+      "number": "557",
+      "slug": "reverse-words-in-a-string-iii",
+      "title": "Reverse Words in a String III",
+      "difficulty": "Easy",
+      "primaryTopicId": "two-pointers",
+      "primaryTopicLabel": "Two Pointers",
+      "secondaryTopics": [
+        "Strings"
+      ],
+      "rawTags": [
+        "Two Pointers",
+        "String"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "f8294ff5cb4b448a6acc891b17362a10c7c5a059fbcf52a14d7f29e76cd11b04",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Two Pointers/Easy/0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.java",
+      "runtime": "6 ms",
+      "runtimePercentile": 48.55949999999999,
+      "memory": "46.6 MB",
+      "memoryPercentile": 27.969600000000028,
+      "url": "https://leetcode.com/problems/reverse-words-in-a-string-iii/",
+      "submittedAt": "2027-01-01T08:15:09.910Z",
+      "syncedAt": "2027-01-01T08:15:13.340Z",
       "syncStatus": "synced",
       "commitSha": null
     }
