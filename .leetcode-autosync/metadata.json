@@ -1,6 +1,6 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2027-01-01T07:38:24.164Z",
+  "updatedAt": "2027-01-01T08:00:18.712Z",
   "summary": {
     "totalSolved": 76,
     "easy": 41,
@@ -1067,10 +1067,10 @@
       ],
       "filePath": "Two Pointers/Easy/0344-reverse-string/0344-reverse-string.java",
       "runtime": "1 ms",
-      "memory": "47.5 MB",
+      "memory": "48.3 MB",
       "url": "https://leetcode.com/problems/reverse-string/",
-      "lastSyncedAt": "2026-12-21T15:00:24.936Z",
-      "versionsCount": 1
+      "lastSyncedAt": "2027-01-01T08:00:13.657Z",
+      "versionsCount": 2
     },
     {
       "number": "509",

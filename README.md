@@ -13,9 +13,9 @@
 | **Overall DSA Readiness** | **5.7%** |
 | **DSA Topic Coverage** | **16 / 29** (55.2%) |
 | Current Streak | 1d (Longest: 30d) |
-| Weekly Target | 8 / 14 solved |
+| Weekly Target | 9 / 14 solved |
 | Milestones Unlocked | Challenger (15 / 56 tiers) |
-| Synced Submissions | 88 |
+| Synced Submissions | 89 |
 
 Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 
@@ -65,6 +65,7 @@ Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers | Java | 1 ms / 48.3 MB | [Solution](Two%20Pointers/Easy/0344-reverse-string/0344-reverse-string.java) |
 | [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Two Pointers | Java | 5 ms / 267.7 MB | [Solution](Two%20Pointers/Medium/0189-rotate-array/0189-rotate-array.java) |
 | [738. Monotone Increasing Digits](https://leetcode.com/problems/monotone-increasing-digits/) | Medium | Greedy | Java | 1 ms / 42.4 MB | [Solution](Greedy/Medium/0738-monotone-increasing-digits/0738-monotone-increasing-digits.java) |
 | [901. Online Stock Span](https://leetcode.com/problems/online-stock-span/) | Medium | Design Data Structures | Java | 33 ms / 56.2 MB | [Solution](Design%20Data%20Structures/Medium/0901-online-stock-span/0901-online-stock-span.java) |
@@ -86,7 +87,6 @@ Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 | [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Binary Search | Java | 0 ms / 44.1 MB | [Solution](Binary%20Search/Easy/0035-search-insert-position/0035-search-insert-position.java) |
 | [704. Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Binary Search | Java | 0 ms / 48.2 MB | [Solution](Binary%20Search/Easy/0704-binary-search/0704-binary-search.java) |
 | [509. Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Recursion | Java | 10 ms / 41.6 MB | [Solution](Recursion/Easy/0509-fibonacci-number/0509-fibonacci-number.java) |
-| [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers | Java | 1 ms / 47.5 MB | [Solution](Two%20Pointers/Easy/0344-reverse-string/0344-reverse-string.java) |
 | [1480. Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Prefix Sum | Java | 0 ms / 44 MB | [Solution](Prefix%20Sum/Easy/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java) |
 | [1929. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Arrays | Java | 2 ms / 46.5 MB | [Solution](Arrays/Easy/1929-concatenation-of-array/1929-concatenation-of-array.java) |
 | [1920. Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | Arrays | Java | 1 ms / 46.8 MB | [Solution](Arrays/Easy/1920-build-array-from-permutation/1920-build-array-from-permutation.java) |

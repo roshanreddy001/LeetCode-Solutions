@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2027-01-01T07:38:24.139Z",
+  "updatedAt": "2027-01-01T08:00:18.694Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2863,6 +2863,38 @@
       "url": "https://leetcode.com/problems/rotate-array/",
       "submittedAt": "2027-01-01T07:38:19.696Z",
       "syncedAt": "2027-01-01T07:38:23.615Z",
+      "syncStatus": "synced",
+      "commitSha": "4428cb21f570aa361abb85372bed45cc607e20ea"
+    },
+    {
+      "id": "reverse-string-java-1798790417174",
+      "submissionId": "2229311841",
+      "number": "344",
+      "slug": "reverse-string",
+      "title": "Reverse String",
+      "difficulty": "Easy",
+      "primaryTopicId": "two-pointers",
+      "primaryTopicLabel": "Two Pointers",
+      "secondaryTopics": [
+        "Strings"
+      ],
+      "rawTags": [
+        "Two Pointers",
+        "String"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "3664a0c2e562580fad1517226c95d84f6fea24bb30f453f59ecdf9afbd3dd686",
+      "version": 2,
+      "duplicateStatus": "updated-solution",
+      "filePath": "Two Pointers/Easy/0344-reverse-string/0344-reverse-string.java",
+      "runtime": "1 ms",
+      "runtimePercentile": 99.4942,
+      "memory": "48.3 MB",
+      "memoryPercentile": 8.97119999999999,
+      "url": "https://leetcode.com/problems/reverse-string/",
+      "submittedAt": "2027-01-01T08:00:13.657Z",
+      "syncedAt": "2027-01-01T08:00:17.174Z",
       "syncStatus": "synced",
       "commitSha": null
     }
