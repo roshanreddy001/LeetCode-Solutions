@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2027-01-01T08:15:14.035Z",
+  "updatedAt": "2027-01-01T08:21:42.100Z",
   "summary": {
-    "totalSolved": 77,
+    "totalSolved": 78,
     "easy": 42,
-    "medium": 33,
+    "medium": 34,
     "hard": 2
   },
   "problems": [
@@ -1473,6 +1473,25 @@
       "memory": "46.6 MB",
       "url": "https://leetcode.com/problems/reverse-words-in-a-string-iii/",
       "lastSyncedAt": "2027-01-01T08:15:09.910Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "151",
+      "slug": "reverse-words-in-a-string",
+      "title": "Reverse Words in a String",
+      "difficulty": "Medium",
+      "primaryTopic": "Two Pointers",
+      "secondaryTopics": [
+        "Strings"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Two Pointers/Medium/0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.java",
+      "runtime": "8 ms",
+      "memory": "43.8 MB",
+      "url": "https://leetcode.com/problems/reverse-words-in-a-string/",
+      "lastSyncedAt": "2027-01-01T08:21:38.165Z",
       "versionsCount": 1
     }
   ]

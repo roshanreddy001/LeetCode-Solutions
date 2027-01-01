@@ -1,13 +1,23 @@
 [
   {
-    "id": "1798791314016-kcee0",
-    "timestamp": "2027-01-01T08:15:13.340Z",
+    "id": "1798791702079-pxhce",
+    "timestamp": "2027-01-01T08:21:41.536Z",
     "level": "success",
     "action": "synced",
-    "slug": "reverse-words-in-a-string-iii",
-    "title": "Reverse Words in a String III",
+    "slug": "reverse-words-in-a-string",
+    "title": "Reverse Words in a String",
+    "filePath": "Two Pointers/Medium/0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.java",
+    "message": "Synced #151 Reverse Words in a String → Two Pointers/Medium/0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.java"
+  },
+  {
+    "action": "synced",
     "filePath": "Two Pointers/Easy/0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.java",
-    "message": "Synced #557 Reverse Words in a String III → Two Pointers/Easy/0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.java"
+    "id": "1798791314016-kcee0",
+    "level": "success",
+    "message": "Synced #557 Reverse Words in a String III → Two Pointers/Easy/0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.java",
+    "slug": "reverse-words-in-a-string-iii",
+    "timestamp": "2027-01-01T08:15:13.340Z",
+    "title": "Reverse Words in a String III"
   },
   {
     "action": "synced",
