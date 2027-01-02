@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2027-01-02T01:50:43.929Z",
+  "updatedAt": "2027-01-02T10:01:50.257Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -3027,6 +3027,38 @@
       "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
       "submittedAt": "2027-01-02T01:50:39.593Z",
       "syncedAt": "2027-01-02T01:50:43.228Z",
+      "syncStatus": "synced",
+      "commitSha": "4c745849e4c15069d11dd49697d4194d93d11990"
+    },
+    {
+      "id": "delete-the-middle-node-of-a-linked-list-java-1798884109454",
+      "submissionId": "2230138511",
+      "number": "2095",
+      "slug": "delete-the-middle-node-of-a-linked-list",
+      "title": "Delete the Middle Node of a Linked List",
+      "difficulty": "Medium",
+      "primaryTopicId": "linked-list",
+      "primaryTopicLabel": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers"
+      ],
+      "rawTags": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "29c880f2258abf28140df39e7625d42b20bc86d74406f3826def891d2bef67c8",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Linked List/Medium/2095-delete-the-middle-node-of-a-linked-list/2095-delete-the-middle-node-of-a-linked-list.java",
+      "runtime": "6 ms",
+      "runtimePercentile": 1.9742999999999893,
+      "memory": "202.3 MB",
+      "memoryPercentile": 9.787300000000013,
+      "url": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/",
+      "submittedAt": "2027-01-02T10:01:45.517Z",
+      "syncedAt": "2027-01-02T10:01:49.454Z",
       "syncStatus": "synced",
       "commitSha": null
     }

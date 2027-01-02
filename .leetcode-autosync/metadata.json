@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2027-01-02T01:50:43.944Z",
+  "updatedAt": "2027-01-02T10:01:50.275Z",
   "summary": {
-    "totalSolved": 80,
+    "totalSolved": 81,
     "easy": 43,
-    "medium": 35,
+    "medium": 36,
     "hard": 2
   },
   "problems": [
@@ -1532,6 +1532,25 @@
       "memory": "47.7 MB",
       "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
       "lastSyncedAt": "2027-01-02T01:50:39.593Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "2095",
+      "slug": "delete-the-middle-node-of-a-linked-list",
+      "title": "Delete the Middle Node of a Linked List",
+      "difficulty": "Medium",
+      "primaryTopic": "Linked List",
+      "secondaryTopics": [
+        "Two Pointers"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Linked List/Medium/2095-delete-the-middle-node-of-a-linked-list/2095-delete-the-middle-node-of-a-linked-list.java",
+      "runtime": "6 ms",
+      "memory": "202.3 MB",
+      "url": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/",
+      "lastSyncedAt": "2027-01-02T10:01:45.517Z",
       "versionsCount": 1
     }
   ]

@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **80** |
+| **Total Unique Solved** | **81** |
 | Easy | 43 |
-| Medium | 35 |
+| Medium | 36 |
 | Hard | 2 |
-| **Overall DSA Readiness** | **6%** |
+| **Overall DSA Readiness** | **6.1%** |
 | **DSA Topic Coverage** | **16 / 29** (55.2%) |
 | Current Streak | 2d (Longest: 30d) |
-| Weekly Target | 13 / 14 solved |
+| Weekly Target | 14 / 14 solved |
 | Milestones Unlocked | Challenger (15 / 56 tiers) |
-| Synced Submissions | 93 |
+| Synced Submissions | 94 |
 
-Distribution: **Easy 54%** · **Medium 44%** · **Hard 2%**
+Distribution: **Easy 53%** · **Medium 44%** · **Hard 3%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -31,7 +31,7 @@ Distribution: **Easy 54%** · **Medium 44%** · **Hard 2%**
 | [Prefix Sum](Prefix%20Sum) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Sorting](Sorting) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Binary Search](Binary%20Search) | 3 | 2 | 0 | **5** | 9 / 100 | Beginner | `█░░░░░░░` 9% |
-| [Linked List](Linked%20List) | 8 | 21 | 2 | **31** | 81 / 100 | Developing | `██████░░` 81% |
+| [Linked List](Linked%20List) | 8 | 22 | 2 | **32** | 84 / 100 | Developing | `███████░` 84% |
 | [Stack](Stack) | 2 | 1 | 0 | **3** | 5 / 100 | Beginner | `░░░░░░░░` 5% |
 | [Queue](Queue) | 2 | 0 | 0 | **2** | 2 / 100 | Beginner | `░░░░░░░░` 2% |
 | [Monotonic Stack](Monotonic%20Stack) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
@@ -65,6 +65,7 @@ Distribution: **Easy 54%** · **Medium 44%** · **Hard 2%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [2095. Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/) | Medium | Linked List | Java | 6 ms / 202.3 MB | [Solution](Linked%20List/Medium/2095-delete-the-middle-node-of-a-linked-list/2095-delete-the-middle-node-of-a-linked-list.java) |
 | [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Two Pointers | Java | 2 ms / 47.7 MB | [Solution](Two%20Pointers/Medium/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java) |
 | [977. Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Two Pointers | Java | 10 ms / 47.2 MB | [Solution](Two%20Pointers/Easy/0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.java) |
 | [151. Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Medium | Two Pointers | Java | 8 ms / 43.8 MB | [Solution](Two%20Pointers/Medium/0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 54%** · **Medium 44%** · **Hard 2%**
 | [155. Min Stack](https://leetcode.com/problems/min-stack/) | Medium | Design Data Structures | Java | 25 ms / 104 MB | [Solution](Design%20Data%20Structures/Medium/0155-min-stack/0155-min-stack.java) |
 | [138. Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | Linked List | Java | 0 ms / 46.1 MB | [Solution](Linked%20List/Medium/0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java) |
 | [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Binary Search | Java | 0 ms / 44.1 MB | [Solution](Binary%20Search/Easy/0035-search-insert-position/0035-search-insert-position.java) |
-| [704. Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Binary Search | Java | 0 ms / 48.2 MB | [Solution](Binary%20Search/Easy/0704-binary-search/0704-binary-search.java) |
 
 ---
 
