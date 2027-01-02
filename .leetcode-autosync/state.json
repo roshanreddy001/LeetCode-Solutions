@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2027-01-02T10:01:50.257Z",
+  "updatedAt": "2027-01-02T10:16:41.354Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -3060,6 +3060,40 @@
       "submittedAt": "2027-01-02T10:01:45.517Z",
       "syncedAt": "2027-01-02T10:01:49.454Z",
       "syncStatus": "synced",
+      "commitSha": "86b5611e56ff13666be4f1662dd671c7cd70093d"
+    },
+    {
+      "id": "valid-anagram-java-1798885000760",
+      "submissionId": "2230148421",
+      "number": "242",
+      "slug": "valid-anagram",
+      "title": "Valid Anagram",
+      "difficulty": "Easy",
+      "primaryTopicId": "hashing",
+      "primaryTopicLabel": "Hashing",
+      "secondaryTopics": [
+        "Strings",
+        "Sorting"
+      ],
+      "rawTags": [
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "b39eea87048b199490138550481239f36b5d10a0bfa29ae75fa035a5672351fb",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Hashing/Easy/0242-valid-anagram/0242-valid-anagram.java",
+      "runtime": "17 ms",
+      "runtimePercentile": 21.2515,
+      "memory": "46.4 MB",
+      "memoryPercentile": 6.079999999999983,
+      "url": "https://leetcode.com/problems/valid-anagram/",
+      "submittedAt": "2027-01-02T10:16:37.320Z",
+      "syncedAt": "2027-01-02T10:16:40.760Z",
+      "syncStatus": "synced",
       "commitSha": null
     }
   ],
@@ -3120,7 +3154,8 @@
     "all-oone-data-structure": "linked-list",
     "fibonacci-number": "recursion",
     "kth-largest-element-in-an-array": "sorting",
-    "power-of-four": "recursion"
+    "power-of-four": "recursion",
+    "valid-anagram": "hashing"
   },
   "settings": {
     "autoSync": true,

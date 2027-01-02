@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2027-01-02T10:01:50.275Z",
+  "updatedAt": "2027-01-02T10:16:41.372Z",
   "summary": {
-    "totalSolved": 81,
-    "easy": 43,
+    "totalSolved": 82,
+    "easy": 44,
     "medium": 36,
     "hard": 2
   },
@@ -1551,6 +1551,26 @@
       "memory": "202.3 MB",
       "url": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/",
       "lastSyncedAt": "2027-01-02T10:01:45.517Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "242",
+      "slug": "valid-anagram",
+      "title": "Valid Anagram",
+      "difficulty": "Easy",
+      "primaryTopic": "Hashing",
+      "secondaryTopics": [
+        "Strings",
+        "Sorting"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Hashing/Easy/0242-valid-anagram/0242-valid-anagram.java",
+      "runtime": "17 ms",
+      "memory": "46.4 MB",
+      "url": "https://leetcode.com/problems/valid-anagram/",
+      "lastSyncedAt": "2027-01-02T10:16:37.320Z",
       "versionsCount": 1
     }
   ]
