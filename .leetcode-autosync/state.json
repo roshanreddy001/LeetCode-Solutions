@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2027-01-01T08:21:42.082Z",
+  "updatedAt": "2027-01-02T01:41:21.607Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2959,6 +2959,40 @@
       "url": "https://leetcode.com/problems/reverse-words-in-a-string/",
       "submittedAt": "2027-01-01T08:21:38.165Z",
       "syncedAt": "2027-01-01T08:21:41.536Z",
+      "syncStatus": "synced",
+      "commitSha": "506c225288a14a2d6ae443ec4848e1c1a2d05537"
+    },
+    {
+      "id": "squares-of-a-sorted-array-java-1798854080951",
+      "submissionId": "2229853880",
+      "number": "977",
+      "slug": "squares-of-a-sorted-array",
+      "title": "Squares of a Sorted Array",
+      "difficulty": "Easy",
+      "primaryTopicId": "two-pointers",
+      "primaryTopicLabel": "Two Pointers",
+      "secondaryTopics": [
+        "Sorting",
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "ae4537ed1438e565585aabb56e4761f44b588f1d73521c32b4f4fd15c2084c8d",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Two Pointers/Easy/0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.java",
+      "runtime": "10 ms",
+      "runtimePercentile": 38.91710000000001,
+      "memory": "47.2 MB",
+      "memoryPercentile": 25.331500000000002,
+      "url": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+      "submittedAt": "2027-01-02T01:41:17.224Z",
+      "syncedAt": "2027-01-02T01:41:20.951Z",
       "syncStatus": "synced",
       "commitSha": null
     }

@@ -1,13 +1,23 @@
 [
   {
-    "id": "1798791702079-pxhce",
-    "timestamp": "2027-01-01T08:21:41.536Z",
+    "id": "1798854081600-lcugh",
+    "timestamp": "2027-01-02T01:41:20.951Z",
     "level": "success",
     "action": "synced",
-    "slug": "reverse-words-in-a-string",
-    "title": "Reverse Words in a String",
+    "slug": "squares-of-a-sorted-array",
+    "title": "Squares of a Sorted Array",
+    "filePath": "Two Pointers/Easy/0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.java",
+    "message": "Synced #977 Squares of a Sorted Array → Two Pointers/Easy/0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.java"
+  },
+  {
+    "action": "synced",
     "filePath": "Two Pointers/Medium/0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.java",
-    "message": "Synced #151 Reverse Words in a String → Two Pointers/Medium/0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.java"
+    "id": "1798791702079-pxhce",
+    "level": "success",
+    "message": "Synced #151 Reverse Words in a String → Two Pointers/Medium/0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.java",
+    "slug": "reverse-words-in-a-string",
+    "timestamp": "2027-01-01T08:21:41.536Z",
+    "title": "Reverse Words in a String"
   },
   {
     "action": "synced",

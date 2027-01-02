@@ -1,9 +1,9 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2027-01-01T08:21:42.100Z",
+  "updatedAt": "2027-01-02T01:41:21.623Z",
   "summary": {
-    "totalSolved": 78,
-    "easy": 42,
+    "totalSolved": 79,
+    "easy": 43,
     "medium": 34,
     "hard": 2
   },
@@ -1492,6 +1492,26 @@
       "memory": "43.8 MB",
       "url": "https://leetcode.com/problems/reverse-words-in-a-string/",
       "lastSyncedAt": "2027-01-01T08:21:38.165Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "977",
+      "slug": "squares-of-a-sorted-array",
+      "title": "Squares of a Sorted Array",
+      "difficulty": "Easy",
+      "primaryTopic": "Two Pointers",
+      "secondaryTopics": [
+        "Sorting",
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Two Pointers/Easy/0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.java",
+      "runtime": "10 ms",
+      "memory": "47.2 MB",
+      "url": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+      "lastSyncedAt": "2027-01-02T01:41:17.224Z",
       "versionsCount": 1
     }
   ]
