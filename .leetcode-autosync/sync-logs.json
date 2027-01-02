@@ -1,13 +1,23 @@
 [
   {
-    "id": "1798854081600-lcugh",
-    "timestamp": "2027-01-02T01:41:20.951Z",
+    "id": "1798854643927-gbt7t",
+    "timestamp": "2027-01-02T01:50:43.228Z",
     "level": "success",
     "action": "synced",
-    "slug": "squares-of-a-sorted-array",
-    "title": "Squares of a Sorted Array",
+    "slug": "two-sum-ii-input-array-is-sorted",
+    "title": "Two Sum II - Input Array Is Sorted",
+    "filePath": "Two Pointers/Medium/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java",
+    "message": "Synced #167 Two Sum II - Input Array Is Sorted → Two Pointers/Medium/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java"
+  },
+  {
+    "action": "synced",
     "filePath": "Two Pointers/Easy/0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.java",
-    "message": "Synced #977 Squares of a Sorted Array → Two Pointers/Easy/0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.java"
+    "id": "1798854081600-lcugh",
+    "level": "success",
+    "message": "Synced #977 Squares of a Sorted Array → Two Pointers/Easy/0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.java",
+    "slug": "squares-of-a-sorted-array",
+    "timestamp": "2027-01-02T01:41:20.951Z",
+    "title": "Squares of a Sorted Array"
   },
   {
     "action": "synced",

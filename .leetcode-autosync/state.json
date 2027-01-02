@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2027-01-02T01:41:21.607Z",
+  "updatedAt": "2027-01-02T01:50:43.929Z",
   "submissions": [
     {
       "id": "two-sum-java-1796124732527",
@@ -2993,6 +2993,40 @@
       "url": "https://leetcode.com/problems/squares-of-a-sorted-array/",
       "submittedAt": "2027-01-02T01:41:17.224Z",
       "syncedAt": "2027-01-02T01:41:20.951Z",
+      "syncStatus": "synced",
+      "commitSha": "68cfef00ab0d4f4419382b6190f6cc44ddc063cf"
+    },
+    {
+      "id": "two-sum-ii-input-array-is-sorted-java-1798854643228",
+      "submissionId": "2229856095",
+      "number": "167",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "difficulty": "Medium",
+      "primaryTopicId": "two-pointers",
+      "primaryTopicLabel": "Two Pointers",
+      "secondaryTopics": [
+        "Binary Search",
+        "Arrays"
+      ],
+      "rawTags": [
+        "Array",
+        "Two Pointers",
+        "Binary Search"
+      ],
+      "language": "java",
+      "languageLabel": "Java",
+      "codeHash": "f957df87eca8c7868004af3c19eb587ead4015449d53201afcb3e2861dae4d5d",
+      "version": 1,
+      "duplicateStatus": "new-problem",
+      "filePath": "Two Pointers/Medium/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java",
+      "runtime": "2 ms",
+      "runtimePercentile": 98.8987,
+      "memory": "47.7 MB",
+      "memoryPercentile": 76.6686,
+      "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "submittedAt": "2027-01-02T01:50:39.593Z",
+      "syncedAt": "2027-01-02T01:50:43.228Z",
       "syncStatus": "synced",
       "commitSha": null
     }

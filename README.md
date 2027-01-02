@@ -6,18 +6,18 @@
 
 | Metric | Value |
 | --- | ---: |
-| **Total Unique Solved** | **79** |
+| **Total Unique Solved** | **80** |
 | Easy | 43 |
-| Medium | 34 |
+| Medium | 35 |
 | Hard | 2 |
-| **Overall DSA Readiness** | **5.9%** |
+| **Overall DSA Readiness** | **6%** |
 | **DSA Topic Coverage** | **16 / 29** (55.2%) |
 | Current Streak | 2d (Longest: 30d) |
-| Weekly Target | 12 / 14 solved |
+| Weekly Target | 13 / 14 solved |
 | Milestones Unlocked | Challenger (15 / 56 tiers) |
-| Synced Submissions | 92 |
+| Synced Submissions | 93 |
 
-Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
+Distribution: **Easy 54%** · **Medium 44%** · **Hard 2%**
 
 ## DSA Topics Breakdown (29 Categories)
 
@@ -26,7 +26,7 @@ Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 | [Arrays](Arrays) | 3 | 0 | 0 | **3** | 3 / 100 | Beginner | `░░░░░░░░` 3% |
 | [Strings](Strings) | 0 | 0 | 0 | **0** | 0 / 100 | Unexplored | `░░░░░░░░` 0% |
 | [Hashing](Hashing) | 4 | 0 | 0 | **4** | 4 / 100 | Beginner | `░░░░░░░░` 4% |
-| [Two Pointers](Two%20Pointers) | 9 | 3 | 0 | **12** | 18 / 100 | Developing | `█░░░░░░░` 18% |
+| [Two Pointers](Two%20Pointers) | 9 | 4 | 0 | **13** | 21 / 100 | Developing | `██░░░░░░` 21% |
 | [Sliding Window](Sliding%20Window) | 1 | 1 | 0 | **2** | 4 / 100 | Beginner | `░░░░░░░░` 4% |
 | [Prefix Sum](Prefix%20Sum) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
 | [Sorting](Sorting) | 1 | 0 | 0 | **1** | 1 / 100 | Beginner | `░░░░░░░░` 1% |
@@ -65,6 +65,7 @@ Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 
 | Problem | Difficulty | Primary Topic | Languages | Performance | File |
 | --- | --- | --- | --- | --- | --- |
+| [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Two Pointers | Java | 2 ms / 47.7 MB | [Solution](Two%20Pointers/Medium/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java) |
 | [977. Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Two Pointers | Java | 10 ms / 47.2 MB | [Solution](Two%20Pointers/Easy/0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.java) |
 | [151. Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Medium | Two Pointers | Java | 8 ms / 43.8 MB | [Solution](Two%20Pointers/Medium/0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.java) |
 | [557. Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | Easy | Two Pointers | Java | 6 ms / 46.6 MB | [Solution](Two%20Pointers/Easy/0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.java) |
@@ -89,7 +90,6 @@ Distribution: **Easy 54%** · **Medium 43%** · **Hard 3%**
 | [138. Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | Linked List | Java | 0 ms / 46.1 MB | [Solution](Linked%20List/Medium/0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java) |
 | [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Binary Search | Java | 0 ms / 44.1 MB | [Solution](Binary%20Search/Easy/0035-search-insert-position/0035-search-insert-position.java) |
 | [704. Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Binary Search | Java | 0 ms / 48.2 MB | [Solution](Binary%20Search/Easy/0704-binary-search/0704-binary-search.java) |
-| [509. Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Recursion | Java | 10 ms / 41.6 MB | [Solution](Recursion/Easy/0509-fibonacci-number/0509-fibonacci-number.java) |
 
 ---
 

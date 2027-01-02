@@ -1,10 +1,10 @@
 {
   "generatedBy": "LeetCode AutoSync",
-  "updatedAt": "2027-01-02T01:41:21.623Z",
+  "updatedAt": "2027-01-02T01:50:43.944Z",
   "summary": {
-    "totalSolved": 79,
+    "totalSolved": 80,
     "easy": 43,
-    "medium": 34,
+    "medium": 35,
     "hard": 2
   },
   "problems": [
@@ -1512,6 +1512,26 @@
       "memory": "47.2 MB",
       "url": "https://leetcode.com/problems/squares-of-a-sorted-array/",
       "lastSyncedAt": "2027-01-02T01:41:17.224Z",
+      "versionsCount": 1
+    },
+    {
+      "number": "167",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "difficulty": "Medium",
+      "primaryTopic": "Two Pointers",
+      "secondaryTopics": [
+        "Binary Search",
+        "Arrays"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "filePath": "Two Pointers/Medium/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java",
+      "runtime": "2 ms",
+      "memory": "47.7 MB",
+      "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "lastSyncedAt": "2027-01-02T01:50:39.593Z",
       "versionsCount": 1
     }
   ]
